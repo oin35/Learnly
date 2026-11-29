@@ -1945,4 +1945,84 @@ export const stories: Story[] = [
       { q: "What does “stil” mean in “twee minuten stil”?", options: ["silent", "still (= yet)", "slow"], answer: 0 },
     ],
   },
+  {
+    id: "hollandse-nieuwe",
+    title: "Hollandse Nieuwe",
+    titleEn: "Dutch New herring",
+    emoji: "🐟",
+    topic: "Food",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Hollandse Nieuwe: the new herring",
+      text: "Hollandse Nieuwe is herring caught between mid-May and the end of June, with at least 16% fat. It may only be sold after an official day in early June, which Scheveningen celebrates with Vlaggetjesdag (Flag Day). It is usually eaten raw with chopped onions, sometimes with pickles or in a bread roll.",
+    },
+    intro: {
+      words: ["haring", "staart", "mond", "bang", "smaken"],
+      pills: ["als", "mening"],
+    },
+    paragraphs: [
+      {
+        nl: "Het is juni. Tom en Lisa lopen over de markt. Bij een viskraam hangt een bord: Hollandse Nieuwe!",
+        en: "It is June. Tom and Lisa walk across the market. At a fish stall there is a sign: Hollandse Nieuwe!",
+      },
+      {
+        nl: "\"Wat is dat?\" vraagt Tom. De verkoper legt uit dat het jonge haring is, die nu net gevangen is.",
+        en: "\"What is that?\" asks Tom. The seller explains that it is young herring that has just been caught.",
+      },
+      {
+        nl: "Lisa neemt een haring met uitjes. Ze pakt hem bij de staart en houdt hem boven haar mond. Tom kijkt er een beetje bang naar.",
+        en: "Lisa takes a herring with chopped onions. She holds it by the tail and holds it above her mouth. Tom watches a little nervously.",
+      },
+      {
+        nl: "\"{{Als je hem niet probeert, weet je niet of hij lekker is,|als}}\" zegt Lisa. Tom probeert een klein stukje. \"{{Ik vind dat hij lekkerder smaakt dan ik dacht!|mening}}\"",
+        en: "\"If you don't try it, you don't know whether it is tasty,\" says Lisa. Tom tries a small piece. \"I think it tastes better than I thought!\"",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Als je hem niet probeert, ___ je niet of hij lekker is.”", options: ["weet", "weten", "geweten"], answer: 0 },
+      { q: "What does “staart” mean in “Ze pakt hem bij de staart”?", options: ["the tail", "the head", "the skin"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Hij smaakt lekkerder dan ik dacht.", "Hij smaakt lekkerder als ik dacht.", "Hij smaakt meer lekker dan ik dacht."], answer: 0 },
+    ],
+  },
+  {
+    id: "de-verjaardagskalender",
+    title: "De verjaardagskalender",
+    titleEn: "The birthday calendar",
+    emoji: "📅",
+    topic: "Everyday life",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "A birthday calendar in the toilet",
+      text: "Many Dutch homes have a birthday calendar hanging in the toilet; a survey cited by DutchNews found it in nearly half of households. The calendar has no years, so it can be used year after year, and you see it every day. Guests do not write their own name on it: the host asks for your birthday.",
+    },
+    intro: {
+      words: ["kalender", "wc", "jarig", "schrijven", "verjaardag"],
+      pills: ["indirect", "dus"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom is voor het eerst bij Lisa thuis. Hij moet naar de wc.",
+        en: "Tom is at Lisa's home for the first time. He has to go to the toilet.",
+      },
+      {
+        nl: "In de wc hangt een kalender met namen en verjaardagen. Er staan geen jaren op, alleen dagen en maanden.",
+        en: "In the toilet hangs a calendar with names and birthdays. There are no years on it, only days and months.",
+      },
+      {
+        nl: "{{Tom vraagt waarom die kalender in de wc hangt.|indirect}} \"Daar kom je elke dag,\" zegt Lisa, \"{{dus je vergeet nooit een verjaardag.|dus}}\"",
+        en: "Tom asks why that calendar hangs in the toilet. \"You go there every day,\" says Lisa, \"so you never forget a birthday.\"",
+      },
+      {
+        nl: "Tom ziet dat zijn naam er nog niet op staat. Hij schrijft hem niet zelf op, want dat doe je niet. Later vraagt Lisa wanneer hij jarig is, en ze schrijft zijn naam op de kalender.",
+        en: "Tom sees that his name is not on it yet. He does not write it down himself, because you do not do that. Later Lisa asks when his birthday is, and she writes his name on the calendar.",
+      },
+    ],
+    quiz: [
+      { q: "What does “Wanneer ben je jarig?” mean?", options: ["When is your birthday?", "How old are you?", "Where were you born?"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Tom vraagt waarom die kalender in de wc hangt.", "Tom vraagt waarom hangt die kalender in de wc.", "Tom vraagt hangt waarom die kalender in de wc."], answer: 0 },
+      { q: "Which word fits? “Daar kom je elke dag, ___ je vergeet nooit een verjaardag.”", options: ["dus", "omdat", "als"], answer: 0 },
+    ],
+  },
 ];
