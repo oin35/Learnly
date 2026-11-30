@@ -31,3 +31,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 20: before stating that a place is free, check recent news (Zaanse Schans plans tourist tickets). A museum named after a person (Van Gogh Museum) does not fit the names rule in the Dutch text; choose another setting or keep it in the English insight.
 - Run 21: sensitive but non-controversial topics (4 and 5 May) are fine when kept short and respectful; give no war details or casualty numbers. English loanwords in the Dutch text need their own dictionary entries marked 'English word'.
 - Run 22: quiz distractors that mirror real learner errors work well (lekkerder 'als' instead of 'dan'). Avoid places named after famous people (Albert Cuyp market) as settings in the Dutch text.
+- Run 23: avoid nouns with two correct articles (de/het duin) in A2 stories; they make the de/het lesson harder.

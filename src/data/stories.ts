@@ -2025,4 +2025,84 @@ export const stories: Story[] = [
       { q: "Which word fits? “Daar kom je elke dag, ___ je vergeet nooit een verjaardag.”", options: ["dus", "omdat", "als"], answer: 0 },
     ],
   },
+  {
+    id: "de-harde-en-de-zachte-g",
+    title: "De harde en de zachte g",
+    titleEn: "The hard and the soft g",
+    emoji: "🗣️",
+    topic: "Language",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Hard g, soft g",
+      text: "In most of the Netherlands people speak a “hard g”, made far back in the throat, a bit like the ch in Scottish “loch”. In Limburg, most of North Brabant and Flanders people use a “soft g”, made further forward in the mouth. Where exactly the border lies is still debated.",
+    },
+    intro: {
+      words: ["klinken", "zacht", "verschil", "tussen", "allebei"],
+      pills: ["comp", "indirect"],
+    },
+    paragraphs: [
+      {
+        nl: "Lisa heeft een collega uit Eindhoven. Als hij praat, klinkt zijn g heel zacht.",
+        en: "Lisa has a colleague from Eindhoven. When he talks, his g sounds very soft.",
+      },
+      {
+        nl: "In het noorden spreken veel mensen een harde g. {{In het zuiden is de g vaak zachter dan in het noorden.|comp}}",
+        en: "In the north many people speak a hard g. In the south the g is often softer than in the north.",
+      },
+      {
+        nl: "Tom probeert het. Hij zegt goedemorgen met een zachte g. Iedereen lacht, want het klinkt heel grappig.",
+        en: "Tom tries it. He says good morning with a soft g. Everyone laughs, because it sounds very funny.",
+      },
+      {
+        nl: "{{Tom vraagt welke g goed is.|indirect}} \"Allebei!\" zegt de collega. \"Het is gewoon een verschil tussen het noorden en het zuiden.\"",
+        en: "Tom asks which g is right. \"Both!\" says the colleague. \"It is just a difference between the north and the south.\"",
+      },
+    ],
+    quiz: [
+      { q: "What does “Zijn g klinkt heel zacht” mean?", options: ["His g sounds very soft", "His g is very loud", "His g is very fast"], answer: 0 },
+      { q: "Which word fits? “In het zuiden is de g vaak ___ dan in het noorden.”", options: ["zachter", "zacht", "zachtste"], answer: 0 },
+      { q: "What does “allebei” mean in “Allebei!”?", options: ["both", "neither", "all of us"], answer: 0 },
+    ],
+  },
+  {
+    id: "een-weekend-op-vlieland",
+    title: "Een weekend op Vlieland",
+    titleEn: "A weekend on Vlieland",
+    emoji: "⛴️",
+    topic: "Nature",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "The Wadden Islands",
+      text: "The Netherlands has five inhabited Wadden Islands: Texel (the largest), Vlieland, Terschelling, Ameland and Schiermonnikoog. On Vlieland and Schiermonnikoog visitors may not bring a car; only residents drive there, so most people get around by bike.",
+    },
+    intro: {
+      words: ["eiland", "boot", "huren", "rustig", "rijden"],
+      pills: ["zou", "als"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom en Lisa gaan een weekend naar Vlieland. Dat is een van de Waddeneilanden. Ze nemen de boot vanaf Harlingen.",
+        en: "Tom and Lisa go to Vlieland for a weekend. That is one of the Wadden Islands. They take the boat from Harlingen.",
+      },
+      {
+        nl: "Hun auto laten ze achter, want toeristen mogen op Vlieland geen auto meenemen. Op het eiland huren ze fietsen.",
+        en: "They leave their car behind, because tourists may not bring a car to Vlieland. On the island they rent bikes.",
+      },
+      {
+        nl: "Ze fietsen naar het strand. Het is heel rustig, want er rijden bijna geen auto's.",
+        en: "They cycle to the beach. It is very quiet, because there are almost no cars driving.",
+      },
+      {
+        nl: "\"{{Ik zou hier wel willen wonen,|zou}}\" zegt Lisa. \"Ik niet,\" zegt Tom. \"{{Als ik hier woon, moet ik elke dag met de boot.|als}}\" Lisa lacht. \"Je bent een echte stadsmens!\"",
+        en: "\"I would like to live here,\" says Lisa. \"Not me,\" says Tom. \"If I live here, I have to take the boat every day.\" Lisa laughs. \"You are a real city person!\"",
+      },
+    ],
+    quiz: [
+      { q: "What does “Hun auto laten ze achter” mean?", options: ["They leave their car behind", "They drive their car", "They sell their car"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Op het eiland huren ze fietsen.", "Op het eiland ze huren fietsen.", "Op het eiland huren fietsen ze."], answer: 0 },
+      { q: "What does “rustig” mean in “Het is heel rustig”?", options: ["quiet, calm", "crowded", "rainy"], answer: 0 },
+    ],
+  },
 ];
