@@ -32,3 +32,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 21: sensitive but non-controversial topics (4 and 5 May) are fine when kept short and respectful; give no war details or casualty numbers. English loanwords in the Dutch text need their own dictionary entries marked 'English word'.
 - Run 22: quiz distractors that mirror real learner errors work well (lekkerder 'als' instead of 'dan'). Avoid places named after famous people (Albert Cuyp market) as settings in the Dutch text.
 - Run 23: avoid nouns with two correct articles (de/het duin) in A2 stories; they make the de/het lesson harder.
+- Run 24: a wake-up (1 Dec) was read but not acted on; after reading a wake-up notification, always continue straight into the run in the same turn. Leave alcohol out even when a source pairs a food with it (oliebollen and champagne).

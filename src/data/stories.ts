@@ -2105,4 +2105,84 @@ export const stories: Story[] = [
       { q: "What does “rustig” mean in “Het is heel rustig”?", options: ["quiet, calm", "crowded", "rainy"], answer: 0 },
     ],
   },
+  {
+    id: "twee-kerstdagen",
+    title: "Twee kerstdagen",
+    titleEn: "Two Christmas days",
+    emoji: "🎄",
+    topic: "Calendar",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "First and Second Christmas Day",
+      text: "The Netherlands has two Christmas days, Eerste Kerstdag (25 December) and Tweede Kerstdag (26 December), and both are public holidays. Families often spend one day with close family and the other with in-laws or friends. A popular Christmas dinner is gourmetten: everyone cooks small portions of meat and vegetables in little pans at the table.",
+    },
+    intro: {
+      words: ["kerstdag", "vrij", "pannetje", "duren", "bedoeling"],
+      pills: ["terwijl", "mening"],
+    },
+    paragraphs: [
+      {
+        nl: "In Nederland zijn er twee kerstdagen: Eerste en Tweede Kerstdag. Op allebei is bijna iedereen vrij.",
+        en: "In the Netherlands there are two Christmas days: First and Second Christmas Day. On both almost everyone is off work.",
+      },
+      {
+        nl: "Op Eerste Kerstdag eet Tom bij Lisa en haar ouders. Ze gaan gourmetten.",
+        en: "On First Christmas Day Tom eats at Lisa's parents' home. They are going to do gourmetten.",
+      },
+      {
+        nl: "{{Terwijl iedereen praat, bakt ieder zijn eigen vlees en groente in een klein pannetje.|terwijl}}",
+        en: "While everyone talks, each person fries their own meat and vegetables in a small pan.",
+      },
+      {
+        nl: "Tom vindt het gezellig, maar het duurt heel lang. \"{{Volgens mij zitten we hier al drie uur!|mening}}\" zegt hij. Lisa lacht. \"Dat is precies de bedoeling.\"",
+        en: "Tom finds it cosy, but it takes a very long time. \"I think we have been sitting here for three hours already!\" he says. Lisa laughs. \"That is exactly the idea.\"",
+      },
+    ],
+    quiz: [
+      { q: "What does “Op allebei is bijna iedereen vrij” mean?", options: ["Almost everyone is off work on both days", "Everyone works on both days", "Both days are free to visit"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Terwijl iedereen praat, bakt ieder zijn eigen vlees.", "Terwijl iedereen praat, ieder bakt zijn eigen vlees.", "Terwijl praat iedereen, bakt ieder zijn eigen vlees."], answer: 0 },
+      { q: "What does “Dat is precies de bedoeling” mean?", options: ["That is exactly the idea", "That is a precise answer", "That is the wrong idea"], answer: 0 },
+    ],
+  },
+  {
+    id: "oliebollen",
+    title: "Oliebollen",
+    titleEn: "Oliebollen",
+    emoji: "🎆",
+    topic: "Food",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Oliebollen for New Year's Eve",
+      text: "Oliebollen are balls of dough fried in oil, often with raisins or currants inside and powdered sugar on top. They are the traditional treat for New Year's Eve, and special stalls sell them in many towns from around October. Where the tradition comes from is not clear.",
+    },
+    intro: {
+      words: ["oliebol", "olie", "rozijn", "poedersuiker", "onmogelijk"],
+      pills: ["als", "mening"],
+    },
+    paragraphs: [
+      {
+        nl: "Het is de laatste dag van het jaar. Tom en Lisa staan in de rij bij een oliebollenkraam. Iedereen wil oliebollen voor vanavond.",
+        en: "It is the last day of the year. Tom and Lisa are standing in the queue at an oliebollen stall. Everyone wants oliebollen for tonight.",
+      },
+      {
+        nl: "Een oliebol is een bal van deeg, gebakken in olie. Er zitten vaak rozijnen in, en er komt poedersuiker op.",
+        en: "An oliebol is a ball of dough, fried in oil. There are often raisins in it, and powdered sugar goes on top.",
+      },
+      {
+        nl: "Thuis eet Tom zijn eerste oliebol. Hij heeft poedersuiker op zijn trui, en Lisa lacht.",
+        en: "At home Tom eats his first oliebol. He has powdered sugar on his sweater, and Lisa laughs.",
+      },
+      {
+        nl: "\"{{Als je goed oplet, valt de suiker niet,|als}}\" zegt ze. \"{{Volgens mij is dat onmogelijk,|mening}}\" zegt Tom, en hij neemt nog een oliebol.",
+        en: "\"If you pay attention, the sugar does not fall,\" she says. \"I think that is impossible,\" says Tom, and he takes another oliebol.",
+      },
+    ],
+    quiz: [
+      { q: "What does “poedersuiker” mean in “er komt poedersuiker op”?", options: ["powdered sugar", "salt", "flour"], answer: 0 },
+      { q: "Which word fits? “Als je goed oplet, ___ de suiker niet.”", options: ["valt", "vallen", "gevallen"], answer: 0 },
+      { q: "What does “Volgens mij is dat onmogelijk” mean?", options: ["I think that is impossible", "I think that is very easy", "I think that is delicious"], answer: 0 },
+    ],
+  },
 ];
