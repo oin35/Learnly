@@ -2185,4 +2185,84 @@ export const stories: Story[] = [
       { q: "What does “Volgens mij is dat onmogelijk” mean?", options: ["I think that is impossible", "I think that is very easy", "I think that is delicious"], answer: 0 },
     ],
   },
+  {
+    id: "over-de-afsluitdijk",
+    title: "Over de Afsluitdijk",
+    titleEn: "Across the Afsluitdijk",
+    emoji: "🌉",
+    topic: "Water",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "The Afsluitdijk: from sea to lake",
+      text: "The Afsluitdijk is a dike of about 32 km between North Holland and Friesland, built from 1927 to 1932. It closed off the Zuiderzee, which then became a lake, the IJsselmeer. A road runs over the top, with the Wadden Sea on one side and the IJsselmeer on the other.",
+    },
+    intro: {
+      words: ["dijk", "zee", "klaar", "geleden", "raam"],
+      pills: ["toen", "indirect"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom en Lisa gaan met de bus van Noord-Holland naar Friesland. De weg loopt over een lange dijk: de Afsluitdijk.",
+        en: "Tom and Lisa go by bus from North Holland to Friesland. The road runs over a long dike: the Afsluitdijk.",
+      },
+      {
+        nl: "Links ziet Tom de Waddenzee, rechts ziet hij het IJsselmeer. Lisa legt uit dat het IJsselmeer vroeger ook een zee was: de Zuiderzee.",
+        en: "On the left Tom sees the Wadden Sea, on the right he sees the IJsselmeer. Lisa explains that the IJsselmeer used to be a sea too: the Zuiderzee.",
+      },
+      {
+        nl: "\"{{Toen de dijk klaar was, werd de Zuiderzee een groot meer,|toen}}\" zegt ze. \"Dat was bijna honderd jaar geleden.\"",
+        en: "\"When the dike was finished, the Zuiderzee became a big lake,\" she says. \"That was almost a hundred years ago.\"",
+      },
+      {
+        nl: "{{Tom vraagt hoe lang de dijk is.|indirect}} \"Ongeveer tweeëndertig kilometer,\" zegt Lisa. Tom kijkt uit het raam en ziet bijna alleen water.",
+        en: "Tom asks how long the dike is. \"About thirty-two kilometres,\" says Lisa. Tom looks out of the window and sees almost only water.",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["Toen de dijk klaar was, werd de zee een meer.", "Toen de dijk was klaar, werd de zee een meer.", "Toen de dijk klaar was, de zee werd een meer."], answer: 0 },
+      { q: "What does “geleden” mean in “bijna honderd jaar geleden”?", options: ["ago", "later", "long"], answer: 0 },
+      { q: "Which word fits? “Tom vraagt ___ lang de dijk is.”", options: ["hoe", "of", "wat"], answer: 0 },
+    ],
+  },
+  {
+    id: "statiegeld",
+    title: "Statiegeld",
+    titleEn: "Deposit money",
+    emoji: "♻️",
+    topic: "Everyday life",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Statiegeld: money back for bottles and cans",
+      text: "In the Netherlands you pay a small deposit (statiegeld) on plastic drink bottles (small ones too, since 2021) and on drink cans (since April 2023). You return them to a machine, usually in a supermarket, get a receipt and get the money back. The aim is less litter in the streets.",
+    },
+    intro: {
+      words: ["statiegeld", "fles", "blikje", "automaat", "bonnetje"],
+      pills: ["terwijl", "als"],
+    },
+    paragraphs: [
+      {
+        nl: "Na het feestje heeft Lisa een zak vol lege flessen en blikjes.",
+        en: "After the party Lisa has a bag full of empty bottles and cans.",
+      },
+      {
+        nl: "Ze gooit ze niet weg, want er zit statiegeld op. Dat krijg je terug in de supermarkt.",
+        en: "She does not throw them away, because there is a deposit on them. You get that back in the supermarket.",
+      },
+      {
+        nl: "In de supermarkt staat een automaat. Lisa stopt de flessen en blikjes er één voor één in. {{Terwijl de automaat telt, wacht Tom.|terwijl}}",
+        en: "In the supermarket there is a machine. Lisa puts the bottles and cans in one by one. While the machine counts, Tom waits.",
+      },
+      {
+        nl: "Daarna krijgt Lisa een bonnetje. \"{{Als je het bonnetje bij de kassa laat zien, krijg je je geld terug,|als}}\" zegt ze. Tom vindt het een goed idee: zo liggen er minder blikjes op straat.",
+        en: "Then Lisa gets a receipt. \"If you show the receipt at the till, you get your money back,\" she says. Tom thinks it is a good idea: that way there are fewer cans in the street.",
+      },
+    ],
+    quiz: [
+      { q: "What does “statiegeld” mean in “er zit statiegeld op”?", options: ["a deposit", "a discount", "a fine"], answer: 0 },
+      { q: "Which word fits? “Als je het bonnetje laat zien, ___ je je geld terug.”", options: ["krijg", "krijgt", "krijgen"], answer: 0 },
+      { q: "What does “één voor één” mean in “Ze stopt ze één voor één in de automaat”?", options: ["one by one", "one for one euro", "all together"], answer: 0 },
+    ],
+  },
 ];
