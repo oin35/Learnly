@@ -21,6 +21,7 @@ const PATHS = {
   calendar: ["M3 5h18v16H3z", "M3 10h18", "M8 3v4", "M16 3v4"],
   checklist: ["M10 6h11", "M10 12h11", "M10 18h11", "M3 6l1.5 1.5L7 5", "M3 12l1.5 1.5L7 11", "M3 18l1.5 1.5L7 17"],
   note: ["M4 3h12l4 4v14H4z", "M8 11h8", "M8 15h8", "M8 7h4"],
+  archive: ["M3 4h18v5H3z", "M5 9v11h14V9", "M10 13h4"],
   flip: ["M3 12a9 9 0 0 1 15-6.7L21 8", "M21 3v5h-5", "M21 12a9 9 0 0 1-15 6.7L3 16", "M3 21v-5h5"],
 } as const;
 

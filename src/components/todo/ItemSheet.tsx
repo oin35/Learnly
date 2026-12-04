@@ -122,6 +122,19 @@ export function ItemSheet({ item, onClose, onOpen }: { item: Item; onClose: () =
         </div>
       )}
 
+      {isNote && (
+        <button
+          type="button"
+          className="btn btn-ghost btn-block item-archive"
+          onClick={() => {
+            save();
+            dispatch({ type: "itemPut", item: { ...(state.items[item.id] ?? item), archived: !item.archived, t: Date.now() + 1 } });
+            onClose();
+          }}
+        >
+          {item.archived ? "Bring back from archive" : "Move to archive"}
+        </button>
+      )}
       <div className="item-delete">
         {sure ? (
           <p>

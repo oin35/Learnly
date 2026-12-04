@@ -595,3 +595,13 @@ textarea.add-input { resize: none; padding: 11px 14px; line-height: 1.4; field-s
 .tag-chip { color: var(--accent); }
 .date-picks .tag-chip:not(.on) { color: var(--text); }
 .link.danger { color: var(--bad); }
+.archive-btn {
+  flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 12px; cursor: pointer;
+  border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--muted); font: inherit; font-size: 0.85rem; font-weight: 600;
+}
+.archive-btn.on { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.archive-head { margin: 4px 0 10px; font-size: 0.85rem; }
+.note-row { align-items: flex-start; }
+.note-date { padding-top: 3px; }
+.note-archive { margin: -6px -8px -6px 0; flex: none; }
+.item-archive { margin-top: 10px; }

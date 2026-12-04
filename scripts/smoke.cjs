@@ -78,6 +78,12 @@ const check = (ok, msg) => { console.log(`${ok ? "ok  " : "FAIL"}: ${msg}`); if 
     await page.getByRole("textbox", { name: "New note" }).fill("Mont Blanc 4,806 m");
     await page.getByRole("button", { name: "Add: New note" }).click();
     check((await page.locator(".note-row strong").first().innerText()) === "4,806 m", "a note is added, with its value in bold");
+    const before = await page.locator(".note-row").count();
+    await page.locator(".note-row", { hasText: "Mont Blanc" }).locator(".note-archive").click();
+    check((await page.locator(".note-row").count()) === before - 1, "a note moves to the archive");
+    await page.locator(".archive-btn").click();
+    check((await page.locator(".note-row").innerText()).includes("Mont Blanc"), "the archive shows it");
+    await page.locator(".archive-btn").click();
     await page.locator("button.brand").click();
     await page.locator(".section-row", { hasText: "Dutch class" }).click();
     check((await page.locator(".brand-name").innerText()).includes("Dutch Class"), "back to the Dutch class");

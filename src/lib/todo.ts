@@ -14,6 +14,8 @@ export interface Item {
   /** Local date YYYY-MM-DD: a follow-up date (topic, step) or the note's date */
   date?: string;
   done?: boolean;
+  /** A note moved to the archive: out of the way, but kept and searchable there */
+  archived?: boolean;
   /** When it was made (ms) */
   created: number;
   /** When it last changed (ms): the newest change wins when devices sync */
@@ -47,6 +49,7 @@ export function sanitizeItems(raw: unknown): Items {
       ...(typeof i.parent === "string" ? { parent: i.parent } : {}),
       ...(typeof i.date === "string" && DATE.test(i.date) ? { date: i.date } : {}),
       ...(i.done === true ? { done: true } : {}),
+      ...(i.archived === true ? { archived: true } : {}),
       ...(i.del === true ? { del: true } : {}),
     };
   }
@@ -81,7 +84,7 @@ export function deleteItem(items: Items, id: string, now: number): Items {
 /** Notes linked to a topic or step, oldest first (the order they were written). */
 export function notesOf(items: Items, id: string): Item[] {
   return live(items)
-    .filter((i) => i.kind === "note" && i.parent === id)
+    .filter((i) => i.kind === "note" && i.parent === id && !i.archived)
     .sort((a, b) => a.created - b.created);
 }
 
