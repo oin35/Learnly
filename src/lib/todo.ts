@@ -63,13 +63,40 @@ export function mergeItems(a: Items, b: Items): Items {
   return out;
 }
 
-/** Delete an item (a topic takes its steps with it). */
+/** Delete an item: a topic takes its steps with it. Notes linked to what is deleted stay, unlinked. */
 export function deleteItem(items: Items, id: string, now: number): Items {
   const out = { ...items };
+  const gone = new Set([id]);
+  for (const it of Object.values(items)) if (it.kind === "step" && it.parent === id) gone.add(it.id);
   for (const it of Object.values(items)) {
-    if (it.id === id || it.parent === id) out[it.id] = { ...it, del: true, t: now };
+    if (gone.has(it.id)) out[it.id] = { ...it, del: true, t: now };
+    else if (it.kind === "note" && it.parent && gone.has(it.parent)) {
+      const { parent: _p, ...rest } = it;
+      out[it.id] = { ...rest, t: now };
+    }
   }
   return out;
+}
+
+/** Notes linked to a topic or step, oldest first (the order they were written). */
+export function notesOf(items: Items, id: string): Item[] {
+  return live(items)
+    .filter((i) => i.kind === "note" && i.parent === id)
+    .sort((a, b) => a.created - b.created);
+}
+
+/** What a note is linked to, as text: "Closing Germany › Vodafone cancel", or null. */
+export function linkLabel(items: Items, note: Item): string | null {
+  const to = note.parent ? items[note.parent] : undefined;
+  if (!to || to.del) return null;
+  const topic = to.kind === "step" && to.parent ? items[to.parent] : undefined;
+  return topic && !topic.del ? `${topic.text} › ${to.text}` : to.text;
+}
+
+/** A local date `days` after `from` (YYYY-MM-DD). */
+export function addDays(from: string, days: number): string {
+  const [y, m, d] = from.split("-").map(Number);
+  return today(new Date(y, m - 1, d + days, 12).getTime());
 }
 
 export const live = (items: Items) => Object.values(items).filter((i) => !i.del);

@@ -83,10 +83,11 @@ export function EnglishWordsTab({ goVocab }: { goVocab: () => void }) {
         <div className="en-actions">
           <button
             className={`btn ${saved ? "btn-ghost" : "btn-primary"}`}
+            aria-label={saved ? "Saved to vocabulary. Tap to remove" : "Save to vocabulary"}
             onClick={() => dispatch(saved ? { type: "enUnsave", id: next.word } : { type: "enSave", id: next.word, now: Date.now() })}
           >
             <Icon name={saved ? "check" : "plus"} size={18} />
-            {saved ? "Saved to vocabulary (tap to remove)" : "Save to vocabulary"}
+            {saved ? "Saved" : "Save to vocabulary"}
           </button>
           <button className="btn btn-ghost" onClick={() => dispatch({ type: "enPass", id: next.word, now: Date.now() })}>
             Next <Icon name="arrow" size={18} />

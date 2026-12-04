@@ -2,7 +2,7 @@ import { describe, expect, it } from "vitest";
 import { initialState, reducer, sanitize } from "./state";
 import { mergeStates } from "./sync";
 import {
-  addTag, allTags, icsFor, isOverdue, matches, mergeItems, pieces, sanitizeItems, shortDate, sortNotes, sortTopics, stepsOf, tagsOf, topicDone,
+  addDays, addTag, allTags, icsFor, linkLabel, notesOf, isOverdue, matches, mergeItems, pieces, sanitizeItems, shortDate, sortNotes, sortTopics, stepsOf, tagsOf, topicDone,
   type Item, type Items,
 } from "./todo";
 import { buildEnQuiz } from "./enquiz";
@@ -35,6 +35,19 @@ describe("to-do & notes: syncing two devices", () => {
     expect(m.items.topic.del).toBe(true);
     expect(m.items.step.del).toBe(true); // a topic takes its steps with it
     expect(stepsOf(m.items, "topic")).toEqual([]);
+  });
+
+  it("deleting a to-do keeps its notes, unlinked", () => {
+    let s = put(undefined, item("t", "topic", 1, { text: "Closing Germany" }));
+    s = put(s, item("s", "step", 2, { parent: "t", text: "Vodafone cancel" }));
+    s = put(s, item("n", "note", 3, { parent: "s", text: "contract 12345" }));
+    expect(notesOf(s.items, "s").map((n) => n.id)).toEqual(["n"]);
+    expect(linkLabel(s.items, s.items.n)).toBe("Closing Germany › Vodafone cancel");
+    s = reducer(s, { type: "itemDelete", id: "t", now: 9 });
+    expect(s.items.s.del).toBe(true);
+    expect(s.items.n.del).toBeUndefined();
+    expect(s.items.n.parent).toBeUndefined();
+    expect(linkLabel(s.items, s.items.n)).toBeNull();
   });
 
   it("survives a round trip through storage, and drops malformed items", () => {
@@ -94,6 +107,7 @@ describe("to-do & notes: rules", () => {
   });
 
   it("dates: overdue, short labels and a calendar file", () => {
+    expect(addDays("2026-12-28", 7)).toBe("2027-01-04");
     expect(isOverdue("2026-12-03", "2026-12-04")).toBe(true);
     expect(isOverdue("2026-12-04", "2026-12-04")).toBe(false);
     expect(shortDate("2026-12-12", "2026-12-04")).toBe("12 Dec");

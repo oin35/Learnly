@@ -31,12 +31,13 @@ being able to handle basic daily situations: ordering a coffee, shopping, asking
 The app always opens on the Dutch class. Tapping the logo in the top bar opens a section picker. Every section uses the
 Dutch class design; only the title and the colour change. Sync covers every section with the same key.
 
-- **English words** (blue): one less common English word per card with its meaning, the Turkish meaning and two example
-  sentences; **Save to vocabulary** and **Next**. Saved words get the same 3-choice quiz and spaced review as the Dutch words.
+- **Becoming Shakespeare** (English words, blue): one less common English word per card with its meaning, the Turkish meaning and two example
+  sentences; **Save to vocabulary** (then “Saved”) and **Next**. Saved words get the same 3-choice quiz and spaced review as the Dutch words.
   Words live in `src/data/english.ts`; the daily run adds 3.
-- **To-do & Notes** (BETA, Pantone 504 C): topics with steps and follow-up dates (a passed date is filled in the section
-  colour; tapping a date adds it to the phone calendar), a *Show done* switch and search; short notes that get today's date
-  (changeable), with `#tags` that link a topic to its notes. Values like *€612.40* or *4,806 m* show in bold. Syncing two
+- **To-do & Notes** (BETA, Pantone 504 C): topics with steps and follow-up dates (quick chips: Today, Tomorrow, Next week,
+  Pick date; a passed date is filled in the section colour; tapping a date adds it to the phone calendar), a *Show done*
+  switch and search. Tap a topic or step to edit it and add notes to it: they show under it and in the Notes tab (with
+  what they belong to). Notes get today's date (changeable); optional `#tags` group them. Values like *€612.40* or *4,806 m* show in bold. Syncing two
   devices merges item by item: the newest change wins and deletions are remembered (`src/lib/todo.ts`).
 
 ## Where it runs

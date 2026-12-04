@@ -42,10 +42,11 @@ const check = (ok, msg) => { console.log(`${ok ? "ok  " : "FAIL"}: ${msg}`); if 
 
     // English words: the logo opens the section picker
     await page.locator("button.brand").click();
-    await page.locator(".section-row", { hasText: "English words" }).click();
-    check((await page.locator(".brand-name").innerText()) === "English words", "the logo switches to English words");
+    await page.locator(".section-row", { hasText: "Becoming Shakespeare" }).click();
+    check((await page.locator(".brand-name").innerText()) === "Becoming Shakespeare", "the logo switches to the English words");
     const word = await page.locator(".en-word").innerText();
     await page.getByRole("button", { name: "Save to vocabulary" }).click();
+    check((await page.locator(".en-actions .btn").first().innerText()).trim() === "Saved", "the save button then reads “Saved”");
     await page.getByRole("button", { name: /^Next/ }).click();
     check((await page.locator(".en-word").innerText()) !== word, `a word (“${word}”) is saved and Next shows the next one`);
     await page.locator(".tab", { hasText: "Vocabulary" }).click();
@@ -56,20 +57,27 @@ const check = (ok, msg) => { console.log(`${ok ? "ok  " : "FAIL"}: ${msg}`); if 
     // To-do & Notes
     await page.locator("button.brand").click();
     await page.locator(".section-row", { hasText: "To-do" }).click();
-    await page.getByLabel("New topic").fill("Move house #move");
-    await page.getByLabel("New topic").press("Enter");
+    await page.getByRole("textbox", { name: "New topic" }).fill("Move house #move");
+    await page.getByRole("button", { name: "Add: New topic" }).click();
     await page.getByRole("button", { name: "+ Add a step" }).click();
-    await page.getByLabel(/New step for/).fill("Book the van");
-    await page.getByLabel(/New step for/).press("Enter");
-    await page.getByLabel(/New step for/).blur();
+    await page.getByRole("textbox", { name: /New step for/ }).fill("Book the van");
+    await page.getByRole("button", { name: "Tomorrow" }).click();
+    await page.getByRole("textbox", { name: /New step for/ }).press("Enter");
+    check((await page.locator(".todo-step .date-chip").count()) === 1, "a step is added with a quick date");
+    await page.getByText("Book the van").click();
+    await page.getByRole("textbox", { name: "Note for Book the van" }).fill("Van rental €89 a day");
+    await page.getByRole("button", { name: "Add: Note for Book the van" }).click();
+    await page.getByRole("button", { name: "Done", exact: true }).click();
+    check((await page.locator(".todo-step .todo-note").innerText()).includes("€89"), "a note added to a step shows under it");
     await page.getByRole("checkbox", { name: "Done: Book the van" }).click();
     check((await page.locator(".todo-card").count()) === 0, "a topic whose steps are all done moves out of view");
     await page.getByText("Show done").click();
     check((await page.locator(".todo-card").count()) === 1, "Show done brings it back");
     await page.locator(".tab", { hasText: "Notes" }).click();
-    await page.getByLabel("New note").fill("Van rental €89 a day #move");
-    await page.getByLabel("New note").press("Enter");
-    check((await page.locator(".note-row strong").innerText()) === "€89", "a note is added, with its value in bold");
+    check((await page.locator(".note-row .note-link").innerText()).includes("Book the van"), "the step's note is in Notes, with its link");
+    await page.getByRole("textbox", { name: "New note" }).fill("Mont Blanc 4,806 m");
+    await page.getByRole("button", { name: "Add: New note" }).click();
+    check((await page.locator(".note-row strong").first().innerText()) === "4,806 m", "a note is added, with its value in bold");
     await page.locator("button.brand").click();
     await page.locator(".section-row", { hasText: "Dutch class" }).click();
     check((await page.locator(".brand-name").innerText()).includes("Dutch Class"), "back to the Dutch class");
