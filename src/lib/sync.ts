@@ -1,5 +1,6 @@
 import type { VocabCard } from "../types";
-import { sanitize, type AppState } from "./state";
+import { sanitize, type AppState, type EnCard } from "./state";
+import { mergeItems } from "./todo";
 import { SYNC } from "./syncConfig";
 
 /**
@@ -38,7 +39,7 @@ export async function codeFor(key: string): Promise<string> {
 /* ── Merging two devices' progress ─────────────────────────────────────────── */
 const union = (a: string[], b: string[]) => [...new Set([...a, ...b])];
 
-function betterCard(a: VocabCard, b: VocabCard): VocabCard {
+function betterCard<T extends VocabCard | EnCard>(a: T, b: T): T {
   if (a.seen !== b.seen) return a.seen > b.seen ? a : b; // the one reviewed more is further along
   return a.due >= b.due ? a : b;
 }
@@ -50,6 +51,8 @@ export function mergeStates(a: AppState, b: AppState): AppState {
   for (const [id, card] of Object.entries(a.vocab)) vocab[id] = vocab[id] ? betterCard(card, vocab[id]) : card;
   const quiz = { ...b.quiz };
   for (const [id, q] of Object.entries(a.quiz)) if (!quiz[id] || q.score >= quiz[id].score) quiz[id] = q;
+  const enVocab: Record<string, EnCard> = { ...b.en.vocab };
+  for (const [id, card] of Object.entries(a.en.vocab)) enVocab[id] = enVocab[id] ? betterCard(card, enVocab[id]) : card;
   return {
     v: 1,
     saved,
@@ -63,6 +66,9 @@ export function mergeStates(a: AppState, b: AppState): AppState {
     // where the reader is in the deck is a choice, not progress: this device's choice wins when both changed
     startRank: a.startRank,
     again: a.again.filter((id) => saved.includes(id)),
+    en: { vocab: enVocab, passed: union(a.en.passed, b.en.passed) },
+    // to-dos and notes: item by item, the newest change wins (deletions included)
+    items: mergeItems(a.items, b.items),
   };
 }
 

@@ -480,3 +480,96 @@ button.w.saved { background: var(--saved-soft); border-bottom-style: solid; bord
 .lv-next { display: flex; align-items: center; gap: 12px; background: var(--surface-2); border-radius: 12px; padding: 10px 14px; min-height: 64px; }
 .lv-next small { display: block; color: var(--muted); }
 .lv-emoji { font-size: 1.8rem; }
+
+/* ── Sections (Dutch class, English words, To-do & Notes) ─────────────────────
+   Every section uses the Dutch class design; only the accent colour changes. */
+[data-section="nl"] { --logo-bg: #fde8da; }
+[data-section="en"] { --accent: #1d4ed8; --accent-ink: #ffffff; --accent-soft: #dbe6fd; --logo-bg: #dbe6fd; }
+[data-section="todo"] { --accent: #51262f; --accent-ink: #ffffff; --accent-soft: #f1e4e6; --logo-bg: #f1e4e6; } /* Pantone 504 C */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) [data-section="en"] { --accent: #60a5fa; --accent-ink: #0b1220; --accent-soft: #1c2840; }
+  :root:not([data-theme="light"]) [data-section="todo"] { --accent: #d49aa5; --accent-ink: #1f0f12; --accent-soft: #3a2228; }
+}
+:root[data-theme="dark"] [data-section="en"] { --accent: #60a5fa; --accent-ink: #0b1220; --accent-soft: #1c2840; }
+:root[data-theme="dark"] [data-section="todo"] { --accent: #d49aa5; --accent-ink: #1f0f12; --accent-soft: #3a2228; }
+
+button.brand { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: 8px; min-width: 0; cursor: pointer; border-radius: 999px; }
+button.brand:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.beta {
+  display: inline-flex; align-items: center; flex: none; border: 1px solid var(--line); border-radius: 999px;
+  padding: 0 7px; font-size: 0.68rem; font-weight: 600; color: var(--muted); white-space: nowrap; letter-spacing: 0.02em;
+}
+.sections { display: grid; gap: 4px; padding-top: 8px; }
+.section-row {
+  display: flex; align-items: center; gap: 12px; min-height: 60px; padding: 8px 10px; border: 0; border-radius: 12px;
+  background: none; color: var(--text); font: inherit; font-size: 1.05rem; font-weight: 700; text-align: left; cursor: pointer;
+}
+.section-row:hover { background: var(--surface-2); }
+.section-row.on { background: var(--accent-soft); }
+.tabs.tabs-2 { grid-template-columns: repeat(2, 1fr); }
+
+/* English words */
+.en-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 16px; display: grid; gap: 8px; }
+.en-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.en-word { font-size: 2rem; line-height: 1.1; letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.en-meaning { font-size: 1.1rem; line-height: 1.45; }
+.en-tr { color: var(--muted); }
+.en-tr-label { font-size: 0.7rem; font-weight: 800; color: var(--accent); border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; margin-right: 4px; vertical-align: 1px; }
+.en-examples { display: grid; gap: 8px; margin-top: 6px; }
+.en-ex { border-left: 3px solid var(--accent-soft); padding-left: 10px; font-style: italic; line-height: 1.5; }
+.en-ex strong { font-style: normal; color: var(--accent); }
+.en-actions { display: grid; grid-template-columns: 1.6fr 1fr; gap: 10px; margin-top: 14px; }
+.en-prompt-long { font-size: 1.2rem; line-height: 1.4; }
+
+/* To-do & Notes */
+.todo-tools { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+.todo-tools .search { flex: 1; min-width: 0; margin-bottom: 0; }
+.todo-switch { font-size: 0.85rem; color: var(--muted); white-space: nowrap; flex: none; }
+.todo-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; margin-top: 12px; }
+.todo-head { display: flex; align-items: flex-start; gap: 10px; }
+.todo-title { flex: 1; min-width: 0; font-weight: 700; font-size: 1.05rem; line-height: 1.35; cursor: pointer; overflow-wrap: anywhere; }
+.todo-card.done .todo-title { color: var(--muted); text-decoration: line-through; }
+.todo-count { font-size: 0.78rem; margin: 2px 0 4px; }
+.todo-step { display: flex; align-items: flex-start; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+.todo-text { flex: 1; min-width: 0; line-height: 1.4; cursor: pointer; overflow-wrap: anywhere; }
+.todo-step.done .todo-text { color: var(--muted); text-decoration: line-through; }
+.todo-box {
+  flex: none; width: 22px; height: 22px; margin-top: 1px; border-radius: 6px; border: 2px solid var(--muted); background: none;
+  display: grid; place-items: center; padding: 0; cursor: pointer; color: var(--accent-ink);
+}
+.todo-box.on { background: var(--accent); border-color: var(--accent); }
+.todo-add { all: unset; cursor: pointer; display: block; width: 100%; box-sizing: border-box; padding: 8px 0 2px; border-top: 1px solid var(--line); color: var(--accent); font-weight: 600; font-size: 0.9rem; }
+.todo-new-step { border-top: 1px solid var(--line); padding-top: 8px; }
+.todo-new-step .search { margin-bottom: 0; min-height: 40px; }
+.todo-notes { border-top: 1px solid var(--line); margin-top: 6px; padding-top: 6px; display: grid; gap: 4px; }
+.todo-note { display: flex; gap: 8px; align-items: flex-start; color: var(--muted); font-size: 0.88rem; cursor: pointer; }
+.todo-note svg { flex: none; margin-top: 3px; }
+.todo-new { margin-top: 16px; }
+.todo-new .search, .note-new .search { margin-bottom: 8px; }
+.date-chip {
+  flex: none; display: inline-flex; align-items: center; gap: 4px; height: 24px; padding: 0 8px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--line); background: var(--surface); color: var(--muted); font: inherit; font-size: 0.75rem; font-weight: 600; white-space: nowrap;
+}
+.date-chip.late { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.tag-link { all: unset; cursor: pointer; color: var(--accent); font-weight: 600; }
+.tag-link:focus-visible { outline: 2px solid var(--accent); border-radius: 4px; }
+.tag-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.tag-chip {
+  border: 1px solid var(--line); background: var(--surface); color: var(--accent); border-radius: 999px;
+  padding: 2px 10px; font: inherit; font-size: 0.8rem; font-weight: 600; cursor: pointer; min-height: 28px;
+}
+.note-new { margin: 4px 0 8px; }
+.notes { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.note-row {
+  display: flex; gap: 12px; align-items: baseline; background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
+  padding: 10px 14px; cursor: pointer;
+}
+.note-date { flex: none; width: 52px; font-size: 0.75rem; color: var(--muted); font-weight: 600; }
+.note-text { flex: 1; min-width: 0; line-height: 1.45; overflow-wrap: anywhere; }
+.item-edit { display: grid; gap: 10px; }
+.item-edit .search { margin-bottom: 0; }
+.item-text { min-height: 0; padding: 10px 14px; resize: vertical; line-height: 1.4; }
+.item-date { display: grid; gap: 4px; font-weight: 600; font-size: 0.9rem; }
+.item-date-row { display: flex; gap: 8px; align-items: center; }
+.item-delete { justify-self: center; font-size: 0.9rem; color: var(--muted); }
+.link.danger { color: var(--bad); }

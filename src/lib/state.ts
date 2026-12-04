@@ -1,5 +1,11 @@
 import type { VocabCard } from "../types";
-import { newCard, schedule } from "./srs";
+import { newCard, schedule, type SrsCard } from "./srs";
+import { deleteItem, sanitizeItems, type Item, type Items } from "./todo";
+
+/** A saved English word (the word itself is the id). */
+export interface EnCard extends SrsCard {
+  id: string;
+}
 
 export interface AppState {
   v: 1;
@@ -19,6 +25,10 @@ export interface AppState {
   startRank: number;
   /** Saved stories that are back in the reading deck, because the reader rolled back to their level */
   again: string[];
+  /** English words: saved words, and the words already shown (saved or passed with Next) */
+  en: { vocab: Record<string, EnCard>; passed: string[] };
+  /** To-do & Notes (see lib/todo.ts) */
+  items: Items;
 }
 
 export const initialState: AppState = {
@@ -33,6 +43,8 @@ export const initialState: AppState = {
   favPills: [],
   startRank: 0,
   again: [],
+  en: { vocab: {}, passed: [] },
+  items: {},
 };
 
 export type WordInput = Parameters<typeof newCard>[0];
@@ -51,6 +63,14 @@ export type Action =
   | { type: "toggleFavPill"; id: string }
   /** Choose the level to read at. `unskip`: skipped stories that come back into the deck; `again`: saved stories that do */
   | { type: "setStartRank"; rank: number; unskip?: string[]; again?: string[] }
+  | { type: "enSave"; id: string; now: number }
+  | { type: "enUnsave"; id: string }
+  | { type: "enPass"; id: string; now: number }
+  | { type: "enRestart" }
+  | { type: "enReview"; id: string; correct: boolean; now: number }
+  /** Add or change a to-do topic, step or note (the caller sets `t` to now) */
+  | { type: "itemPut"; item: Item }
+  | { type: "itemDelete"; id: string; now: number }
   | { type: "replace"; state: AppState }
   | { type: "reset" };
 
@@ -138,10 +158,43 @@ export function reducer(state: AppState, action: Action): AppState {
       const same = state.startRank === action.rank && skipped.length === state.skipped.length && again.join() === state.again.join();
       return same ? state : { ...state, startRank: action.rank, skipped, again };
     }
+    case "enSave": {
+      if (state.en.vocab[action.id]) return state;
+      const card: EnCard = { id: action.id, addedAt: action.now, box: 0, due: action.now, seen: 0, correct: 0 };
+      return {
+        ...state,
+        en: { ...state.en, vocab: { ...state.en.vocab, [action.id]: card } },
+        days: withDay(state.days, action.now),
+      };
+    }
+    case "enUnsave": {
+      const { [action.id]: _removed, ...rest } = state.en.vocab;
+      return { ...state, en: { ...state.en, vocab: rest } };
+    }
+    case "enPass":
+      return state.en.passed.includes(action.id)
+        ? state
+        : { ...state, en: { ...state.en, passed: [...state.en.passed, action.id] }, days: withDay(state.days, action.now) };
+    case "enRestart":
+      return { ...state, en: { ...state.en, passed: [] } };
+    case "enReview": {
+      const card = state.en.vocab[action.id];
+      if (!card) return state;
+      return {
+        ...state,
+        en: { ...state.en, vocab: { ...state.en.vocab, [card.id]: schedule(card, action.correct, action.now) } },
+        days: withDay(state.days, action.now),
+      };
+    }
+    case "itemPut":
+      return { ...state, items: { ...state.items, [action.item.id]: action.item } };
+    case "itemDelete":
+      return { ...state, items: deleteItem(state.items, action.id, action.now) };
     case "replace":
       return action.state;
     case "reset":
-      return initialState;
+      // "Reset progress" in the Dutch class resets the Dutch class only: English words, to-dos and notes stay
+      return { ...initialState, en: state.en, items: state.items };
   }
 }
 
@@ -191,7 +244,22 @@ export function sanitize(raw: unknown): AppState | null {
     favPills: list(p.favPills),
     again: list(p.again).filter((id) => saved.includes(id)),
     startRank: typeof p.startRank === "number" && Number.isFinite(p.startRank) && p.startRank >= 0 && p.startRank <= 20 ? p.startRank : 0,
+    en: sanitizeEn(p.en),
+    items: sanitizeItems(p.items),
   };
+}
+
+function sanitizeEn(raw: unknown): AppState["en"] {
+  const e = (raw && typeof raw === "object" ? raw : {}) as Partial<AppState["en"]>;
+  const vocab: Record<string, EnCard> = {};
+  if (e.vocab && typeof e.vocab === "object") {
+    for (const [id, c] of Object.entries(e.vocab)) {
+      const k = c as Partial<EnCard> | null;
+      if (k && k.id === id && [k.addedAt, k.box, k.due, k.seen, k.correct].every((n) => typeof n === "number")) vocab[id] = k as EnCard;
+    }
+  }
+  const passed = Array.isArray(e.passed) ? e.passed.filter((x): x is string => typeof x === "string") : [];
+  return { vocab, passed };
 }
 
 export function loadState(storage: KV | null = defaultStorage()): AppState {

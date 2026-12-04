@@ -1,0 +1,143 @@
+/**
+ * English words: less common words you meet in articles more than in conversation.
+ * Each word has a short English meaning, the Turkish meaning and two example sentences that use the word itself.
+ * The daily run adds 3 new words at the END of this list (see docs/DAILY-RUN.md).
+ */
+export type EnPos = "noun" | "verb" | "adjective" | "adverb";
+
+export interface EnWord {
+  /** The word itself, lowercase; also its id */
+  word: string;
+  pos: EnPos;
+  /** A short, plain English meaning */
+  en: string;
+  /** Turkish meaning (one or two common translations) */
+  tr: string;
+  /** Two example sentences that contain the word exactly as written above */
+  examples: [string, string];
+}
+
+export const englishWords: EnWord[] = [
+  {
+    word: "frugality",
+    pos: "noun",
+    en: "being careful not to spend more money than needed",
+    tr: "tutumluluk",
+    examples: [
+      "Her frugality allowed her to retire at fifty.",
+      "The company praised frugality, yet its managers still flew business class.",
+    ],
+  },
+  {
+    word: "remedy",
+    pos: "noun",
+    en: "a way to fix a problem; also a medicine",
+    tr: "çare, çözüm",
+    examples: [
+      "There is no quick remedy for slow economic growth.",
+      "My grandmother swore by honey and lemon as a remedy for a sore throat.",
+    ],
+  },
+  {
+    word: "redundant",
+    pos: "adjective",
+    en: "not needed, because something else already does the job",
+    tr: "gereksiz, fazla",
+    examples: [
+      "Cut the redundant sentences and the report will be half as long.",
+      "The old server became redundant once everything moved to the cloud.",
+    ],
+  },
+  {
+    word: "ubiquitous",
+    pos: "adjective",
+    en: "found everywhere",
+    tr: "her yerde bulunan, yaygın",
+    examples: [
+      "Smartphones have become ubiquitous in less than twenty years.",
+      "Bicycles are ubiquitous in Dutch cities.",
+    ],
+  },
+  {
+    word: "mitigate",
+    pos: "verb",
+    en: "to make something bad less serious",
+    tr: "hafifletmek, azaltmak",
+    examples: [
+      "New dikes help mitigate the risk of flooding.",
+      "The bank tried to mitigate its losses by selling the shares early.",
+    ],
+  },
+  {
+    word: "scrutiny",
+    pos: "noun",
+    en: "careful and detailed examination",
+    tr: "titiz inceleme, sıkı denetim",
+    examples: [
+      "The deal is now under scrutiny by the competition authority.",
+      "His story did not survive close scrutiny.",
+    ],
+  },
+  {
+    word: "candid",
+    pos: "adjective",
+    en: "honest and direct, even when the truth is unpleasant",
+    tr: "açık sözlü, samimi",
+    examples: [
+      "In a candid interview, the CEO admitted the launch had failed.",
+      "Thank you for your candid feedback on my presentation.",
+    ],
+  },
+  {
+    word: "meticulous",
+    pos: "adjective",
+    en: "very careful about every detail",
+    tr: "titiz, çok dikkatli",
+    examples: [
+      "The restoration of the painting took two years of meticulous work.",
+      "She keeps meticulous records of every expense.",
+    ],
+  },
+  {
+    word: "ambiguous",
+    pos: "adjective",
+    en: "possible to understand in more than one way",
+    tr: "belirsiz, iki anlamlı",
+    examples: [
+      "The contract was ambiguous about who pays for repairs.",
+      "His answer was deliberately ambiguous.",
+    ],
+  },
+  {
+    word: "pragmatic",
+    pos: "adjective",
+    en: "dealing with problems in a practical, realistic way",
+    tr: "pragmatik, gerçekçi",
+    examples: [
+      "The minister took a pragmatic approach and dropped the costly plan.",
+      "Renting first was a pragmatic choice before buying a house.",
+    ],
+  },
+  {
+    word: "resilient",
+    pos: "adjective",
+    en: "able to recover quickly after something difficult",
+    tr: "dayanıklı, çabuk toparlanan",
+    examples: [
+      "The local economy proved resilient after the crisis.",
+      "Children are often more resilient than adults expect.",
+    ],
+  },
+  {
+    word: "scarcity",
+    pos: "noun",
+    en: "a situation in which there is not enough of something",
+    tr: "kıtlık, azlık",
+    examples: [
+      "The scarcity of housing pushes rents up every year.",
+      "Water scarcity is a growing problem in southern Europe.",
+    ],
+  },
+];
+
+export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

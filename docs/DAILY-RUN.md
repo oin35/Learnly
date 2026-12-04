@@ -28,6 +28,12 @@ In `src/data/stories.ts` (append two stories), `src/data/dictionary.ts` (every n
 Follow `docs/CURRICULUM.md`. Then run `npm test` and fix everything it reports, for example missing dictionary words,
 unknown or unused pills, too many words, wrong difficulty, missing insight. (Audio failures are expected until step 4.)
 
+### 3b. Three English words
+Append **3 new words** at the end of `src/data/english.ts` (English words section of the app). Pick less common words you
+meet in articles more than in conversation (like *remedy*, *frugality*, *redundant*); never repeat a word already in the list.
+Each word gets: `pos`, a short plain English meaning, the **Turkish meaning** (one or two common translations; check them
+carefully) and **two example sentences that contain the word exactly as written**. No audio. `npm test` checks the format.
+
 ## 4. Record the audio
 ```bash
 bash scripts/setup-audio.sh                       # first time on this machine: Piper + the Dutch voice
@@ -58,4 +64,4 @@ All three must pass. If something fails, fix it. If you cannot fix it, **do not 
   unsure about, and how you checked it. Add lessons to `docs/TEACHER-NOTES.md`.
 - `git add -A && git commit` (clear message) and `git push origin claude/zen-faraday-5mk9rj`. Do not open a pull request.
 - Finish with a short report to the owner (this becomes the notification): the two titles, difficulty, the culture insight in one
-  line each, and any warning. If this run moved from A1 to A2, say so. If a story reached A2 10, say: *"A2 scale complete. Waiting for your go to start B1."*
+  line each, the three new English words, and any warning. If this run moved from A1 to A2, say so. If a story reached A2 10, say: *"A2 scale complete. Waiting for your go to start B1."*

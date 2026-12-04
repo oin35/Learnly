@@ -46,7 +46,7 @@ export function Logo({ size = 36 }: { size?: number }) {
           <circle cx="32" cy="32" r="32" />
         </clipPath>
       </defs>
-      <circle cx="32" cy="32" r="32" fill="#fde8da" />
+      <circle cx="32" cy="32" r="32" fill="#fde8da" style={{ fill: "var(--logo-bg, #fde8da)" }} />
       <g clipPath="url(#logo-clip)">
         {/* jacket and lapels */}
         <path d="M4 66 C4 52 14 47 24 45 L40 45 C50 47 60 52 60 66 Z" fill="#1d1f27" />

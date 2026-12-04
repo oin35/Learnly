@@ -26,6 +26,19 @@ being able to handle basic daily situations: ordering a coffee, shopping, asking
 - **Extras**: show/hide English translation per story, a 2-question comprehension check, a daily streak, dark mode.
 - Everything is stored in the browser (`localStorage`). No account, no backend.
 
+## More sections (tap the logo)
+
+The app always opens on the Dutch class. Tapping the logo in the top bar opens a section picker. Every section uses the
+Dutch class design; only the title and the colour change. Sync covers every section with the same key.
+
+- **English words** (blue): one less common English word per card with its meaning, the Turkish meaning and two example
+  sentences; **Save to vocabulary** and **Next**. Saved words get the same 3-choice quiz and spaced review as the Dutch words.
+  Words live in `src/data/english.ts`; the daily run adds 3.
+- **To-do & Notes** (BETA, Pantone 504 C): topics with steps and follow-up dates (a passed date is filled in the section
+  colour; tapping a date adds it to the phone calendar), a *Show done* switch and search; short notes that get today's date
+  (changeable), with `#tags` that link a topic to its notes. Values like *€612.40* or *4,806 m* show in bold. Syncing two
+  devices merges item by item: the newest change wins and deletions are remembered (`src/lib/todo.ts`).
+
 ## Where it runs
 
 - **Website:** https://oin35.github.io/Learnly/ (GitHub Pages). `.github/workflows/pages.yml` tests, builds and deploys on every push.
