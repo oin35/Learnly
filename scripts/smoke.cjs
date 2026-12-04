@@ -42,8 +42,8 @@ const check = (ok, msg) => { console.log(`${ok ? "ok  " : "FAIL"}: ${msg}`); if 
 
     // English words: the logo opens the section picker
     await page.locator("button.brand").click();
-    await page.locator(".section-row", { hasText: "Becoming Shakespeare" }).click();
-    check((await page.locator(".brand-name").innerText()) === "Becoming Shakespeare", "the logo switches to the English words");
+    await page.locator(".section-row", { hasText: "Shakespeare" }).click();
+    check((await page.locator(".brand-name").innerText()) === "Shakespeare", "the logo switches to the English words");
     const word = await page.locator(".en-word").innerText();
     await page.getByRole("button", { name: "Save to vocabulary" }).click();
     check((await page.locator(".en-actions .btn").first().innerText()).trim() === "Saved", "the save button then reads “Saved”");

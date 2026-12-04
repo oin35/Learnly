@@ -46,10 +46,10 @@ const TODO_TABS: { id: TodoTabId; label: string; icon: IconName }[] = [
 type Section = "nl" | "en" | "todo";
 const SECTIONS: { id: Section; name: string; beta?: boolean }[] = [
   { id: "nl", name: "Dutch class" },
-  { id: "en", name: "Becoming Shakespeare" },
+  { id: "en", name: "Shakespeare" },
   { id: "todo", name: "To-do & Notes", beta: true },
 ];
-const TITLES: Record<Section, string> = { nl: "Don Pablo’s Dutch Class", en: "Becoming Shakespeare", todo: "To-do & Notes" };
+const TITLES: Record<Section, string> = { nl: "Don Pablo’s Dutch Class", en: "Shakespeare", todo: "To-do & Notes" };
 
 function Shell() {
   const [section, setSection] = useState<Section>("nl");

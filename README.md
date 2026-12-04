@@ -31,7 +31,7 @@ being able to handle basic daily situations: ordering a coffee, shopping, asking
 The app always opens on the Dutch class. Tapping the logo in the top bar opens a section picker. Every section uses the
 Dutch class design; only the title and the colour change. Sync covers every section with the same key.
 
-- **Becoming Shakespeare** (English words, blue): one less common English word per card with its meaning, the Turkish meaning and two example
+- **Shakespeare** (English words, blue): one less common English word per card with its meaning, the Turkish meaning and two example
   sentences; **Save to vocabulary** (then “Saved”) and **Next**. Saved words get the same 3-choice quiz and spaced review as the Dutch words.
   Words live in `src/data/english.ts`; the daily run adds 3.
 - **To-do & Notes** (BETA, Pantone 504 C): topics with steps and follow-up dates (quick chips: Today, Tomorrow, Next week,
