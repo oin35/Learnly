@@ -8,7 +8,8 @@
    TYPE system sans, as in the app
    LAYOUT each page: phone on the left, notes on the right; stacked on a phone */
 :root{color-scheme:light dark;--bg:light-dark(#fbf7f1,#14161b);--surface:light-dark(#fff,#1d2027);--ink:light-dark(#1f2430,#eceef2);--muted:light-dark(#5f6675,#a3acbb);--line:light-dark(#e6dfd2,#30343e);--bad:light-dark(#b91c1c,#f87171);--bad-soft:light-dark(#fee2e2,#3a1c1c);--nl:light-dark(#c2410c,#fb923c);--nl-soft:light-dark(#fde8da,#3a2a1c);--en:light-dark(#1d4ed8,#60a5fa);--en-soft:light-dark(#dbe6fd,#1c2840);--td:light-dark(#51262f,#d49aa5);--td-soft:light-dark(#f1e4e6,#3a2228);--late:light-dark(#dc2626,#f87171)}
-.beta{display:inline-block;font-size:9px;font-weight:800;letter-spacing:.04em;color:var(--td);border:1.5px solid currentColor;border-radius:5px;padding:0 4px;margin-left:6px;vertical-align:2px}
+.beta{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:0 7px;font-size:11px;font-weight:600;color:var(--muted);margin-left:6px;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px}.chips span{border:1px solid var(--line);border-radius:999px;padding:1px 9px;font-size:12px;font-weight:600;color:var(--c);background:var(--surface)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
@@ -56,7 +57,7 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
 .step{display:flex;gap:9px;align-items:flex-start;padding:6px 0;border-top:1px solid var(--line)}
 .box{width:18px;height:18px;border-radius:5px;border:2px solid var(--muted);flex:none;margin-top:1px}
 .date{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:999px;padding:0 7px;font-size:12px;font-weight:600;color:var(--muted);white-space:nowrap}
-.date.late{color:#fff;border-color:var(--late);background:var(--late)}
+.date.late{color:#fff;border-color:var(--td);background:var(--td)}
 .cal{width:12px;height:12px}
 .add{color:var(--c);font-weight:600;font-size:13px;padding-top:6px;border-top:1px solid var(--line)}
 .tag{color:var(--c);font-weight:600}
@@ -73,7 +74,7 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
 
 <div class="band">
   <h1>The everything app, page by page</h1>
-  <p class="lead">Version 3: “+ Add to vocab”, Pantone 504 C for To-do &amp; Notes, and a BETA mark on it. The dashed boxes are now my proposals for the open questions. The Dutch class stays exactly as it is. Every other section copies its design; only the title and the colour change. All screens are mock-ups with sample content.</p>
+  <p class="lead">Version 4: “Save to vocabulary” as in the Dutch class, overdue dates in 504 C, a quieter BETA mark, and quick tag chips. The dashed boxes are now my proposals for the open questions. The Dutch class stays exactly as it is. Every other section copies its design; only the title and the colour change. All screens are mock-ups with sample content.</p>
 
   <section class="page">
     <div class="phone">
@@ -124,14 +125,14 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
           <p style="margin:0 0 8px"><b>TR</b> tutumluluk</p>
           <div class="ex">Her frugality allowed her to retire at fifty.</div>
           <div class="ex">The company praised frugality, yet its managers flew business class.</div>
-          <div style="margin-top:14px;display:flex;gap:8px"><span class="btn">+ Add to vocab</span><span class="btn ghost">Next</span></div>
+          <div style="margin-top:14px;display:flex;gap:8px"><span class="btn">+ Save to vocabulary</span><span class="btn ghost">Next</span></div>
         </div>
       </div>
       <div class="tabs"><span class="on">Words</span><span>Saved</span><span>Quiz<i class="badge">3</i></span></div>
     </div>
     <div>
       <h2><span class="n">3.</span> English words</h2>
-      <p>The Dutch class design in blue: the same top bar with sync button and streak, the same cards, buttons and tab bar with counters. Each card shows the word, its English meaning, the Turkish meaning and two example sentences. Two buttons: <b>+ Add to vocab</b> and <b>Next</b>.</p>
+      <p>The Dutch class design in blue: the same top bar with sync button and streak, the same cards, buttons and tab bar with counters. Each card shows the word, its English meaning, the Turkish meaning and two example sentences. Two buttons: <b>Save to vocabulary</b> (the same words as the Dutch class; once saved it reads “Saved to vocabulary (tap to remove)”) and <b>Next</b>.</p>
       <div class="ok"><b>Decided</b>3 new words per daily run. A light quiz on saved words, reusing the Dutch word quiz (no extra weight). Blue is this section’s colour, used everywhere the Dutch class uses orange.</div>
     </div>
   </section>
@@ -150,14 +151,15 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
         </div>
         <div class="card"><div class="row" style="justify-content:space-between"><h3>Tax return</h3><span class="date"><svg class="cal"><use href="#ca"/></svg>1 Mar</span></div><div class="add">+ Add a step</div></div>
         <div class="input" style="flex:none">+ New topic…</div>
+        <div class="chips"><span>#move</span><span>#tax</span><span>#travel</span></div>
       </div>
       <div class="tabs"><span class="on">To-do</span><span>Notes</span></div>
     </div>
     <div>
       <h2><span class="n">4.</span> To-do: topics and their steps</h2>
-      <p>A search bar on top, and a <b>Show done</b> switch instead of a Done tab. Each topic has a follow-up date; each step can have its own. Steps can be ticked in any order. A date that has passed turns into a bright red chip, so it never blends with the wine colour. The small calendar mark on a date adds it to the iPhone Calendar.</p>
-      <div class="ok"><b>Decided</b>Free order, overdue in red, Show done switch, search, calendar button on dates.</div>
-      <div class="bs"><b>Proposal</b>“+ New topic…” at the bottom of the list: type and press enter. “+ Add a step” inside each topic does the same for steps. Tap any title or step to edit it, set a date, or delete it. Nothing else to learn.</div>
+      <p>A search bar on top, and a <b>Show done</b> switch instead of a Done tab. Each topic has a follow-up date; each step can have its own. Steps can be ticked in any order. A date that has passed is filled in 504 C; other dates stay plain grey. The small calendar mark on a date adds it to the iPhone Calendar.</p>
+      <div class="ok"><b>Decided</b>Free order, overdue filled in 504 C, Show done switch, search, calendar button on dates.</div>
+      <div class="bs"><b>Proposal</b>“+ New topic…” at the bottom of the list: type and press enter. “+ Add a step” inside each topic does the same for steps. Tap any title or step to edit it, set a date, or delete it. While typing, your existing tags appear as chips: tap one to add it. Nothing else to learn.</div>
     </div>
   </section>
 
@@ -167,7 +169,8 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
       <div class="top"><svg class="logo"><use href="#lg"/></svg><b>To-do &amp; Notes</b><span class="beta">BETA</span><div class="acts"><span class="cloud"><svg width="16" height="16"><use href="#cl"/></svg></span></div></div>
       <div class="body">
         <div class="input" style="flex:none">Search</div>
-        <div class="input" style="flex:none">Write a note… use #tags</div>
+        <div class="input" style="flex:none">Write a note…</div>
+        <div class="chips"><span>#travel</span><span>#stock</span><span>#move</span></div>
         <div class="card note"><div class="d">4 Dec<br>2026</div><div>Mont Blanc: 4,806 m <span class="tag">#travel</span></div></div>
         <div class="card note"><div class="d">2 Dec<br>2026</div><div>ASML closed at €612.40 <span class="tag">#stock</span></div></div>
         <div class="card note"><div class="d">28 Nov<br>2026</div><div>Van rental: €89 a day <span class="tag">#move</span></div></div>
@@ -178,7 +181,7 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
       <h2><span class="n">5.</span> Notes</h2>
       <p>A first sketch only. Each note gets today’s date by itself; tap the date to change it. Tags start with #.</p>
       <div class="ok"><b>Decided</b>Automatic date that you can change. Tags are a good idea.</div>
-      <div class="bs"><b>Proposal</b>Tags link the two tabs: a topic named with a tag (Move #move) shows its notes under its steps. Tapping a tag filters the list. Search covers both tabs. Values like 4,806 m or €612.40 are shown in bold so they stand out.</div>
+      <div class="bs"><b>Proposal</b>Tags link the two tabs: a topic named with a tag (Move #move) shows its notes under its steps. Tapping a tag filters the list. Search covers both tabs. Values like 4,806 m or €612.40 are shown in bold so they stand out. Under the note box, your existing tags appear as chips: tap one to add it.</div>
     </div>
   </section>
 
