@@ -9,19 +9,38 @@ export function NotesTab({ q, setQ }: { q: string; setQ: (q: string) => void }) 
   const { state, dispatch } = useStore();
   const [edit, setEdit] = useState<Item | null>(null);
   const [archive, setArchive] = useState(false);
+  const [starOnly, setStarOnly] = useState(false);
   const todayKey = today();
   const all = live(state.items).filter((i) => i.kind === "note");
   const archivedCount = all.filter((n) => n.archived).length;
-  const notes = sortNotes(all.filter((n) => Boolean(n.archived) === archive)).filter(
+  const notes = sortNotes(all.filter((n) => Boolean(n.archived) === archive && (archive || !starOnly || n.starred))).filter(
     (n) => matches(n.text, q) || matches(linkLabel(state.items, n) ?? "", q),
   );
-  const toggleArchived = (n: Item) => dispatch({ type: "itemPut", item: { ...n, archived: !n.archived, t: Date.now() } });
+  // archiving a note takes its star away: an archived note cannot be highlighted
+  const toggleArchived = (n: Item) => {
+    const { starred: _s, ...rest } = n;
+    dispatch({ type: "itemPut", item: { ...rest, archived: !n.archived, t: Date.now() } });
+  };
+  const toggleStar = (n: Item) => {
+    const { starred: _s, ...rest } = n;
+    dispatch({ type: "itemPut", item: { ...rest, ...(n.starred ? {} : { starred: true }), t: Date.now() } });
+  };
 
   return (
     <div className="scroll">
       <div className="page">
         <div className="todo-tools">
           <input className="search" type="search" placeholder="Search…" aria-label="Search notes" value={q} onChange={(e) => setQ(e.target.value)} />
+          {!archive && (
+            <button
+              className={`fav-filter note-star-filter${starOnly ? " on" : ""}`}
+              aria-pressed={starOnly}
+              aria-label={starOnly ? "Show all notes" : "Show only highlighted notes"}
+              onClick={() => setStarOnly((v) => !v)}
+            >
+              <Icon name="star" size={20} fill={starOnly} />
+            </button>
+          )}
           <button className={`archive-btn${archive ? " on" : ""}`} aria-pressed={archive} onClick={() => setArchive((a) => !a)}>
             <Icon name="archive" size={16} />
             Archive{archivedCount > 0 ? ` (${archivedCount})` : ""}
@@ -46,7 +65,7 @@ export function NotesTab({ q, setQ }: { q: string; setQ: (q: string) => void }) 
 
         {notes.length === 0 && (
           <p className="muted empty-note">
-            {q.trim() ? `No notes match “${q}”.` : archive ? "The archive is empty. The box button on a note moves it here." : "No notes yet. A fact, a price, a number: write it above and it gets today’s date. Notes for a to-do: tap the to-do and add them there."}
+            {q.trim() ? `No notes match “${q}”.` : !archive && starOnly ? "No highlighted notes. Tap the star on a note to highlight it." : archive ? "The archive is empty. The box button on a note moves it here." : "No notes yet. A fact, a price, a number: write it above and it gets today’s date. Notes for a to-do: tap the to-do and add them there."}
           </p>
         )}
 
@@ -60,6 +79,7 @@ export function NotesTab({ q, setQ }: { q: string; setQ: (q: string) => void }) 
                   {link && <span className="note-link">↳ {link}</span>}
                   <Rich text={n.text} onTag={setQ} />
                 </span>
+                <span className="note-actions">
                 <button
                   className="icon-btn small note-archive"
                   aria-label={n.archived ? `Bring back: ${n.text}` : `Archive: ${n.text}`}
@@ -70,6 +90,20 @@ export function NotesTab({ q, setQ }: { q: string; setQ: (q: string) => void }) 
                 >
                   <Icon name={n.archived ? "back" : "archive"} size={16} />
                 </button>
+                {!n.archived && (
+                  <button
+                    className={`star small${n.starred ? " on" : ""}`}
+                    aria-pressed={Boolean(n.starred)}
+                    aria-label={n.starred ? `Remove highlight: ${n.text}` : `Highlight: ${n.text}`}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      toggleStar(n);
+                    }}
+                  >
+                    <Icon name="star" size={18} fill={Boolean(n.starred)} />
+                  </button>
+                )}
+                </span>
               </li>
             );
           })}

@@ -128,7 +128,8 @@ export function ItemSheet({ item, onClose, onOpen }: { item: Item; onClose: () =
           className="btn btn-ghost btn-block item-archive"
           onClick={() => {
             save();
-            dispatch({ type: "itemPut", item: { ...(state.items[item.id] ?? item), archived: !item.archived, t: Date.now() + 1 } });
+            const { starred: _s, ...cur } = state.items[item.id] ?? item; // archiving removes the highlight
+            dispatch({ type: "itemPut", item: { ...cur, archived: !item.archived, t: Date.now() + 1 } });
             onClose();
           }}
         >

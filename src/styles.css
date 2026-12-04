@@ -605,3 +605,8 @@ textarea.add-input { resize: none; padding: 11px 14px; line-height: 1.4; field-s
 .note-date { padding-top: 3px; }
 .note-archive { margin: -6px -8px -6px 0; flex: none; }
 .item-archive { margin-top: 10px; }
+.note-actions { flex: none; display: flex; flex-direction: column; align-items: center; margin: -6px -8px -6px 0; }
+.note-actions .note-archive { margin: 0; }
+.star.small { width: 32px; height: 32px; }
+.note-star-filter { min-height: 44px; padding: 0 12px; border-radius: 12px; flex: none; }
+.note-row:has(.star.on) { border-color: var(--star); }

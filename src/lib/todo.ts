@@ -16,6 +16,8 @@ export interface Item {
   done?: boolean;
   /** A note moved to the archive: out of the way, but kept and searchable there */
   archived?: boolean;
+  /** A highlighted (starred) note; archiving removes the star */
+  starred?: boolean;
   /** When it was made (ms) */
   created: number;
   /** When it last changed (ms): the newest change wins when devices sync */
@@ -50,6 +52,7 @@ export function sanitizeItems(raw: unknown): Items {
       ...(typeof i.date === "string" && DATE.test(i.date) ? { date: i.date } : {}),
       ...(i.done === true ? { done: true } : {}),
       ...(i.archived === true ? { archived: true } : {}),
+      ...(i.starred === true && i.archived !== true ? { starred: true } : {}),
       ...(i.del === true ? { del: true } : {}),
     };
   }

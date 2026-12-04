@@ -83,7 +83,17 @@ const check = (ok, msg) => { console.log(`${ok ? "ok  " : "FAIL"}: ${msg}`); if 
     check((await page.locator(".note-row").count()) === before - 1, "a note moves to the archive");
     await page.locator(".archive-btn").click();
     check((await page.locator(".note-row").innerText()).includes("Mont Blanc"), "the archive shows it");
+    check((await page.locator(".note-row .star").count()) === 0, "an archived note has no star");
     await page.locator(".archive-btn").click();
+    await page.locator(".note-row").first().locator(".star").click();
+    await page.locator(".note-star-filter").click();
+    check((await page.locator(".note-row").count()) === 1, "the star filter shows only the highlighted note");
+    await page.locator(".note-row").first().locator(".note-archive").click();
+    await page.locator(".archive-btn").click();
+    await page.locator(".note-row").first().locator(".note-archive").click(); // bring it back
+    await page.locator(".archive-btn").click();
+    check((await page.locator(".note-row").count()) === 0, "archiving took the highlight away");
+    await page.locator(".note-star-filter").click();
     await page.locator("button.brand").click();
     await page.locator(".section-row", { hasText: "Dutch class" }).click();
     check((await page.locator(".brand-name").innerText()).includes("Dutch Class"), "back to the Dutch class");
