@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useStore } from "../../lib/store";
 import { allTags, linkLabel, live, matches, newId, shortDate, sortNotes, today, type Item } from "../../lib/todo";
 import { Icon } from "../Icon";
@@ -9,6 +9,13 @@ export function NotesTab({ q, setQ }: { q: string; setQ: (q: string) => void }) 
   const { state, dispatch } = useStore();
   const [edit, setEdit] = useState<Item | null>(null);
   const [archive, setArchive] = useState(false);
+  // delete takes two taps: the bin turns red, tap again within a few seconds to delete
+  const [sure, setSure] = useState<string | null>(null);
+  useEffect(() => {
+    if (!sure) return;
+    const t = window.setTimeout(() => setSure(null), 3000);
+    return () => window.clearTimeout(t);
+  }, [sure]);
   const [starOnly, setStarOnly] = useState(false);
   const todayKey = today();
   const all = live(state.items).filter((i) => i.kind === "note");
@@ -74,35 +81,50 @@ export function NotesTab({ q, setQ }: { q: string; setQ: (q: string) => void }) 
             const link = linkLabel(state.items, n);
             return (
               <li className="note-row" key={n.id} role="button" tabIndex={0} onClick={() => setEdit(n)} onKeyDown={(e) => e.key === "Enter" && setEdit(n)}>
-                <span className="note-date">{n.date ? shortDate(n.date, todayKey) : ""}</span>
+                <span className="note-side">
+                  <span className="note-date">{n.date ? shortDate(n.date, todayKey) : ""}</span>
+                  {!n.archived && (
+                    <button
+                      className={`star small${n.starred ? " on" : ""}`}
+                      aria-pressed={Boolean(n.starred)}
+                      aria-label={n.starred ? `Remove highlight: ${n.text}` : `Highlight: ${n.text}`}
+                      onClick={(e) => {
+                        e.stopPropagation();
+                        toggleStar(n);
+                      }}
+                    >
+                      <Icon name="star" size={18} fill={Boolean(n.starred)} />
+                    </button>
+                  )}
+                </span>
                 <span className="note-text">
                   {link && <span className="note-link">↳ {link}</span>}
                   <Rich text={n.text} onTag={setQ} />
                 </span>
                 <span className="note-actions">
-                <button
-                  className="icon-btn small note-archive"
-                  aria-label={n.archived ? `Bring back: ${n.text}` : `Archive: ${n.text}`}
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    toggleArchived(n);
-                  }}
-                >
-                  <Icon name={n.archived ? "back" : "archive"} size={16} />
-                </button>
-                {!n.archived && (
                   <button
-                    className={`star small${n.starred ? " on" : ""}`}
-                    aria-pressed={Boolean(n.starred)}
-                    aria-label={n.starred ? `Remove highlight: ${n.text}` : `Highlight: ${n.text}`}
+                    className="icon-btn small note-archive"
+                    aria-label={n.archived ? `Bring back: ${n.text}` : `Archive: ${n.text}`}
                     onClick={(e) => {
                       e.stopPropagation();
-                      toggleStar(n);
+                      toggleArchived(n);
                     }}
                   >
-                    <Icon name="star" size={18} fill={Boolean(n.starred)} />
+                    <Icon name={n.archived ? "back" : "archive"} size={16} />
                   </button>
-                )}
+                  <button
+                    className={`icon-btn small note-delete${sure === n.id ? " sure" : ""}`}
+                    aria-label={sure === n.id ? `Tap again to delete: ${n.text}` : `Delete: ${n.text}`}
+                    onClick={(e) => {
+                      e.stopPropagation();
+                      if (sure === n.id) {
+                        dispatch({ type: "itemDelete", id: n.id, now: Date.now() });
+                        setSure(null);
+                      } else setSure(n.id);
+                    }}
+                  >
+                    <Icon name={sure === n.id ? "check" : "trash"} size={16} />
+                  </button>
                 </span>
               </li>
             );

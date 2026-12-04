@@ -610,3 +610,6 @@ textarea.add-input { resize: none; padding: 11px 14px; line-height: 1.4; field-s
 .star.small { width: 32px; height: 32px; }
 .note-star-filter { min-height: 44px; padding: 0 12px; border-radius: 12px; flex: none; }
 .note-row:has(.star.on) { border-color: var(--star); }
+.note-side { flex: none; width: 52px; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.note-side .star { margin-left: -8px; }
+.note-delete.sure { color: var(--bad-ink, #fff); background: var(--bad); }

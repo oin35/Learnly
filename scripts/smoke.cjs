@@ -94,6 +94,11 @@ const check = (ok, msg) => { console.log(`${ok ? "ok  " : "FAIL"}: ${msg}`); if 
     await page.locator(".archive-btn").click();
     check((await page.locator(".note-row").count()) === 0, "archiving took the highlight away");
     await page.locator(".note-star-filter").click();
+    const count = await page.locator(".note-row").count();
+    await page.locator(".note-row").first().locator(".note-delete").click();
+    check((await page.locator(".note-row").count()) === count, "one tap on delete only asks");
+    await page.locator(".note-row").first().locator(".note-delete").click();
+    check((await page.locator(".note-row").count()) === count - 1, "a second tap deletes the note");
     await page.locator("button.brand").click();
     await page.locator(".section-row", { hasText: "Dutch class" }).click();
     check((await page.locator(".brand-name").innerText()).includes("Dutch Class"), "back to the Dutch class");
