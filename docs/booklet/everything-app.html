@@ -1,0 +1,182 @@
+<title>Everything App Booklet</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<style>
+/* VOICE everyday, a design proposal to talk over
+   IDEA a printed walkthrough booklet: one phone screen per page with notes beside it
+   PICTURE the phone screens themselves, drawn in the app's real colours
+   COLOUR the app's warm paper ground, rust accent, teal for steps and notes
+   TYPE system sans, as in the app
+   LAYOUT each page: phone on the left, notes on the right; stacked on a phone */
+:root{color-scheme:light dark;--bg:light-dark(#fbf7f1,#14161b);--surface:light-dark(#fff,#1d2027);--ink:light-dark(#1f2430,#eceef2);--muted:light-dark(#5f6675,#a3acbb);--line:light-dark(#e6dfd2,#30343e);--accent:light-dark(#c2410c,#fb923c);--accent-soft:light-dark(#fde8da,#3a2a1c);--teal:light-dark(#0f766e,#5eead4);--teal-soft:light-dark(#d7f0ec,#173a37);--good:light-dark(#166534,#86efac);--good-soft:light-dark(#dcfce7,#16301f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));max-width:1100px;margin:0 auto}
+h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px}
+.lead{color:var(--muted);max-width:62ch;margin:0}
+.page{display:grid;grid-template-columns:300px minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start;padding-block:28px;border-top:1px solid var(--line)}
+.page h2{font-size:24px;line-height:1.15;margin:4px 0 8px}
+.page .n{color:var(--accent);font-weight:700}
+.page ul{padding-left:20px;margin:8px 0}
+.q{background:var(--accent-soft);border-radius:12px;padding:12px 14px;margin-top:12px}
+.q b{display:block;margin-bottom:4px}
+@media(max-width:700px){.page{grid-template-columns:minmax(0,1fr)}.phone{margin:0 auto}}
+/* phone */
+.phone{width:300px;height:600px;border-radius:38px;border:10px solid #22252c;background:var(--bg);overflow:hidden;position:relative;font-size:14px;box-shadow:0 2px 0 var(--line)}
+.status{height:26px;display:flex;justify-content:space-between;padding:6px 18px 0;font-size:12px;font-weight:600}
+.top{display:flex;align-items:center;gap:8px;padding:8px 14px;border-bottom:1px solid var(--line);background:var(--surface)}
+.logo{width:32px;height:32px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-weight:800;font-size:15px;position:relative}
+.logo.tap::after{content:"";position:absolute;inset:-8px;border:3px solid var(--accent);border-radius:50%;opacity:.5}
+.top b{font-size:15px}.top small{margin-left:auto;color:var(--muted);font-size:12px}
+.body{padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px}
+.card h3{margin:0 0 2px;font-size:17px}
+.muted{color:var(--muted);font-size:12px}
+.tabs{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-around;padding:8px 0 14px;background:var(--surface);border-top:1px solid var(--line);font-size:11px;color:var(--muted)}
+.tabs span.on{color:var(--accent);font-weight:700}
+.dim{position:absolute;inset:0;background:rgba(20,22,27,.45)}
+.sheet{position:absolute;left:0;right:0;bottom:0;background:var(--surface);border-radius:22px 22px 0 0;padding:10px 14px 22px}
+.grab{width:40px;height:5px;border-radius:3px;background:var(--line);margin:0 auto 10px}
+.app{display:flex;align-items:center;gap:12px;padding:11px 8px;border-radius:12px}
+.app.on{background:var(--accent-soft)}
+.ico{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-weight:800;color:#fff;flex:none}
+.app small{display:block;color:var(--muted);font-size:12px}
+.btn{display:inline-block;background:var(--accent);color:#fff;border-radius:999px;padding:7px 14px;font-weight:600;font-size:13px}
+.btn.ghost{background:transparent;color:var(--accent);border:1.5px solid var(--accent)}
+.tr{color:var(--teal);font-weight:600}
+.ex{border-left:3px solid var(--teal);padding-left:9px;margin:6px 0;font-style:italic}
+.step{display:flex;gap:9px;align-items:flex-start;padding:6px 0;border-top:1px solid var(--line)}
+.box{width:18px;height:18px;border-radius:5px;border:2px solid var(--muted);flex:none;margin-top:1px}
+.box.done{background:var(--good);border-color:var(--good)}
+.step.done span{color:var(--muted);text-decoration:line-through}
+.date{display:inline-block;background:var(--teal-soft);color:var(--teal);border-radius:999px;padding:1px 8px;font-size:12px;font-weight:600}
+.bar{height:6px;border-radius:3px;background:var(--line);overflow:hidden;margin:6px 0}.bar i{display:block;height:100%;background:var(--good)}
+.note{display:flex;gap:10px}.note .d{flex:none;width:44px;color:var(--muted);font-size:12px;line-height:1.3}
+.input{border:1.5px solid var(--line);border-radius:12px;padding:9px 11px;color:var(--muted);background:var(--surface)}
+</style>
+
+<div class="band">
+  <h1>The everything app, page by page</h1>
+  <p class="lead">A first sketch to talk over before any code. The app still opens on the Dutch class; the logo becomes the door to the other sections. Every screen below is a mock-up with sample content.</p>
+
+  <section class="page">
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>●●●</span></div>
+      <div class="top"><div class="logo tap">P</div><b>Don Pablo’s Dutch Class</b></div>
+      <div class="body">
+        <div class="card"><div class="muted">A2 · 10 — Animals</div><h3>Schapen op de dijk</h3><div class="muted">Sheep on the dike</div></div>
+        <div class="card"><div class="muted">A2 · 10 — Geography</div><h3>Onder de zeespiegel</h3><div class="muted">Below the sea level</div></div>
+      </div>
+      <div class="tabs"><span class="on">Read</span><span>Saved</span><span>Words</span><span>Grammar</span></div>
+    </div>
+    <div>
+      <h2><span class="n">1.</span> Opening the app: nothing changes</h2>
+      <p>The app opens exactly as today. The only new thing is that the round logo in the top-left corner can be tapped.</p>
+      <div class="q"><b>To decide</b>Should the app remember the last section you used and open there, or always open on the Dutch class?</div>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>●●●</span></div>
+      <div class="top"><div class="logo">P</div><b>Don Pablo’s Dutch Class</b></div>
+      <div class="body"><div class="card"><h3>Schapen op de dijk</h3></div></div>
+      <div class="dim"></div>
+      <div class="sheet">
+        <div class="grab"></div>
+        <div class="app on"><div class="ico" style="background:#c2410c">NL</div><div><b>Dutch class</b><small>Stories, words, grammar</small></div></div>
+        <div class="app"><div class="ico" style="background:#1d4ed8">EN</div><div><b>English words</b><small>Rare words with Turkish meanings</small></div></div>
+        <div class="app"><div class="ico" style="background:#0f766e">✓</div><div><b>To-do</b><small>Subjects with steps</small></div></div>
+        <div class="app"><div class="ico" style="background:#7c3aed">N</div><div><b>Notes</b><small>Quick facts with a date</small></div></div>
+        <div class="app"><div class="ico" style="background:#5f6675">⟳</div><div><b>Sync</b><small>One key for every section</small></div></div>
+      </div>
+    </div>
+    <div>
+      <h2><span class="n">2.</span> The section picker</h2>
+      <p>Tapping the logo slides up a sheet listing the sections. Tap one to switch; swipe down to close. Each section has its own colour, so you always see where you are.</p>
+      <ul><li>Adding or removing a section later means adding or removing one row here.</li><li>Sync moves here, because one key covers all sections.</li></ul>
+      <div class="q"><b>To decide</b>Should the top bar title change per section (for example “English words”), with the logo always showing the section colour?</div>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>●●●</span></div>
+      <div class="top"><div class="logo" style="background:#1d4ed8">EN</div><b>English words</b><small>3 / 12 today</small></div>
+      <div class="body">
+        <div class="card">
+          <h3 style="font-size:24px">frugality</h3>
+          <div class="muted">noun</div>
+          <p style="margin:8px 0 2px">Being careful not to spend more money than needed.</p>
+          <p class="tr" style="margin:0 0 8px">tutumluluk</p>
+          <div class="ex">Her frugality allowed her to retire at fifty.</div>
+          <div class="ex">The company praised frugality, yet the managers flew business class.</div>
+          <div style="margin-top:12px;display:flex;gap:8px"><span class="btn">+ Add to my words</span><span class="btn ghost">Next</span></div>
+        </div>
+      </div>
+      <div class="tabs"><span class="on">Words</span><span>My words</span></div>
+    </div>
+    <div>
+      <h2><span class="n">3.</span> English words: one card at a time</h2>
+      <p>The same look as the Dutch cards, but only a word: its English meaning, the Turkish meaning in teal, and two example sentences. No audio, no grammar.</p>
+      <ul><li><b>Add to my words</b> keeps it in your list.</li><li>Words are “article words”: remedy, frugality, redundant, ubiquitous, mitigate.</li></ul>
+      <div class="q"><b>To decide</b>New words added by the daily run (how many a day?) or only when you ask? Should “My words” have a small quiz like the Dutch Words tab, or just be a list?</div>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>●●●</span></div>
+      <div class="top"><div class="logo" style="background:#0f766e">✓</div><b>To-do</b><small>+ New</small></div>
+      <div class="body">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;gap:8px"><h3>Move to the new flat</h3><span class="date">12 Dec</span></div>
+          <div class="bar"><i style="width:50%"></i></div><div class="muted">2 of 4 steps done</div>
+          <div class="step done"><div class="box done"></div><span>Give notice to the landlord</span></div>
+          <div class="step done"><div class="box done"></div><span>Book the van</span></div>
+          <div class="step"><div class="box"></div><span>Pack the kitchen <span class="date">10 Dec</span></span></div>
+          <div class="step"><div class="box"></div><span>Change address at the gemeente</span></div>
+        </div>
+        <div class="card"><div style="display:flex;justify-content:space-between;gap:8px"><h3>Tax return</h3><span class="date">1 Mar</span></div><div class="bar"><i style="width:0"></i></div><div class="muted">0 of 3 steps</div></div>
+      </div>
+      <div class="tabs"><span class="on">Open</span><span>Done</span></div>
+    </div>
+    <div>
+      <h2><span class="n">4.</span> To-do: a subject with its steps</h2>
+      <p>Each subject is a card with a follow-up date and its steps in order. Tick a step when it is done; the bar fills up. When every step is ticked, the subject moves to <b>Done</b>.</p>
+      <ul><li>Dates are follow-ups, not alarms. Tapping a date offers “Add to Calendar”, so the iPhone calendar does the alerting.</li><li>A step can have its own date (Pack the kitchen, 10 Dec).</li></ul>
+      <div class="q"><b>To decide</b>Must steps be done in order (only the next one can be ticked), or freely? Do overdue dates turn red?</div>
+    </div>
+  </section>
+
+  <section class="page">
+    <div class="phone">
+      <div class="status"><span>9:41</span><span>●●●</span></div>
+      <div class="top"><div class="logo" style="background:#7c3aed">N</div><b>Notes</b></div>
+      <div class="body">
+        <div class="input">Write a note…</div>
+        <div class="input" style="padding:7px 11px">Search</div>
+        <div class="card note"><div class="d">4 Dec<br>2026</div><div>Mont Blanc: 4,806 m (measured 2023)</div></div>
+        <div class="card note"><div class="d">2 Dec<br>2026</div><div>ASML closed at €612.40</div></div>
+        <div class="card note"><div class="d">28 Nov<br>2026</div><div>Bike lock code at the station: 4471</div></div>
+      </div>
+    </div>
+    <div>
+      <h2><span class="n">5.</span> Notes: one line, one date</h2>
+      <p>Type a line and press enter. The date is added by itself, newest on top. Search finds any word. Tap a note to edit or delete it. Nothing more: no folders, no formatting.</p>
+      <div class="q"><b>To decide</b>Is the automatic date enough, or should you be able to change it (to record a price for an earlier day)? Do you want simple tags like #stock or #travel?</div>
+    </div>
+  </section>
+
+  <section class="page">
+    <div style="width:300px;max-width:100%" class="card">
+      <h3>How sync could handle edits</h3>
+      <p class="muted" style="font-size:14px">Every to-do, step and note gets its own id and a “last changed” time. When two devices meet, for each item the newest change wins. A deleted item is not removed but marked “deleted”, so it cannot come back from the other device. Ticks are just changes too.</p>
+    </div>
+    <div>
+      <h2><span class="n">6.</span> Sync, in plain words</h2>
+      <p>Same key, same idea as today: type your key on another device and everything opens there. What is new is only how two devices agree when both changed something.</p>
+      <ul><li>Two devices edit different items: both changes are kept.</li><li>Both edit the same note: the later edit wins (rare for one person).</li><li>Sync works on the website version (oin35.github.io/Learnly). Inside the claude.ai page the browser blocks outside connections, so there it stays a preview without sync.</li></ul>
+    </div>
+  </section>
+</div>
