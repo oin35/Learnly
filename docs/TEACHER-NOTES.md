@@ -34,3 +34,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 23: avoid nouns with two correct articles (de/het duin) in A2 stories; they make the de/het lesson harder.
 - Run 24: a wake-up (1 Dec) was read but not acted on; after reading a wake-up notification, always continue straight into the run in the same turn. Leave alcohol out even when a source pairs a food with it (oliebollen and champagne).
 - Run 25 (2026-12-03): Homographs like "meer" (more / lake) cannot get a second lemma; extend the existing meaning and quiz another word. Keep deposit amounts out of the Dutch text when a change is pending.
+- Run 26 (2026-12-04): a new noun whose plural equals an existing verb (pompen) steals that form from older stories' key words; check new forms against existing ids before adding them.

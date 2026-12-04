@@ -2265,4 +2265,84 @@ export const stories: Story[] = [
       { q: "What does “één voor één” mean in “Ze stopt ze één voor één in de automaat”?", options: ["one by one", "one for one euro", "all together"], answer: 0 },
     ],
   },
+  {
+    id: "schapen-op-de-dijk",
+    title: "Schapen op de dijk",
+    titleEn: "Sheep on the dike",
+    emoji: "🐑",
+    topic: "Animals",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Sheep that look after the dikes",
+      text: "On many Dutch dikes you see sheep. Their grazing keeps the grass short and thick, and a good layer of grass holds the clay of the dike together; that is why dike managers such as Rijkswaterstaat and the water boards use them. But too many sheep, or a long dry summer, can damage the grass, so grazing on some dikes is sometimes stopped for a while.",
+    },
+    intro: {
+      words: ["schaap", "gras", "kort", "maaien", "kapot"],
+      pills: ["omdat", "die"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom en Lisa fietsen langs een dijk. Op de dijk staan veel schapen. Ze eten de hele dag gras.",
+        en: "Tom and Lisa cycle along a dike. On the dike there are a lot of sheep. They eat grass all day.",
+      },
+      {
+        nl: "\"Die schapen zijn hier niet voor niets,\" zegt Lisa. \"{{De boer hoeft niet te maaien, omdat de schapen het gras kort houden.|omdat}}\"",
+        en: "\"Those sheep are not here for nothing,\" says Lisa. \"The farmer does not need to mow, because the sheep keep the grass short.\"",
+      },
+      {
+        nl: "Ze legt uit dat kort en dik gras de dijk sterk maakt. Het gras houdt de grond bij elkaar. \"{{Dus het zijn eigenlijk schapen die voor de dijk werken!|die}}\" lacht Tom.",
+        en: "She explains that short and thick grass makes the dike strong. The grass holds the soil together. \"So they are actually sheep that work for the dike!\" Tom laughs.",
+      },
+      {
+        nl: "Maar als het lang niet regent, wordt het gras droog. Dan mogen de schapen soms niet op de dijk, want dan maken ze het gras kapot.",
+        en: "But if it does not rain for a long time, the grass gets dry. Then the sheep are sometimes not allowed on the dike, because then they damage the grass.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “De boer hoeft niet te maaien, ___ de schapen het gras kort houden.”", options: ["omdat", "want", "dus"], answer: 0 },
+      { q: "What does “kapot” mean in “ze maken het gras kapot”?", options: ["broken, damaged", "short", "green"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Het zijn schapen die voor de dijk werken.", "Het zijn schapen dat voor de dijk werken.", "Het zijn schapen wie voor de dijk werken."], answer: 0 },
+    ],
+  },
+  {
+    id: "onder-de-zeespiegel",
+    title: "Onder de zeespiegel",
+    titleEn: "Below the sea level",
+    emoji: "🌊",
+    topic: "Geography",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "A quarter of the country below sea level",
+      text: "About a quarter of the Netherlands lies below sea level. The lowest point, in a polder near Nieuwerkerk aan den IJssel close to Rotterdam, is about 6.7 metres below NAP, the Dutch reference level for heights. Dikes, pumping stations and the regional water boards (waterschappen) keep these polders dry.",
+    },
+    intro: {
+      words: ["zeespiegel", "punt", "polder", "kwart", "gemaal"],
+      pills: ["sup", "dat"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom en Lisa rijden met de auto in de buurt van Rotterdam. {{Lisa vertelt dat ze nu bij het laagste punt van Nederland zijn.|dat}}",
+        en: "Tom and Lisa drive by car near Rotterdam. Lisa tells him that they are now at the lowest point of the Netherlands.",
+      },
+      {
+        nl: "\"{{Dit is het laagste punt van Nederland:|sup}} bijna zeven meter onder de zeespiegel,\" zegt ze. Tom kijkt om zich heen. Hij ziet gras, koeien en water in een sloot, maar geen zee.",
+        en: "\"This is the lowest point of the Netherlands: almost seven metres below sea level,\" she says. Tom looks around. He sees grass, cows and water in a ditch, but no sea.",
+      },
+      {
+        nl: "\"Ongeveer een kwart van Nederland ligt onder de zeespiegel,\" zegt Lisa. \"Daarom hebben we dijken. En grote gemalen pompen het water uit de polder.\"",
+        en: "\"About a quarter of the Netherlands lies below sea level,\" says Lisa. \"That is why we have dikes. And big pumping stations pump the water out of the polder.\"",
+      },
+      {
+        nl: "Tom vindt het een beetje eng. \"Wat gebeurt er als het heel veel regent?\" vraagt hij. \"Geen zorgen,\" zegt Lisa. \"Het waterschap let altijd op het water.\"",
+        en: "Tom finds it a bit scary. \"What happens if it rains a lot?\" he asks. \"Don't worry,\" says Lisa. \"The water board always keeps an eye on the water.\"",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Dit is het ___ punt van Nederland.”", options: ["laagste", "lager", "laag"], answer: 0 },
+      { q: "What does “onder de zeespiegel” mean?", options: ["below sea level", "under the sea bridge", "near the beach"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Lisa vertelt dat het hier heel laag is.", "Lisa vertelt dat het is hier heel laag.", "Lisa vertelt dat hier is het heel laag."], answer: 0 },
+    ],
+  },
 ];
