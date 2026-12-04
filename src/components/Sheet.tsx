@@ -1,4 +1,5 @@
 import { useEffect, useRef, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { Icon } from "./Icon";
 
 /** Bottom sheet dialog: closes on Esc, backdrop click or the close button. */
@@ -16,7 +17,9 @@ export function Sheet({ label, onClose, children }: { label: string; onClose: ()
     return () => window.removeEventListener("keydown", onKey);
   }, []);
 
-  return (
+  // Rendered at the top of the app, not inside the scrolling page: on iPhone a fixed layer inside a scrolling area can
+  // be drawn under the tab bar. Inside .app it keeps the section's colours.
+  return createPortal(
     <div className="sheet-backdrop" onClick={onClose}>
       <div className="sheet" role="dialog" aria-modal="true" aria-label={label} onClick={(e) => e.stopPropagation()}>
         <div className="sheet-grip" aria-hidden="true" />
@@ -25,6 +28,7 @@ export function Sheet({ label, onClose, children }: { label: string; onClose: ()
         </button>
         {children}
       </div>
-    </div>
+    </div>,
+    document.querySelector(".app") ?? document.body,
   );
 }
