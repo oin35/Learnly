@@ -4,10 +4,11 @@
 /* VOICE everyday, a design proposal to talk over
    IDEA a printed walkthrough booklet: one phone screen per page with notes beside it
    PICTURE the phone screens, drawn with the app's real top bar, tabs and colours
-   COLOUR warm paper ground; each section has one colour: Dutch orange, English blue, To-do & Notes purple
+   COLOUR warm paper ground; each section has one colour: Dutch orange, English blue, To-do & Notes Pantone 504 C
    TYPE system sans, as in the app
    LAYOUT each page: phone on the left, notes on the right; stacked on a phone */
-:root{color-scheme:light dark;--bg:light-dark(#fbf7f1,#14161b);--surface:light-dark(#fff,#1d2027);--ink:light-dark(#1f2430,#eceef2);--muted:light-dark(#5f6675,#a3acbb);--line:light-dark(#e6dfd2,#30343e);--bad:light-dark(#b91c1c,#f87171);--bad-soft:light-dark(#fee2e2,#3a1c1c);--nl:light-dark(#c2410c,#fb923c);--nl-soft:light-dark(#fde8da,#3a2a1c);--en:light-dark(#1d4ed8,#60a5fa);--en-soft:light-dark(#dbe6fd,#1c2840);--td:light-dark(#6d28d9,#a78bfa);--td-soft:light-dark(#ede5fc,#2a2140)}
+:root{color-scheme:light dark;--bg:light-dark(#fbf7f1,#14161b);--surface:light-dark(#fff,#1d2027);--ink:light-dark(#1f2430,#eceef2);--muted:light-dark(#5f6675,#a3acbb);--line:light-dark(#e6dfd2,#30343e);--bad:light-dark(#b91c1c,#f87171);--bad-soft:light-dark(#fee2e2,#3a1c1c);--nl:light-dark(#c2410c,#fb923c);--nl-soft:light-dark(#fde8da,#3a2a1c);--en:light-dark(#1d4ed8,#60a5fa);--en-soft:light-dark(#dbe6fd,#1c2840);--td:light-dark(#51262f,#d49aa5);--td-soft:light-dark(#f1e4e6,#3a2228);--late:light-dark(#dc2626,#f87171)}
+.beta{display:inline-block;font-size:9px;font-weight:800;letter-spacing:.04em;color:var(--td);border:1.5px solid currentColor;border-radius:5px;padding:0 4px;margin-left:6px;vertical-align:2px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
@@ -55,13 +56,13 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
 .step{display:flex;gap:9px;align-items:flex-start;padding:6px 0;border-top:1px solid var(--line)}
 .box{width:18px;height:18px;border-radius:5px;border:2px solid var(--muted);flex:none;margin-top:1px}
 .date{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--line);border-radius:999px;padding:0 7px;font-size:12px;font-weight:600;color:var(--muted);white-space:nowrap}
-.date.late{color:var(--bad);border-color:var(--bad);background:var(--bad-soft)}
+.date.late{color:#fff;border-color:var(--late);background:var(--late)}
 .cal{width:12px;height:12px}
 .add{color:var(--c);font-weight:600;font-size:13px;padding-top:6px;border-top:1px solid var(--line)}
 .tag{color:var(--c);font-weight:600}
 .note{display:flex;gap:10px}.note .d{flex:none;width:44px;color:var(--muted);font-size:12px;line-height:1.3}
 .bs{border:2px dashed var(--td);border-radius:12px;padding:10px 12px;margin-top:12px}
-.bs b{color:var(--td)}
+.bs b{color:var(--td);display:block}
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -72,7 +73,7 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
 
 <div class="band">
   <h1>The everything app, page by page</h1>
-  <p class="lead">Version 2, updated with your answers. The Dutch class stays exactly as it is. Every other section copies its design; only the title and the colour change. Purple boxes are the parts we still need to brainstorm. All screens are mock-ups with sample content.</p>
+  <p class="lead">Version 3: “+ Add to vocab”, Pantone 504 C for To-do &amp; Notes, and a BETA mark on it. The dashed boxes are now my proposals for the open questions. The Dutch class stays exactly as it is. Every other section copies its design; only the title and the colour change. All screens are mock-ups with sample content.</p>
 
   <section class="page">
     <div class="phone">
@@ -101,7 +102,7 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
         <div class="grab"></div>
         <div class="app on"><svg class="logo" style="color:var(--nl)"><use href="#lg"/></svg>Dutch class</div>
         <div class="app"><svg class="logo" style="color:var(--en)"><use href="#lg"/></svg>English words</div>
-        <div class="app"><svg class="logo" style="color:var(--td)"><use href="#lg"/></svg>To-do &amp; Notes</div>
+        <div class="app"><svg class="logo" style="color:var(--td)"><use href="#lg"/></svg>To-do &amp; Notes<span class="beta">BETA</span></div>
       </div>
     </div>
     <div>
@@ -123,14 +124,14 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
           <p style="margin:0 0 8px"><b>TR</b> tutumluluk</p>
           <div class="ex">Her frugality allowed her to retire at fifty.</div>
           <div class="ex">The company praised frugality, yet its managers flew business class.</div>
-          <div style="margin-top:14px;display:flex;gap:8px"><span class="btn">Add</span><span class="btn ghost">Next</span></div>
+          <div style="margin-top:14px;display:flex;gap:8px"><span class="btn">+ Add to vocab</span><span class="btn ghost">Next</span></div>
         </div>
       </div>
       <div class="tabs"><span class="on">Words</span><span>Saved</span><span>Quiz<i class="badge">3</i></span></div>
     </div>
     <div>
       <h2><span class="n">3.</span> English words</h2>
-      <p>The Dutch class design in blue: the same top bar with sync button and streak, the same cards, buttons and tab bar with counters. Each card shows the word, its English meaning, the Turkish meaning and two example sentences. Two buttons: <b>Add</b> and <b>Next</b>.</p>
+      <p>The Dutch class design in blue: the same top bar with sync button and streak, the same cards, buttons and tab bar with counters. Each card shows the word, its English meaning, the Turkish meaning and two example sentences. Two buttons: <b>+ Add to vocab</b> and <b>Next</b>.</p>
       <div class="ok"><b>Decided</b>3 new words per daily run. A light quiz on saved words, reusing the Dutch word quiz (no extra weight). Blue is this section’s colour, used everywhere the Dutch class uses orange.</div>
     </div>
   </section>
@@ -138,7 +139,7 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
   <section class="page">
     <div class="phone td">
       <div class="status"><span>9:41</span><span>●●●</span></div>
-      <div class="top"><svg class="logo"><use href="#lg"/></svg><b>To-do &amp; Notes</b><div class="acts"><span class="cloud"><svg width="16" height="16"><use href="#cl"/></svg></span></div></div>
+      <div class="top"><svg class="logo"><use href="#lg"/></svg><b>To-do &amp; Notes</b><span class="beta">BETA</span><div class="acts"><span class="cloud"><svg width="16" height="16"><use href="#cl"/></svg></span></div></div>
       <div class="body">
         <div class="row"><div class="input">Search</div><span class="tog">Show done<i class="sw"></i></span></div>
         <div class="card">
@@ -154,16 +155,16 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
     </div>
     <div>
       <h2><span class="n">4.</span> To-do: topics and their steps</h2>
-      <p>A search bar on top, and a <b>Show done</b> switch instead of a Done tab. Each topic has a follow-up date; each step can have its own. Steps can be ticked in any order. A date that has passed turns red. The small calendar mark on a date adds it to the iPhone Calendar.</p>
+      <p>A search bar on top, and a <b>Show done</b> switch instead of a Done tab. Each topic has a follow-up date; each step can have its own. Steps can be ticked in any order. A date that has passed turns into a bright red chip, so it never blends with the wine colour. The small calendar mark on a date adds it to the iPhone Calendar.</p>
       <div class="ok"><b>Decided</b>Free order, overdue in red, Show done switch, search, calendar button on dates.</div>
-      <div class="bs"><b>To brainstorm</b>Adding. The sketch shows one idea: “+ New topic…” at the bottom of the list, and “+ Add a step” inside each topic. Other options: one bar where a line starting with “-” becomes a step of the last topic; or a swipe on a topic to add a step.</div>
+      <div class="bs"><b>Proposal</b>“+ New topic…” at the bottom of the list: type and press enter. “+ Add a step” inside each topic does the same for steps. Tap any title or step to edit it, set a date, or delete it. Nothing else to learn.</div>
     </div>
   </section>
 
   <section class="page">
     <div class="phone td">
       <div class="status"><span>9:41</span><span>●●●</span></div>
-      <div class="top"><svg class="logo"><use href="#lg"/></svg><b>To-do &amp; Notes</b><div class="acts"><span class="cloud"><svg width="16" height="16"><use href="#cl"/></svg></span></div></div>
+      <div class="top"><svg class="logo"><use href="#lg"/></svg><b>To-do &amp; Notes</b><span class="beta">BETA</span><div class="acts"><span class="cloud"><svg width="16" height="16"><use href="#cl"/></svg></span></div></div>
       <div class="body">
         <div class="input" style="flex:none">Search</div>
         <div class="input" style="flex:none">Write a note… use #tags</div>
@@ -177,7 +178,7 @@ h1{font-size:clamp(32px,5vw,44px);line-height:1.05;letter-spacing:-.02em;margin:
       <h2><span class="n">5.</span> Notes</h2>
       <p>A first sketch only. Each note gets today’s date by itself; tap the date to change it. Tags start with #.</p>
       <div class="ok"><b>Decided</b>Automatic date that you can change. Tags are a good idea.</div>
-      <div class="bs"><b>To brainstorm</b>This screen needs real improvement. Open ideas: tags as the link between to-do and notes (a topic tagged #move shows its notes underneath it); tapping a tag filters the list; notes grouped by tag instead of by date; a note with a number and unit (4,806 m, €612.40) shown larger so values stand out.</div>
+      <div class="bs"><b>Proposal</b>Tags link the two tabs: a topic named with a tag (Move #move) shows its notes under its steps. Tapping a tag filters the list. Search covers both tabs. Values like 4,806 m or €612.40 are shown in bold so they stand out.</div>
     </div>
   </section>
 
