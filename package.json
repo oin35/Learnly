@@ -12,7 +12,8 @@
     "typecheck": "tsc --noEmit",
     "audio:texts": "tsx scripts/audio-texts.ts",
     "build:artifact": "npm run build:single && python3 scripts/make-artifact-page.py",
-    "smoke": "node scripts/smoke.cjs"
+    "smoke": "node scripts/smoke.cjs",
+    "notes": "TZ=${TZ:-Europe/Amsterdam} NODE_USE_ENV_PROXY=1 NODE_NO_WARNINGS=1 tsx scripts/notes.ts"
   },
   "dependencies": {
     "react": "^19.3.1",
