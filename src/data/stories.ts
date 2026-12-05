@@ -2345,4 +2345,84 @@ export const stories: Story[] = [
       { q: "Which sentence is correct?", options: ["Lisa vertelt dat het hier heel laag is.", "Lisa vertelt dat het is hier heel laag.", "Lisa vertelt dat hier is het heel laag."], answer: 0 },
     ],
   },
+  {
+    id: "kan-ik-pinnen",
+    title: "Kan ik pinnen?",
+    titleEn: "Can I pay by card?",
+    emoji: "💳",
+    topic: "Shopping",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Pinnen: paying by debit card",
+      text: "In the Netherlands most people pay by debit card or phone: about four out of five payments in shops, according to the Dutch central bank (DNB). The Dutch call it pinnen, after the PIN code. Cash is still accepted in most places, and some people prefer it.",
+    },
+    intro: {
+      words: ["pinnen", "contant", "portemonnee", "pinpas", "munt"],
+      pills: ["modal", "perf"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom koopt een broodje bij de bakker. Hij pakt zijn portemonnee, maar hij heeft geen contant geld bij zich.",
+        en: "Tom buys a bread roll at the baker's. He takes out his wallet, but he has no cash on him.",
+      },
+      {
+        nl: "\"{{Kan ik pinnen?|modal}}\" vraagt hij. \"Natuurlijk,\" zegt de verkoper. \"Hier pint bijna iedereen.\"",
+        en: "\"Can I pay by card?\" he asks. \"Of course,\" says the shop assistant. \"Almost everybody pays by card here.\"",
+      },
+      {
+        nl: "Lisa lacht. \"{{Ik heb al maanden geen contant geld gebruikt,|perf}}\" zegt ze. \"Bijna alles betaal ik met mijn pinpas of met mijn telefoon.\"",
+        en: "Lisa laughs. \"I haven't used cash for months,\" she says. \"I pay for almost everything with my debit card or my phone.\"",
+      },
+      {
+        nl: "Toch is contant geld niet weg. Sommige mensen betalen liever met munten en briefjes, en dat kan in de meeste winkels nog steeds.",
+        en: "Still, cash has not disappeared. Some people prefer to pay with coins and notes, and in most shops that is still possible.",
+      },
+    ],
+    quiz: [
+      { q: "What does “pinnen” mean in “Kan ik pinnen?”", options: ["to pay by card", "to pay in cash", "to ask the price"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Ik heb al maanden geen contant geld gebruikt.", "Ik heb al maanden geen contant geld gebruiken.", "Ik heb gebruikt al maanden geen contant geld."], answer: 0 },
+      { q: "Which word fits? “Sommige mensen betalen ___ met contant geld.”", options: ["liever", "lief", "lieve"], answer: 0 },
+    ],
+  },
+  {
+    id: "bij-de-drogist",
+    title: "Bij de drogist",
+    titleEn: "At the drugstore",
+    emoji: "💊",
+    topic: "Health",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Drogist or apotheek?",
+      text: "For simple medicines, such as a small pack of paracetamol, the Dutch go to the drogist (drugstore) or even the supermarket. Medicines on prescription (recept) from the GP only come from the apotheek (pharmacy), where the pharmacist also explains how to take them.",
+    },
+    intro: {
+      words: ["drogist", "apotheek", "recept", "medicijn", "hoek"],
+      pills: ["te", "omdat"],
+    },
+    paragraphs: [
+      {
+        nl: "Lisa heeft hoofdpijn. Ze loopt naar de drogist om de hoek en koopt daar een doosje paracetamol.",
+        en: "Lisa has a headache. She walks to the drugstore around the corner and buys a small box of paracetamol there.",
+      },
+      {
+        nl: "{{Voor paracetamol hoef je niet naar de dokter te gaan.|te}} Je kunt het gewoon bij de drogist of in de supermarkt kopen.",
+        en: "For paracetamol you don't need to go to the doctor. You can simply buy it at the drugstore or in the supermarket.",
+      },
+      {
+        nl: "Tom gaat niet naar de drogist. {{Hij moet naar de apotheek, omdat hij een recept van de huisarts heeft.|omdat}}",
+        en: "Tom doesn't go to the drugstore. He has to go to the pharmacy, because he has a prescription from the GP.",
+      },
+      {
+        nl: "In de apotheek krijgt hij zijn medicijnen. De apotheker legt uit hoe vaak hij ze moet nemen: twee keer per dag, na het eten.",
+        en: "In the pharmacy he gets his medicine. The pharmacist explains how often he has to take it: twice a day, after a meal.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Met een recept van de huisarts ga je naar de ___.”", options: ["apotheek", "drogist", "bakker"], answer: 0 },
+      { q: "Which word fits? “Je hoeft niet naar de dokter ___ gaan.”", options: ["te", "om", "voor"], answer: 0 },
+      { q: "What does “om de hoek” mean in “de drogist om de hoek”?", options: ["around the corner", "on the hill", "next week"], answer: 0 },
+    ],
+  },
 ];

@@ -138,6 +138,36 @@ export const englishWords: EnWord[] = [
       "Water scarcity is a growing problem in southern Europe.",
     ],
   },
+  {
+    word: "ephemeral",
+    pos: "adjective",
+    en: "lasting only a very short time",
+    tr: "geçici, kısa ömürlü",
+    examples: [
+      "Social media fame is often ephemeral.",
+      "The ephemeral beauty of the tulip fields draws crowds every April.",
+    ],
+  },
+  {
+    word: "complacent",
+    pos: "adjective",
+    en: "too pleased with how things are, so you stop trying or paying attention",
+    tr: "rehavete kapılmış, fazla kendinden emin",
+    examples: [
+      "After years of growth, the company became complacent and lost its lead.",
+      "Do not get complacent just because the first tests went well.",
+    ],
+  },
+  {
+    word: "exacerbate",
+    pos: "verb",
+    en: "to make a problem or a bad situation worse",
+    tr: "kötüleştirmek, şiddetlendirmek",
+    examples: [
+      "High interest rates may exacerbate the housing shortage.",
+      "Scratching will only exacerbate the itch.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));
