@@ -2425,4 +2425,84 @@ export const stories: Story[] = [
       { q: "What does “om de hoek” mean in “de drogist om de hoek”?", options: ["around the corner", "on the hill", "next week"], answer: 0 },
     ],
   },
+  {
+    id: "burendag",
+    title: "Burendag",
+    titleEn: "Neighbours' day",
+    emoji: "🏘️",
+    topic: "People",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Burendag: a day to meet the neighbours",
+      text: "Since 2006 the Netherlands has a Burendag (Neighbours' Day) on the fourth Saturday of September, supported by the Oranje Fonds. Streets organise coffee, cake, a barbecue or a clean-up, so that neighbours get to know each other. Joining in is voluntary.",
+    },
+    intro: {
+      words: ["buurman", "buur", "tafel", "taart", "verhaal"],
+      pills: ["die", "dat"],
+    },
+    paragraphs: [
+      {
+        nl: "Op de vierde zaterdag van september is het Burendag. Tom en Lisa zetten een tafel op straat.",
+        en: "On the fourth Saturday of September it is Neighbours' Day. Tom and Lisa put a table in the street.",
+      },
+      {
+        nl: "{{Lisa heeft een taart gebakken, die ze samen met de buren wil eten.|die}} Tom zet koffie voor iedereen.",
+        en: "Lisa has baked a cake that she wants to eat together with the neighbours. Tom makes coffee for everyone.",
+      },
+      {
+        nl: "De buurman van nummer acht komt ook. {{Hij vertelt dat hij hier al dertig jaar woont.|dat}} Hij kent alle verhalen van de straat.",
+        en: "The neighbour from number eight comes too. He says that he has lived here for thirty years. He knows all the stories of the street.",
+      },
+      {
+        nl: "Aan het eind van de middag kent Tom bijna iedereen. \"Volgend jaar doen we het weer,\" zegt Lisa.",
+        en: "At the end of the afternoon Tom knows almost everybody. \"Next year we'll do it again,\" says Lisa.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Lisa heeft een taart gebakken, ___ ze met de buren wil eten.”", options: ["die", "dat", "wie"], answer: 0 },
+      { q: "What does “de buurman” mean?", options: ["the (male) neighbour", "the farmer", "the neighbourhood"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Hij vertelt dat hij hier al dertig jaar woont.", "Hij vertelt dat hij woont hier al dertig jaar.", "Hij vertelt dat woont hij hier al dertig jaar."], answer: 0 },
+    ],
+  },
+  {
+    id: "code-oranje",
+    title: "Code oranje",
+    titleEn: "Code orange",
+    emoji: "🌬️",
+    topic: "Weather",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Code geel, oranje, rood",
+      text: "The Dutch weather institute KNMI warns with colours. Code yellow means: be extra careful, especially on the road. Code orange means a big chance of dangerous weather with damage or injuries. Code red is for extreme weather that can disrupt the whole country.",
+    },
+    intro: {
+      words: ["storm", "gevaarlijk", "waaien", "boom", "thuis"],
+      pills: ["als", "zou"],
+    },
+    paragraphs: [
+      {
+        nl: "Op het nieuws hoort Tom dat het KNMI code oranje geeft. Morgen komt er een zware storm.",
+        en: "On the news Tom hears that the KNMI is giving code orange. Tomorrow a heavy storm is coming.",
+      },
+      {
+        nl: "Lisa legt uit wat de kleuren betekenen. Bij code geel moet je extra opletten. Bij code oranje is het weer echt gevaarlijk, en code rood is nog erger.",
+        en: "Lisa explains what the colours mean. With code yellow you have to pay extra attention. With code orange the weather is really dangerous, and code red is even worse.",
+      },
+      {
+        nl: "\"{{Als het zo hard waait, fiets ik niet naar mijn werk,|als}}\" zegt Lisa. \"Er kunnen bomen omvallen.\"",
+        en: "\"If the wind is that strong, I don't cycle to work,\" says Lisa. \"Trees can fall over.\"",
+      },
+      {
+        nl: "Tom kijkt naar buiten. \"{{Dan zou ik morgen thuis werken,|zou}}\" zegt hij. Lisa vindt dat een goed idee.",
+        en: "Tom looks outside. \"Then I would work from home tomorrow,\" he says. Lisa thinks that is a good idea.",
+      },
+    ],
+    quiz: [
+      { q: "What does “gevaarlijk” mean in “het weer is echt gevaarlijk”?", options: ["dangerous", "cold", "wet"], answer: 0 },
+      { q: "Which word fits? “___ het hard waait, fiets ik niet naar mijn werk.”", options: ["Als", "Dan", "Want"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Dan zou ik morgen thuis werken.", "Dan ik zou morgen thuis werken.", "Dan zou ik morgen werken thuis."], answer: 0 },
+    ],
+  },
 ];

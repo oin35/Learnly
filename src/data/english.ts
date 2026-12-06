@@ -168,6 +168,36 @@ export const englishWords: EnWord[] = [
       "Scratching will only exacerbate the itch.",
     ],
   },
+  {
+    word: "conundrum",
+    pos: "noun",
+    en: "a confusing and difficult problem with no easy answer",
+    tr: "içinden çıkılmaz sorun, bilmece",
+    examples: [
+      "Where to build new homes is a real conundrum for a small, crowded country.",
+      "Choosing between the two job offers was a conundrum.",
+    ],
+  },
+  {
+    word: "lethargic",
+    pos: "adjective",
+    en: "tired, slow and without energy",
+    tr: "uyuşuk, halsiz",
+    examples: [
+      "The heat made everyone lethargic by the afternoon.",
+      "After the flu he felt lethargic for a week.",
+    ],
+  },
+  {
+    word: "meander",
+    pos: "verb",
+    en: "to follow a winding route; to wander slowly without a clear aim",
+    tr: "kıvrılarak akmak; amaçsızca dolaşmak",
+    examples: [
+      "The river meanders through the green polders.",
+      "We let the conversation meander from politics to football.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

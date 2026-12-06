@@ -36,3 +36,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 25 (2026-12-03): Homographs like "meer" (more / lake) cannot get a second lemma; extend the existing meaning and quiz another word. Keep deposit amounts out of the Dutch text when a change is pending.
 - Run 26 (2026-12-04): a new noun whose plural equals an existing verb (pompen) steals that form from older stories' key words; check new forms against existing ids before adding them.
 - Run 27 (2026-12-05): a diminutive gets its own entry (het doosje next to de doos), because its article differs. First run with 3 English words.
+- Run 28 (2026-12-06): check new verbs against existing noun plurals before using them (delen = plural of het deel); separable verb forms in the dictionary must be single words.
