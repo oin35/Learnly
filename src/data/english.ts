@@ -198,6 +198,36 @@ export const englishWords: EnWord[] = [
       "We let the conversation meander from politics to football.",
     ],
   },
+  {
+    word: "tenacious",
+    pos: "adjective",
+    en: "not giving up easily; holding on firmly",
+    tr: "azimli, inatçı",
+    examples: [
+      "A tenacious reporter spent two years uncovering the scandal.",
+      "Weeds are tenacious: they come back every spring.",
+    ],
+  },
+  {
+    word: "nuance",
+    pos: "noun",
+    en: "a small, subtle difference in meaning, colour or feeling",
+    tr: "nüans, ince ayrım",
+    examples: [
+      "The translation lost much of the nuance of the original poem.",
+      "Good debates leave room for nuance.",
+    ],
+  },
+  {
+    word: "procrastinate",
+    pos: "verb",
+    en: "to keep delaying something you should do",
+    tr: "ertelemek, işi sürüncemede bırakmak",
+    examples: [
+      "I tend to procrastinate when a task feels too big.",
+      "Students who procrastinate often study all night before the exam.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

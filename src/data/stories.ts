@@ -2505,4 +2505,84 @@ export const stories: Story[] = [
       { q: "Which sentence is correct?", options: ["Dan zou ik morgen thuis werken.", "Dan ik zou morgen thuis werken.", "Dan zou ik morgen werken thuis."], answer: 0 },
     ],
   },
+  {
+    id: "licht-aan",
+    title: "Licht aan!",
+    titleEn: "Light on!",
+    emoji: "🔦",
+    topic: "Cycling",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Bike lights in the dark",
+      text: "In the Netherlands a cyclist must have a front light and a rear light on in the dark and when it is hard to see. The front light is white or yellow, the rear light red, and lights fixed to the bike may not flash. Loose clip-on lights are allowed. Without lights you can get a fine.",
+    },
+    intro: {
+      words: ["licht", "donker", "achterlicht", "boete", "lampje"],
+      pills: ["imp", "omdat"],
+    },
+    paragraphs: [
+      {
+        nl: "In december is het om vijf uur al donker. Tom fietst naar huis, maar zijn achterlicht doet het niet.",
+        en: "In December it is already dark at five o'clock. Tom cycles home, but his rear light doesn't work.",
+      },
+      {
+        nl: "Lisa ziet het meteen. \"{{Zet je licht aan!|imp}}\" zegt ze. \"Voor wit of geel, achter rood.\"",
+        en: "Lisa sees it at once. \"Turn your light on!\" she says. \"White or yellow at the front, red at the back.\"",
+      },
+      {
+        nl: "{{Zonder licht is fietsen gevaarlijk, omdat auto's je niet goed zien.|omdat}} En de politie kan je een boete geven.",
+        en: "Without lights cycling is dangerous, because cars can't see you well. And the police can give you a fine.",
+      },
+      {
+        nl: "Gelukkig heeft Lisa een los lampje in haar tas. Tom klikt het op zijn fiets en ze rijden samen verder.",
+        en: "Luckily Lisa has a loose light in her bag. Tom clips it onto his bike and they ride on together.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Zonder licht is fietsen gevaarlijk, ___ auto's je niet goed zien.”", options: ["omdat", "want", "dus"], answer: 0 },
+      { q: "What does “een boete” mean in “de politie kan je een boete geven”?", options: ["a fine", "a lamp", "a bicycle"], answer: 0 },
+      { q: "Which sentence tells one person to turn the light on?", options: ["Zet je licht aan!", "Zetten je licht aan!", "Je licht aanzet!"], answer: 0 },
+    ],
+  },
+  {
+    id: "de-reiger",
+    title: "De reiger",
+    titleEn: "The heron",
+    emoji: "🪶",
+    topic: "Animals",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Herons in the city",
+      text: "The grey heron (blauwe reiger) is one of the most common big birds in Dutch cities. It hunts along canals and garden ponds, and in some cities herons wait at fish stalls on the market, hoping for a free fish.",
+    },
+    intro: {
+      words: ["reiger", "grijs", "dichtbij", "wild", "dier"],
+      pills: ["terwijl", "toen"],
+    },
+    paragraphs: [
+      {
+        nl: "Op de markt staat een grote grijze vogel naast de viskraam. Het is een reiger, en hij kijkt heel goed naar de vis.",
+        en: "At the market a big grey bird is standing next to the fish stall. It is a heron, and it is watching the fish very closely.",
+      },
+      {
+        nl: "{{Terwijl de verkoper vis schoonmaakt, wacht de reiger rustig.|terwijl}} Hij beweegt bijna niet.",
+        en: "While the fishmonger is cleaning fish, the heron waits calmly. It hardly moves.",
+      },
+      {
+        nl: "Tom wil een foto maken, maar Lisa zegt: \"Niet te dichtbij komen. Het is een wild dier.\" {{Toen de verkoper even niet keek, pakte de reiger snel een visje.|toen}}",
+        en: "Tom wants to take a photo, but Lisa says: \"Don't come too close. It is a wild animal.\" When the fishmonger wasn't looking for a moment, the heron quickly grabbed a small fish.",
+      },
+      {
+        nl: "Iedereen lacht, ook de verkoper. In Nederlandse steden zie je vaak reigers, vooral bij het water.",
+        en: "Everybody laughs, the fishmonger too. In Dutch cities you often see herons, especially near the water.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “___ de verkoper even niet keek, pakte de reiger een visje.”", options: ["Toen", "Als", "Dan"], answer: 0 },
+      { q: "What does “dichtbij” mean in “niet te dichtbij komen”?", options: ["close", "far away", "quickly"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Terwijl de verkoper vis schoonmaakt, wacht de reiger.", "Terwijl de verkoper schoonmaakt vis, wacht de reiger.", "Terwijl de verkoper vis schoonmaakt, de reiger wacht."], answer: 0 },
+    ],
+  },
 ];
