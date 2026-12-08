@@ -38,4 +38,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 27 (2026-12-05): a diminutive gets its own entry (het doosje next to de doos), because its article differs. First run with 3 English words.
 - Run 28 (2026-12-06): check new verbs against existing noun plurals before using them (delen = plural of het deel); separable verb forms in the dictionary must be single words.
 - Run 29 (2026-12-07): quiz options with wrong forms still need those words in the dictionary (aanzet → aanzetten).
-- Run 30 (2026-12-08): avoid starting a sentence with a capital accented word (Eén); the word checker lowercases only plain letters.
+- Run 30 (2026-12-08): avoid starting a sentence with "Eén": its lowercase "eén" is not the form "één", so the word checker cannot find it.
