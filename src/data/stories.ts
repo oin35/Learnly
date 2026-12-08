@@ -2585,4 +2585,84 @@ export const stories: Story[] = [
       { q: "Which sentence is correct?", options: ["Terwijl de verkoper vis schoonmaakt, wacht de reiger.", "Terwijl de verkoper schoonmaakt vis, wacht de reiger.", "Terwijl de verkoper vis schoonmaakt, de reiger wacht."], answer: 0 },
     ],
   },
+  {
+    id: "de-haven-van-rotterdam",
+    title: "De haven van Rotterdam",
+    titleEn: "The port of Rotterdam",
+    emoji: "🚢",
+    topic: "Geography",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Europe's biggest port",
+      text: "Rotterdam has the largest port in Europe by cargo. In 2025 it handled about 428 million tonnes of goods, including some 14 million containers (counted in TEU, a 20-foot box). Ships from all over the world unload here, and the goods travel on by train, truck and river barge.",
+    },
+    intro: {
+      words: ["haven", "schip", "kraan", "container", "wereld"],
+      pills: ["sup", "indirect"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom en Lisa maken een boottocht door de haven van Rotterdam. Overal zien ze grote schepen en kranen.",
+        en: "Tom and Lisa take a boat trip through the port of Rotterdam. Everywhere they see big ships and cranes.",
+      },
+      {
+        nl: "{{Het is de grootste haven van Europa.|sup}} Elke dag komen er schepen uit de hele wereld.",
+        en: "It is the biggest port in Europe. Every day ships come from all over the world.",
+      },
+      {
+        nl: "\"{{Weet je hoeveel containers hier per jaar aankomen?|indirect}}\" vraagt Lisa. Tom weet het niet. \"Miljoenen!\" zegt ze.",
+        en: "\"Do you know how many containers arrive here every year?\" asks Lisa. Tom doesn't know. \"Millions!\" she says.",
+      },
+      {
+        nl: "Tom kijkt naar een enorm schip vol containers. Misschien zit zijn nieuwe telefoon er ook in, denkt hij.",
+        en: "Tom looks at an enormous ship full of containers. Maybe his new phone is in there too, he thinks.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Het is de ___ haven van Europa.”", options: ["grootste", "groter", "groot"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Weet je hoeveel containers hier aankomen?", "Weet je hoeveel containers aankomen hier?", "Weet je hoeveel komen containers hier aan?"], answer: 0 },
+      { q: "What does “een kraan” mean in “grote schepen en kranen”?", options: ["a crane", "a bridge", "a lighthouse"], answer: 0 },
+    ],
+  },
+  {
+    id: "lekker",
+    title: "Lekker!",
+    titleEn: "Tasty!",
+    emoji: "😋",
+    topic: "Language",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Lekker: not only for food",
+      text: "Lekker means tasty, but the Dutch use it for almost anything pleasant: lekker weer (nice weather), lekker slapen (sleep well), lekker rustig (nice and quiet). \"Slaap lekker!\" is what you say to someone going to bed.",
+    },
+    intro: {
+      words: ["lekker", "weertje", "slapen", "bed", "fijn"],
+      pills: ["als", "imp"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom leert steeds meer Nederlandse woorden. Elke dag hoort hij één woord heel vaak: lekker.",
+        en: "Tom is learning more and more Dutch words. Every day he hears one word very often: lekker.",
+      },
+      {
+        nl: "Bij het ontbijt zegt Lisa: \"Lekker, die koffie!\" Op straat zegt de buurman: \"Lekker weertje, hè?\"",
+        en: "At breakfast Lisa says: \"Nice, this coffee!\" In the street the neighbour says: \"Nice weather, isn't it?\"",
+      },
+      {
+        nl: "{{Als Tom naar bed gaat, zegt Lisa altijd hetzelfde.|als}} \"{{Slaap lekker!|imp}}\"",
+        en: "When Tom goes to bed, Lisa always says the same thing. \"Sleep well!\"",
+      },
+      {
+        nl: "\"Dus lekker is niet alleen voor eten?\" vraagt Tom. \"Nee,\" lacht Lisa. \"Alles wat fijn is, kan lekker zijn.\"",
+        en: "\"So lekker isn't only for food?\" asks Tom. \"No,\" Lisa laughs. \"Everything that is nice can be lekker.\"",
+      },
+    ],
+    quiz: [
+      { q: "What does “Slaap lekker!” mean?", options: ["Sleep well!", "Sleep late!", "Eat well!"], answer: 0 },
+      { q: "What does “Lekker weertje, hè?” mean?", options: ["Nice weather, isn't it?", "Tasty food, isn't it?", "Bad weather, isn't it?"], answer: 0 },
+      { q: "Which word fits? “___ Tom naar bed gaat, zegt Lisa: Slaap lekker!”", options: ["Als", "Dan", "Of"], answer: 0 },
+    ],
+  },
 ];

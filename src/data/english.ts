@@ -228,6 +228,36 @@ export const englishWords: EnWord[] = [
       "Students who procrastinate often study all night before the exam.",
     ],
   },
+  {
+    word: "eloquent",
+    pos: "adjective",
+    en: "speaking or writing clearly and in a way that moves people",
+    tr: "etkili konuşan, belagatli",
+    examples: [
+      "She gave an eloquent speech about the value of public libraries.",
+      "His silence was more eloquent than any answer.",
+    ],
+  },
+  {
+    word: "frivolous",
+    pos: "adjective",
+    en: "not serious or important; spending money or time on silly things",
+    tr: "ciddiyetsiz, havai, önemsiz",
+    examples: [
+      "The court threw out the frivolous complaint.",
+      "He cut all frivolous spending to save for a house.",
+    ],
+  },
+  {
+    word: "reluctant",
+    pos: "adjective",
+    en: "not wanting to do something, so you do it slowly or not at all",
+    tr: "isteksiz, gönülsüz",
+    examples: [
+      "Banks are reluctant to lend money to new companies.",
+      "She was reluctant to leave the party so early.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));
