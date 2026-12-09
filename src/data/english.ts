@@ -258,6 +258,36 @@ export const englishWords: EnWord[] = [
       "She was reluctant to leave the party so early.",
     ],
   },
+  {
+    word: "obsolete",
+    pos: "adjective",
+    en: "no longer used or needed, because something newer has replaced it",
+    tr: "modası geçmiş, kullanım dışı",
+    examples: [
+      "Fax machines became obsolete once everyone had email.",
+      "The new law makes the old permit obsolete.",
+    ],
+  },
+  {
+    word: "lucrative",
+    pos: "adjective",
+    en: "making a lot of money",
+    tr: "kârlı, kazançlı",
+    examples: [
+      "Selling coffee turned out to be a lucrative business.",
+      "She turned down a lucrative offer to stay in her home town.",
+    ],
+  },
+  {
+    word: "deteriorate",
+    pos: "verb",
+    en: "to become worse",
+    tr: "kötüleşmek, bozulmak",
+    examples: [
+      "The old bridge began to deteriorate after years without repairs.",
+      "If the weather continues to deteriorate, the match will be cancelled.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

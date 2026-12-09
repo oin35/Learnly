@@ -39,3 +39,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 28 (2026-12-06): check new verbs against existing noun plurals before using them (delen = plural of het deel); separable verb forms in the dictionary must be single words.
 - Run 29 (2026-12-07): quiz options with wrong forms still need those words in the dictionary (aanzet → aanzetten).
 - Run 30 (2026-12-08): avoid starting a sentence with "Eén": its lowercase "eén" is not the form "één", so the word checker cannot find it.
+- Run 31 (2026-12-09): grep existing insights for a topic before researching it (NEMO was already story 33).

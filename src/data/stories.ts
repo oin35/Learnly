@@ -2665,4 +2665,84 @@ export const stories: Story[] = [
       { q: "Which word fits? “___ Tom naar bed gaat, zegt Lisa: Slaap lekker!”", options: ["Als", "Dan", "Of"], answer: 0 },
     ],
   },
+  {
+    id: "koopavond",
+    title: "Koopavond",
+    titleEn: "Shopping evening",
+    emoji: "🛍️",
+    topic: "Shopping",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Koopavond: late shopping once a week",
+      text: "Most Dutch towns have a koopavond (shopping evening): one evening a week, usually Thursday or Friday, when the shops in the centre stay open until about 9 p.m. Each town decides this for itself, so the day differs from place to place.",
+    },
+    intro: {
+      words: ["koopavond", "cadeau", "druk", "sjaal", "handig"],
+      pills: ["dus", "die"],
+    },
+    paragraphs: [
+      {
+        nl: "Het is donderdag. Tom moet nog een cadeau kopen, maar hij werkt tot zes uur.",
+        en: "It is Thursday. Tom still has to buy a present, but he works until six o'clock.",
+      },
+      {
+        nl: "\"Geen probleem,\" zegt Lisa. \"{{Vanavond is het koopavond, dus de winkels zijn open tot negen uur.|dus}}\"",
+        en: "\"No problem,\" says Lisa. \"Tonight is shopping evening, so the shops are open until nine o'clock.\"",
+      },
+      {
+        nl: "In de stad is het druk. {{Tom vindt een mooie sjaal, die hij voor zijn moeder koopt.|die}}",
+        en: "In town it is busy. Tom finds a nice scarf, which he buys for his mother.",
+      },
+      {
+        nl: "Om half negen lopen ze naar huis. \"Een koopavond is echt handig,\" zegt Tom.",
+        en: "At half past eight they walk home. \"A shopping evening is really handy,\" says Tom.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Vanavond is het koopavond, ___ de winkels zijn open tot negen uur.”", options: ["dus", "omdat", "als"], answer: 0 },
+      { q: "What does “druk” mean in “In de stad is het druk”?", options: ["busy, crowded", "quiet", "cold"], answer: 0 },
+      { q: "What time is “half negen”?", options: ["8:30", "9:30", "9:00"], answer: 0 },
+    ],
+  },
+  {
+    id: "pindakaas",
+    title: "Pindakaas",
+    titleEn: "Peanut butter",
+    emoji: "🥜",
+    topic: "Food",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Why peanut butter is \"peanut cheese\"",
+      text: "The Dutch word for peanut butter is pindakaas: \"peanut cheese\". A popular explanation is that a Dutch law reserved the word boter (butter) for real butter. The word itself is older: it goes back to a peanut paste from Suriname. On bread, it is a classic Dutch lunch and breakfast.",
+    },
+    intro: {
+      words: ["pindakaas", "boterham", "pot", "boter", "smeren"],
+      pills: ["neg", "modpast"],
+    },
+    paragraphs: [
+      {
+        nl: "Lisa smeert pindakaas op haar boterham. Tom kijkt naar de pot. \"Pindakaas? Maar er zit toch geen kaas in?\"",
+        en: "Lisa spreads peanut butter on her slice of bread. Tom looks at the jar. \"Peanut cheese? But there is no cheese in it, is there?\"",
+      },
+      {
+        nl: "Lisa lacht. \"{{Nee, er zit geen kaas in.|neg}} Het zijn gewoon pinda's, olie en een beetje zout.\"",
+        en: "Lisa laughs. \"No, there is no cheese in it. It is just peanuts, oil and a little salt.\"",
+      },
+      {
+        nl: "Ze vertelt wat ze ooit heeft gelezen. {{Vroeger mocht het geen pindaboter heten:|modpast}} dat woord was alleen voor echte boter.",
+        en: "She tells him what she once read. In the past it was not allowed to be called peanut butter: that word was only for real butter.",
+      },
+      {
+        nl: "Tom neemt ook een boterham. \"Pindakaas of pindaboter, het is in ieder geval lekker,\" zegt hij.",
+        en: "Tom takes a slice of bread too. \"Peanut cheese or peanut butter, in any case it is tasty,\" he says.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Er zit ___ kaas in de pindakaas.”", options: ["geen", "niet", "nee"], answer: 0 },
+      { q: "What does “mocht” mean in “het mocht geen pindaboter heten”?", options: ["was allowed to", "wanted to", "had to"], answer: 0 },
+      { q: "What does “smeert” mean in “Lisa smeert pindakaas op haar boterham”?", options: ["spreads", "eats", "buys"], answer: 0 },
+    ],
+  },
 ];
