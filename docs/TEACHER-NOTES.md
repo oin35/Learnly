@@ -40,3 +40,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 29 (2026-12-07): quiz options with wrong forms still need those words in the dictionary (aanzet → aanzetten).
 - Run 30 (2026-12-08): avoid starting a sentence with "Eén": its lowercase "eén" is not the form "één", so the word checker cannot find it.
 - Run 31 (2026-12-09): grep existing insights for a topic before researching it (NEMO was already story 39, "Het groene schip").
+- Run 32 (2026-12-10): single letters (diploma A, B, C) are not dictionary words; keep them in the insight, not in the Dutch text.

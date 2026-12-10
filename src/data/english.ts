@@ -288,6 +288,36 @@ export const englishWords: EnWord[] = [
       "If the weather continues to deteriorate, the match will be cancelled.",
     ],
   },
+  {
+    word: "ambivalent",
+    pos: "adjective",
+    en: "having mixed feelings about something, both positive and negative",
+    tr: "kararsız, ikircikli",
+    examples: [
+      "Many residents are ambivalent about the new tourist attraction.",
+      "She felt ambivalent about moving abroad.",
+    ],
+  },
+  {
+    word: "scrupulous",
+    pos: "adjective",
+    en: "very careful to do things correctly and honestly",
+    tr: "titiz, dürüst ve özenli",
+    examples: [
+      "The accountant was scrupulous about every receipt.",
+      "A scrupulous reporter checks each fact twice.",
+    ],
+  },
+  {
+    word: "galvanize",
+    pos: "verb",
+    en: "to shock or excite people into taking action",
+    tr: "harekete geçirmek, canlandırmak",
+    examples: [
+      "The flood helped galvanize support for stronger dikes.",
+      "Her speech managed to galvanize the tired team.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

@@ -2745,4 +2745,84 @@ export const stories: Story[] = [
       { q: "What does “smeert” mean in “Lisa smeert pindakaas op haar boterham”?", options: ["spreads", "eats", "buys"], answer: 0 },
     ],
   },
+  {
+    id: "het-zwemdiploma",
+    title: "Het zwemdiploma",
+    titleEn: "The swimming diploma",
+    emoji: "🏊",
+    topic: "People",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Swimming diplomas A, B and C",
+      text: "In a country full of water, almost every Dutch child takes swimming lessons, usually from about age 4 or 5. They earn diploma A, then B and C; part of the test is swimming in clothes. With all three, a child can swim safely in a pool and in calm open water.",
+    },
+    intro: {
+      words: ["zwembad", "zwemles", "diploma", "trots", "kleren"],
+      pills: ["dat", "modal"],
+    },
+    paragraphs: [
+      {
+        nl: "Op zaterdag gaan Tom en Lisa naar het zwembad. Het is daar heel druk, want vandaag is er diplomazwemmen.",
+        en: "On Saturday Tom and Lisa go to the swimming pool. It is very busy there, because today is diploma swimming.",
+      },
+      {
+        nl: "Het buurmeisje van zeven doet ook mee. Ze moet een stuk zwemmen met haar kleren aan.",
+        en: "The seven-year-old girl next door takes part too. She has to swim a stretch with her clothes on.",
+      },
+      {
+        nl: "{{Lisa legt uit dat bijna alle kinderen in Nederland zwemles krijgen.|dat}} \"Er is hier zoveel water. {{Je moet kunnen zwemmen.|modal}}\"",
+        en: "Lisa explains that almost all children in the Netherlands get swimming lessons. \"There is so much water here. You must be able to swim.\"",
+      },
+      {
+        nl: "Na een half uur krijgt het buurmeisje haar eerste diploma. Ze is heel trots. \"Nu nog twee,\" zegt haar vader.",
+        en: "After half an hour the girl next door gets her first diploma. She is very proud. \"Two more to go,\" says her father.",
+      },
+    ],
+    quiz: [
+      { q: "What does “zwemles” mean?", options: ["swimming lessons", "swimming pool", "swimming costume"], answer: 0 },
+      { q: "Which word fits? “Lisa legt uit ___ bijna alle kinderen zwemles krijgen.”", options: ["dat", "wat", "of"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Je moet kunnen zwemmen.", "Je kunnen moet zwemmen.", "Je moet zwemmen kunnen gaan."], answer: 0 },
+    ],
+  },
+  {
+    id: "museum-speelklok",
+    title: "Museum Speelklok",
+    titleEn: "Museum Speelklok",
+    emoji: "🎶",
+    topic: "Museums",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Museum Speelklok: music without musicians",
+      text: "Museum Speelklok in Utrecht is full of self-playing instruments: music boxes, musical clocks and big Dutch street organs. Since 1984 it has been in the Buurkerk, a medieval church. Most instruments still work, and the guides let them play during the tours.",
+    },
+    intro: {
+      words: ["kerk", "muziek", "instrument", "orgel", "zelf"],
+      pills: ["vroeger", "sup"],
+    },
+    paragraphs: [
+      {
+        nl: "In Utrecht bezoeken Tom en Lisa een museum in een oude kerk. Binnen hoor je overal muziek.",
+        en: "In Utrecht Tom and Lisa visit a museum in an old church. Inside you hear music everywhere.",
+      },
+      {
+        nl: "Maar er speelt niemand! De instrumenten spelen zelf: muziekdoosjes, klokken en grote orgels.",
+        en: "But nobody is playing! The instruments play by themselves: music boxes, clocks and big organs.",
+      },
+      {
+        nl: "{{Vroeger speelden deze orgels op straat en op de kermis.|vroeger}} Nu staan ze in het museum, en ze doen het nog steeds.",
+        en: "In the past these organs played in the street and at the fair. Now they are in the museum, and they still work.",
+      },
+      {
+        nl: "Een gids zet een groot draaiorgel aan. {{Het is het mooiste orgel dat Tom ooit heeft gehoord.|sup}}",
+        en: "A guide switches on a big street organ. It is the most beautiful organ Tom has ever heard.",
+      },
+    ],
+    quiz: [
+      { q: "What does “zelf” mean in “De instrumenten spelen zelf”?", options: ["by themselves", "loudly", "together"], answer: 0 },
+      { q: "Which word fits? “Het is het ___ orgel dat Tom ooit heeft gehoord.”", options: ["mooiste", "mooier", "mooi"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Vroeger speelden deze orgels op straat.", "Vroeger deze orgels speelden op straat.", "Vroeger speelt deze orgels op straat."], answer: 0 },
+    ],
+  },
 ];
