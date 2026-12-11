@@ -2825,4 +2825,84 @@ export const stories: Story[] = [
       { q: "Which sentence is correct?", options: ["Vroeger speelden deze orgels op straat.", "Vroeger deze orgels speelden op straat.", "Vroeger speelt deze orgels op straat."], answer: 0 },
     ],
   },
+  {
+    id: "ziek-melden",
+    title: "Ziek melden",
+    titleEn: "Calling in sick",
+    emoji: "🤒",
+    topic: "Health",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Calling in sick: what your boss may ask",
+      text: "In the Netherlands you call in sick (je ziek melden) with your employer. Under Dutch privacy rules your boss may ask how long you expect to be away, but not what illness you have. That question is for the company doctor (bedrijfsarts).",
+    },
+    intro: {
+      words: ["koorts", "keelpijn", "leidinggevende", "melden", "honing"],
+      pills: ["refl", "indirect"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom wordt wakker met koorts en keelpijn. Hij kan vandaag niet werken.",
+        en: "Tom wakes up with a fever and a sore throat. He cannot work today.",
+      },
+      {
+        nl: "Hij belt zijn leidinggevende. \"{{Ik meld me ziek,|refl}}\" zegt hij. \"Ik voel me echt niet goed.\"",
+        en: "He calls his manager. \"I'm calling in sick,\" he says. \"I really don't feel well.\"",
+      },
+      {
+        nl: "{{De leidinggevende vraagt hoe lang Tom denkt dat hij ziek is.|indirect}} Hij vraagt niet wat Tom precies heeft: dat mag een werkgever niet vragen.",
+        en: "The manager asks how long Tom thinks he will be ill. He doesn't ask what exactly Tom has: an employer is not allowed to ask that.",
+      },
+      {
+        nl: "Lisa brengt thee met honing. \"Blijf lekker in bed,\" zegt ze. \"Vandaag hoef je niets te doen.\"",
+        en: "Lisa brings tea with honey. \"Stay in bed and rest,\" she says. \"Today you don't have to do anything.\"",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["Ik meld me ziek.", "Ik meld ziek.", "Ik me meld ziek."], answer: 0 },
+      { q: "What does “koorts” mean in “Tom heeft koorts”?", options: ["a fever", "a cough", "a headache"], answer: 0 },
+      { q: "Which word fits? “De leidinggevende vraagt ___ lang Tom ziek is.”", options: ["hoe", "wat", "of"], answer: 0 },
+    ],
+  },
+  {
+    id: "natuurijs",
+    title: "Natuurijs",
+    titleEn: "Natural ice",
+    emoji: "⛸️",
+    topic: "Nature",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Skating on natural ice",
+      text: "When it freezes for a few days, the Dutch rush to skate on ditches, lakes and canals. Local ice clubs check the ice and say when it is safe. Ice is often thinner near bridges and where water flows. As a rule of thumb, about 4–5 cm can carry one adult, but tours need much thicker ice.",
+    },
+    intro: {
+      words: ["ijs", "vriezen", "brug", "dun", "ijsclub"],
+      pills: ["omdat", "zou"],
+    },
+    paragraphs: [
+      {
+        nl: "Het vriest al een week. Op de sloot achter het huis ligt ijs.",
+        en: "It has been freezing for a week. There is ice on the ditch behind the house.",
+      },
+      {
+        nl: "Tom wil meteen gaan schaatsen, maar Lisa zegt: \"Wacht even. {{Bij een brug is het ijs vaak dunner, omdat het water daar stroomt.|omdat}}\"",
+        en: "Tom wants to go skating at once, but Lisa says: \"Wait a moment. Near a bridge the ice is often thinner, because the water flows there.\"",
+      },
+      {
+        nl: "\"{{Ik zou eerst wachten tot de ijsclub zegt dat het veilig is,|zou}}\" zegt ze.",
+        en: "\"I would wait first until the ice club says that it is safe,\" she says.",
+      },
+      {
+        nl: "Twee dagen later is het zover. Het halve dorp staat op het ijs. Tom valt drie keer, maar hij lacht de hele dag.",
+        en: "Two days later the moment has come. Half the village is on the ice. Tom falls three times, but he laughs all day.",
+      },
+    ],
+    quiz: [
+      { q: "What does “Het vriest” mean?", options: ["It is freezing", "It is raining", "It is windy"], answer: 0 },
+      { q: "Which word fits? “Ik ___ eerst wachten.” (I would wait first.)", options: ["zou", "zal", "wil"], answer: 0 },
+      { q: "What does “dunner” mean in “het ijs is dunner”?", options: ["thinner", "thicker", "colder"], answer: 0 },
+    ],
+  },
 ];

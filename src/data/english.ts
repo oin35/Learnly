@@ -318,6 +318,36 @@ export const englishWords: EnWord[] = [
       "Her speech managed to galvanize the tired team.",
     ],
   },
+  {
+    word: "inevitable",
+    pos: "adjective",
+    en: "certain to happen; impossible to avoid",
+    tr: "kaçınılmaz",
+    examples: [
+      "With so much rain, a few flooded cellars were inevitable.",
+      "Some mistakes are inevitable when you learn a new language.",
+    ],
+  },
+  {
+    word: "benevolent",
+    pos: "adjective",
+    en: "kind and wanting to help others",
+    tr: "iyiliksever, hayırsever",
+    examples: [
+      "A benevolent neighbour paid for the children's new playground.",
+      "The old king was remembered as a benevolent ruler.",
+    ],
+  },
+  {
+    word: "ostensibly",
+    pos: "adverb",
+    en: "seemingly or officially, though perhaps not really",
+    tr: "görünüşte, sözde",
+    examples: [
+      "The meeting was ostensibly about the budget, but everyone talked about the merger.",
+      "He left early, ostensibly to catch a train.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));
