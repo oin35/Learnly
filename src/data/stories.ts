@@ -2905,4 +2905,84 @@ export const stories: Story[] = [
       { q: "What does “dunner” mean in “het ijs is dunner”?", options: ["thinner", "thicker", "colder"], answer: 0 },
     ],
   },
+  {
+    id: "het-kerstpakket",
+    title: "Het kerstpakket",
+    titleEn: "The Christmas hamper",
+    emoji: "🎁",
+    topic: "Calendar",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "A kerstpakket from the boss",
+      text: "In December many Dutch employers give their staff a kerstpakket: a box or bag with treats, small gifts or a gift card. It is not compulsory, and not everyone gets one (surveys suggest about one in five employees doesn't), but for many it is a fixed part of the season.",
+    },
+    intro: {
+      words: ["kerstpakket", "doos", "kaars", "spel", "allerlei"],
+      pills: ["erzijn", "q"],
+    },
+    paragraphs: [
+      {
+        nl: "In december krijgt Tom een grote doos van zijn werk. Het is een kerstpakket.",
+        en: "In December Tom gets a big box from work. It is a Christmas hamper.",
+      },
+      {
+        nl: "{{Er zijn allerlei dingen in de doos:|erzijn}} chocola, koffie, een kaars en een spel.",
+        en: "There are all kinds of things in the box: chocolate, coffee, a candle and a game.",
+      },
+      {
+        nl: "\"{{Krijgt iedereen in Nederland een kerstpakket?|q}}\" vraagt Tom. \"Niet iedereen, maar veel mensen krijgen er een van hun werkgever,\" zegt Lisa.",
+        en: "\"Does everybody in the Netherlands get a Christmas hamper?\" asks Tom. \"Not everybody, but many people get one from their employer,\" says Lisa.",
+      },
+      {
+        nl: "Tom pakt alles uit. \"Dit spel spelen we met kerst,\" zegt hij. \"En de chocola eten we nu.\"",
+        en: "Tom unpacks everything. \"We'll play this game at Christmas,\" he says. \"And we'll eat the chocolate now.\"",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “___ zijn allerlei dingen in de doos.”", options: ["Er", "Het", "Dat"], answer: 0 },
+      { q: "Which question is correct?", options: ["Krijgt iedereen een kerstpakket?", "Krijg iedereen een kerstpakket?", "Krijgen iedereen een kerstpakket?"], answer: 0 },
+      { q: "What does “een kaars” mean?", options: ["a candle", "a card", "a cake"], answer: 0 },
+    ],
+  },
+  {
+    id: "de-hijsbalk",
+    title: "De hijsbalk",
+    titleEn: "The hoisting beam",
+    emoji: "🏠",
+    topic: "Cities",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Why canal houses have a hook on top",
+      text: "Old Amsterdam canal houses are narrow and deep, with very steep stairs. At the top of the gable there is often a hoisting beam (hijsbalk) with a hook, once used to lift goods to the attic; today people still use it to move furniture in through the windows. Many of these houses lean forward a little, so that loads do not hit the front wall.",
+    },
+    intro: {
+      words: ["hijsbalk", "trap", "steil", "touw", "gracht"],
+      pills: ["sep", "comp"],
+    },
+    paragraphs: [
+      {
+        nl: "Lisa verhuist naar een smal huis aan een gracht in Amsterdam. De trap is heel steil en heel smal.",
+        en: "Lisa is moving to a narrow house on a canal in Amsterdam. The stairs are very steep and very narrow.",
+      },
+      {
+        nl: "\"Hoe krijgen we de bank naar boven?\" vraagt Tom. Lisa wijst naar de balk met een haak boven aan het huis: een hijsbalk.",
+        en: "\"How do we get the sofa upstairs?\" asks Tom. Lisa points at the beam with a hook at the top of the house: a hoisting beam.",
+      },
+      {
+        nl: "{{Met een touw trekken ze de bank omhoog,|sep}} en door het grote raam gaat hij naar binnen.",
+        en: "With a rope they pull the sofa up, and it goes in through the big window.",
+      },
+      {
+        nl: "Veel grachtenhuizen hangen een beetje naar voren. {{Zo is het hijsen makkelijker,|comp}} want de bank raakt de muur niet.",
+        en: "Many canal houses lean forward a little. That way hoisting is easier, because the sofa doesn't hit the wall.",
+      },
+    ],
+    quiz: [
+      { q: "What does “steil” mean in “De trap is heel steil”?", options: ["steep", "wide", "old"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Ze trekken de bank omhoog.", "Ze omhoogtrekken de bank.", "Ze trekken omhoog de bank."], answer: 0 },
+      { q: "Which word fits? “Zo is het hijsen ___.” (= easier)", options: ["makkelijker", "makkelijk", "makkelijkst"], answer: 0 },
+    ],
+  },
 ];

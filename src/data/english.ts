@@ -348,6 +348,36 @@ export const englishWords: EnWord[] = [
       "He left early, ostensibly to catch a train.",
     ],
   },
+  {
+    word: "dubious",
+    pos: "adjective",
+    en: "probably not true, honest or good; also: doubtful about something",
+    tr: "şüpheli, kuşkulu",
+    examples: [
+      "The website made some dubious claims about its health products.",
+      "I was dubious about the plan at first, but it worked.",
+    ],
+  },
+  {
+    word: "mundane",
+    pos: "adjective",
+    en: "ordinary and not interesting",
+    tr: "sıradan, yavan",
+    examples: [
+      "Most of the job is mundane paperwork.",
+      "She finds beauty in mundane things, like rain on a window.",
+    ],
+  },
+  {
+    word: "insinuate",
+    pos: "verb",
+    en: "to suggest something unpleasant in an indirect way",
+    tr: "ima etmek, üstü kapalı söylemek",
+    examples: [
+      "Are you trying to insinuate that I lied?",
+      "The article seemed to insinuate that the mayor knew about the deal.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));
