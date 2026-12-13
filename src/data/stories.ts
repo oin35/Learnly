@@ -2985,4 +2985,84 @@ export const stories: Story[] = [
       { q: "Which word fits? “Zo is het hijsen ___.” (= easier)", options: ["makkelijker", "makkelijk", "makkelijkst"], answer: 0 },
     ],
   },
+  {
+    id: "de-regenradar",
+    title: "De regenradar",
+    titleEn: "The rain radar",
+    emoji: "🌧️",
+    topic: "Weather",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Check the rain radar first",
+      text: "In the Netherlands it rains on about half of all days (around 192–197 days a year, says the KNMI), usually in short showers. So before they get on the bike, many Dutch people first check a rain radar app to see when the next shower comes and goes.",
+    },
+    intro: {
+      words: ["regenradar", "bui", "lucht", "droog", "precies"],
+      pills: ["te", "als"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom wil naar de markt fietsen, maar de lucht is grijs.",
+        en: "Tom wants to cycle to the market, but the sky is grey.",
+      },
+      {
+        nl: "Lisa pakt haar telefoon en kijkt naar de regenradar. {{Over tien minuten begint het te regenen.|te}}",
+        en: "Lisa takes her phone and looks at the rain radar. In ten minutes it will start to rain.",
+      },
+      {
+        nl: "\"De bui duurt maar een half uur,\" zegt Lisa. \"{{Als we daarna gaan, blijven we droog.|als}}\"",
+        en: "\"The shower only lasts half an hour,\" says Lisa. \"If we go after that, we'll stay dry.\"",
+      },
+      {
+        nl: "Ze drinken eerst koffie. Precies om half twaalf schijnt de zon weer, en ze fietsen samen naar de markt.",
+        en: "First they drink coffee. At exactly half past eleven the sun shines again, and they cycle to the market together.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Over tien minuten begint het ___ regenen.”", options: ["te", "om", "voor"], answer: 0 },
+      { q: "What does “de bui” mean in “De bui duurt maar een half uur”?", options: ["the shower (of rain)", "the wind", "the cloud"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Als we daarna gaan, blijven we droog.", "Als we daarna gaan, we blijven droog.", "Als we gaan daarna, blijven we droog."], answer: 0 },
+    ],
+  },
+  {
+    id: "de-woonboot",
+    title: "De woonboot",
+    titleEn: "The houseboat",
+    emoji: "🛥️",
+    topic: "Cities",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Living on the water",
+      text: "Amsterdam has roughly 2,500 houseboats, along the canals and in other parts of the city. They are connected to water, electricity and (since 2005) the sewer. The city does not add new moorings, so a houseboat with a permit is rare and expensive.",
+    },
+    intro: {
+      words: ["woonboot", "bezoek", "langs", "vergunning", "plek"],
+      pills: ["terwijl", "erzijn"],
+    },
+    paragraphs: [
+      {
+        nl: "Een collega van Tom woont op een woonboot aan een gracht. Op zondag gaan Tom en Lisa bij hem op bezoek.",
+        en: "A colleague of Tom's lives on a houseboat on a canal. On Sunday Tom and Lisa go to visit him.",
+      },
+      {
+        nl: "{{Terwijl ze koffie drinken, vaart er een rondvaartboot langs.|terwijl}} Het hele huis beweegt een beetje.",
+        en: "While they are drinking coffee, a canal tour boat sails past. The whole house moves a little.",
+      },
+      {
+        nl: "\"{{Er zijn in Amsterdam meer dan tweeduizend woonboten,|erzijn}}\" vertelt de collega. \"Maar nieuwe plekken komen er bijna niet bij.\"",
+        en: "\"There are more than two thousand houseboats in Amsterdam,\" the colleague says. \"But hardly any new spots are added.\"",
+      },
+      {
+        nl: "\"Je hebt een vergunning nodig, en de stad geeft geen nieuwe meer. Daarom is een woonboot hier heel duur.\"",
+        en: "\"You need a permit, and the city doesn't give out new ones any more. That is why a houseboat is very expensive here.\"",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “___ zijn in Amsterdam meer dan tweeduizend woonboten.”", options: ["Er", "Het", "Die"], answer: 0 },
+      { q: "What does “een vergunning” mean?", options: ["a permit", "a rope", "a neighbour"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Terwijl ze koffie drinken, vaart er een boot langs.", "Terwijl ze drinken koffie, vaart er een boot langs.", "Terwijl ze koffie drinken, er vaart een boot langs."], answer: 0 },
+    ],
+  },
 ];

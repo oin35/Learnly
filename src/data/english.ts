@@ -378,6 +378,36 @@ export const englishWords: EnWord[] = [
       "The article seemed to insinuate that the mayor knew about the deal.",
     ],
   },
+  {
+    word: "plausible",
+    pos: "adjective",
+    en: "seeming reasonable or likely to be true",
+    tr: "akla yatkın, makul",
+    examples: [
+      "His excuse sounded plausible, so nobody checked it.",
+      "Scientists are looking for a plausible explanation for the warm winter.",
+    ],
+  },
+  {
+    word: "vindicate",
+    pos: "verb",
+    en: "to show that someone or something was right after all",
+    tr: "haklı çıkarmak, aklamak",
+    examples: [
+      "The test results will vindicate the engineers who warned about the bridge.",
+      "She felt vindicated when the plan finally worked.",
+    ],
+  },
+  {
+    word: "austere",
+    pos: "adjective",
+    en: "very simple and plain, without comfort or decoration; also: strict",
+    tr: "sade, gösterişsiz; sert, katı",
+    examples: [
+      "The monks lived in small, austere rooms.",
+      "The government announced an austere budget for next year.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));
