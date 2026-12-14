@@ -3065,4 +3065,84 @@ export const stories: Story[] = [
       { q: "Which sentence is correct?", options: ["Terwijl ze koffie drinken, vaart er een boot langs.", "Terwijl ze drinken koffie, vaart er een boot langs.", "Terwijl ze koffie drinken, er vaart een boot langs."], answer: 0 },
     ],
   },
+  {
+    id: "de-zeehondenpup",
+    title: "De zeehondenpup",
+    titleEn: "The seal pup",
+    emoji: "🦭",
+    topic: "Animals",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "A crying seal pup: keep your distance",
+      text: "Seal pups on Dutch beaches are often not abandoned: the mother leaves them for hours to go hunting. If people come close, she may not dare to come back. Seal centres advise staying at least 30 metres away, keeping dogs on a lead and calling a seal centre or animal ambulance instead of touching the pup.",
+    },
+    intro: {
+      words: ["pup", "huilen", "aanraken", "jagen", "verrekijker"],
+      pills: ["dat", "als"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom en Lisa wandelen op het strand. Ineens zien ze een kleine zeehond in het zand. Het is een pup.",
+        en: "Tom and Lisa are walking on the beach. Suddenly they see a small seal in the sand. It is a pup.",
+      },
+      {
+        nl: "De pup huilt. Tom wil hem meteen helpen, maar Lisa zegt: \"Niet aanraken!\" {{Ze weet dat een moeder haar pup vaak alleen laat om te jagen.|dat}}",
+        en: "The pup is crying. Tom wants to help it at once, but Lisa says: \"Don't touch it!\" She knows that a mother often leaves her pup alone to go hunting.",
+      },
+      {
+        nl: "\"{{Als er mensen dichtbij staan, komt de moeder niet terug,|als}}\" legt ze uit. Ze lopen ver weg en kijken met een verrekijker.",
+        en: "\"If people are standing close by, the mother doesn't come back,\" she explains. They walk far away and watch with binoculars.",
+      },
+      {
+        nl: "Een uur later zwemt er een grote zeehond naar het strand. De moeder is terug! Tom is blij dat hij niets heeft gedaan.",
+        en: "An hour later a big seal swims to the beach. The mother is back! Tom is glad that he didn't do anything.",
+      },
+    ],
+    quiz: [
+      { q: "What does “Niet aanraken!” mean?", options: ["Don't touch!", "Don't come back!", "Don't cry!"], answer: 0 },
+      { q: "Which word fits? “___ er mensen dichtbij staan, komt de moeder niet terug.”", options: ["Als", "Toen", "Of"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Ze weet dat de moeder vaak gaat jagen.", "Ze weet dat de moeder gaat vaak jagen.", "Ze weet dat gaat de moeder vaak jagen."], answer: 0 },
+    ],
+  },
+  {
+    id: "de-kringloopwinkel",
+    title: "De kringloopwinkel",
+    titleEn: "The second-hand shop",
+    emoji: "♻️",
+    topic: "Shopping",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "The kringloopwinkel",
+      text: "Most Dutch towns have a kringloopwinkel: a big second-hand shop where people bring furniture, books, dishes and clothes they no longer need, and others buy them cheaply. Many are run by local organisations, often with volunteers, and they help to throw less away.",
+    },
+    intro: {
+      words: ["kringloopwinkel", "tweedehands", "meubel", "kast", "goedkoop"],
+      pills: ["comp", "perf"],
+    },
+    paragraphs: [
+      {
+        nl: "Lisa heeft een nieuw huis, maar nog weinig meubels. Ze gaat met Tom naar de kringloopwinkel.",
+        en: "Lisa has a new house, but still few pieces of furniture. She goes to the second-hand shop with Tom.",
+      },
+      {
+        nl: "Daar staan tweedehands stoelen, kasten, borden en boeken. Bijna alles is goedkoop.",
+        en: "There are second-hand chairs, cupboards, plates and books. Almost everything is cheap.",
+      },
+      {
+        nl: "Lisa vindt een oude kast. {{Een tweedehands kast is veel goedkoper dan een nieuwe,|comp}} en deze is nog heel mooi.",
+        en: "Lisa finds an old cupboard. A second-hand cupboard is much cheaper than a new one, and this one is still very nice.",
+      },
+      {
+        nl: "{{Tom heeft een lamp voor vijf euro gekocht.|perf}} \"Zo gooien we minder weg,\" zegt Lisa tevreden.",
+        en: "Tom has bought a lamp for five euros. \"This way we throw less away,\" says Lisa, pleased.",
+      },
+    ],
+    quiz: [
+      { q: "What does “tweedehands” mean?", options: ["second-hand", "handmade", "two for one"], answer: 0 },
+      { q: "Which word fits? “Een tweedehands kast is veel ___ dan een nieuwe.”", options: ["goedkoper", "goedkoop", "goedkoopst"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Tom heeft een lamp gekocht.", "Tom heeft een lamp kopen.", "Tom is een lamp gekocht."], answer: 0 },
+    ],
+  },
 ];

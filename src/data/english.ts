@@ -408,6 +408,36 @@ export const englishWords: EnWord[] = [
       "The government announced an austere budget for next year.",
     ],
   },
+  {
+    word: "conspicuous",
+    pos: "adjective",
+    en: "very easy to see or notice",
+    tr: "göze çarpan, dikkat çekici",
+    examples: [
+      "The bright orange bike was conspicuous among the black ones.",
+      "His absence at the meeting was conspicuous.",
+    ],
+  },
+  {
+    word: "diligent",
+    pos: "adjective",
+    en: "working hard and carefully",
+    tr: "çalışkan, özenli",
+    examples: [
+      "A diligent student reviews her notes every evening.",
+      "Thanks to diligent checks, the error was found before printing.",
+    ],
+  },
+  {
+    word: "rhetoric",
+    pos: "noun",
+    en: "language used to persuade people, often impressive but not sincere",
+    tr: "söylem, retorik",
+    examples: [
+      "The campaign was full of rhetoric but short on real plans.",
+      "Behind the rhetoric, little has changed for the residents.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

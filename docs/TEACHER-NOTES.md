@@ -44,3 +44,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 33 (2026-12-11): before a winter topic, check the older winter stories (Elfstedentocht) and take a different angle.
 - Run 34 (2026-12-12): wrong-order quiz options (omhoogtrekken) still need their word in the dictionary; add the joined verb form too.
 - Run 35 (2026-12-13): when sources are mostly tourism sites, round the number down in the Dutch text (meer dan tweeduizend) and say "roughly" in the insight.
+- Run 36 (2026-12-14): wrong options in a quiz must be real dictionary words (use kopen, not the invented gekoopt).
