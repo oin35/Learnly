@@ -438,6 +438,36 @@ export const englishWords: EnWord[] = [
       "Behind the rhetoric, little has changed for the residents.",
     ],
   },
+  {
+    word: "nonchalant",
+    pos: "adjective",
+    en: "calm and relaxed, as if you do not care or worry",
+    tr: "kayıtsız, umursamaz, rahat",
+    examples: [
+      "He gave a nonchalant shrug when they told him he had won.",
+      "Her nonchalant tone hid how nervous she really was.",
+    ],
+  },
+  {
+    word: "tedious",
+    pos: "adjective",
+    en: "long, slow and boring",
+    tr: "sıkıcı, usandırıcı",
+    examples: [
+      "Filling in the tax forms is a tedious job.",
+      "The meeting was so tedious that half the room checked their phones.",
+    ],
+  },
+  {
+    word: "reconcile",
+    pos: "verb",
+    en: "to bring two things or people back into agreement",
+    tr: "uzlaştırmak, bağdaştırmak, barıştırmak",
+    examples: [
+      "It is hard to reconcile low taxes with better public services.",
+      "The two brothers tried to reconcile after years without speaking.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

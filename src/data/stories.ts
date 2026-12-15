@@ -3145,4 +3145,84 @@ export const stories: Story[] = [
       { q: "Which sentence is correct?", options: ["Tom heeft een lamp gekocht.", "Tom heeft een lamp kopen.", "Tom is een lamp gekocht."], answer: 0 },
     ],
   },
+  {
+    id: "een-tweede-slot",
+    title: "Een tweede slot",
+    titleEn: "A second lock",
+    emoji: "🔒",
+    topic: "Cycling",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Bike theft: lock it twice",
+      text: "In 2024 people in the Netherlands reported about 86,000 stolen bikes to the police (CBS), and the real number is higher because many thefts are never reported. Very few stolen bikes come back. That is why many Dutch cyclists use two locks and chain the bike to a rack.",
+    },
+    intro: {
+      words: ["slot", "rek", "stelen", "dief", "vastzetten"],
+      pills: ["modal", "omdat"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom heeft een nieuwe fiets gekocht. Hij zet hem bij het station neer, met één slot.",
+        en: "Tom has bought a new bike. He leaves it at the station, with one lock.",
+      },
+      {
+        nl: "Lisa schudt haar hoofd. \"{{Je moet je fiets altijd aan een rek vastzetten,|modal}}\" zegt ze. \"En gebruik ook een tweede slot.\"",
+        en: "Lisa shakes her head. \"You must always lock your bike to a rack,\" she says. \"And use a second lock too.\"",
+      },
+      {
+        nl: "Elk jaar worden er in Nederland tienduizenden fietsen gestolen. {{Een dief neemt liever een fiets met één slot, omdat dat sneller gaat.|omdat}}",
+        en: "Every year tens of thousands of bikes are stolen in the Netherlands. A thief would rather take a bike with one lock, because that is quicker.",
+      },
+      {
+        nl: "Tom koopt meteen een tweede slot. \"Duur,\" zegt hij, \"maar goedkoper dan een nieuwe fiets.\"",
+        en: "Tom buys a second lock at once. \"Expensive,\" he says, \"but cheaper than a new bike.\"",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Een dief neemt liever een fiets met één slot, ___ dat sneller gaat.”", options: ["omdat", "dus", "maar"], answer: 0 },
+      { q: "What does “gestolen” mean in “fietsen worden gestolen”?", options: ["stolen", "broken", "sold"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Je moet je fiets altijd vastzetten.", "Je moet altijd vastzetten je fiets.", "Je moet je fiets altijd zetten vast."], answer: 0 },
+    ],
+  },
+  {
+    id: "de-rijn-bij-lobith",
+    title: "De Rijn bij Lobith",
+    titleEn: "The Rhine at Lobith",
+    emoji: "🌊",
+    topic: "Water",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Lobith: where the Rhine comes in",
+      text: "The Rhine enters the Netherlands at Lobith, near the German border. The water level measured there is in the news whenever the rivers are high. Above about 12 metres above NAP the rivers spread over their floodplains (uiterwaarden). In 1995 the water rose so high that around 250,000 people had to leave their homes.",
+    },
+    intro: {
+      words: ["rivier", "grens", "meten", "stijgen", "uiterwaard"],
+      pills: ["indirect", "toen"],
+    },
+    paragraphs: [
+      {
+        nl: "Op het nieuws hoort Tom vaak hetzelfde woord: Lobith. Lisa legt uit dat de Rijn daar Nederland binnenkomt, vlak bij de grens met Duitsland.",
+        en: "On the news Tom often hears the same word: Lobith. Lisa explains that the Rhine enters the Netherlands there, close to the border with Germany.",
+      },
+      {
+        nl: "{{Bij Lobith meten ze hoe hoog het water in de rivier is.|indirect}} Na veel regen in Duitsland en Zwitserland stijgt het water snel.",
+        en: "At Lobith they measure how high the water in the river is. After a lot of rain in Germany and Switzerland the water rises fast.",
+      },
+      {
+        nl: "\"Boven de twaalf meter staan de uiterwaarden onder water,\" zegt Lisa. \"{{Toen het water ruim dertig jaar geleden heel hoog was, moesten veel mensen hun huis uit.|toen}}\"",
+        en: "\"Above twelve metres the floodplains are under water,\" says Lisa. \"When the water was very high over thirty years ago, many people had to leave their homes.\"",
+      },
+      {
+        nl: "Tom kijkt naar het nieuws. Vandaag is de rivier gelukkig rustig.",
+        en: "Tom watches the news. Luckily, the river is calm today.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Bij Lobith meten ze ___ hoog het water is.”", options: ["hoe", "wat", "of"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Toen het water hoog was, moesten mensen weg.", "Toen het water was hoog, moesten mensen weg.", "Toen het water hoog was, mensen moesten weg."], answer: 0 },
+      { q: "What does “binnenkomen” mean in “de Rijn komt Nederland binnen”?", options: ["to come in, to enter", "to go out", "to flow back"], answer: 0 },
+    ],
+  },
 ];
