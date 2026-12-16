@@ -3225,4 +3225,84 @@ export const stories: Story[] = [
       { q: "What does “binnenkomen” mean in “de Rijn komt Nederland binnen”?", options: ["to come in, to enter", "to go out", "to flow back"], answer: 0 },
     ],
   },
+  {
+    id: "de-agenda",
+    title: "De agenda",
+    titleEn: "The diary",
+    emoji: "📅",
+    topic: "People",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Everything in the agenda",
+      text: "Many Dutch people plan their free time as carefully as their work: a coffee with a friend can easily be planned two or three weeks ahead in the agenda (diary). Dropping by unannounced is not very common. It is not unfriendly; it is about being reliable.",
+    },
+    intro: {
+      words: ["agenda", "afspreken", "verbaasd", "zomaar", "verwachten"],
+      pills: ["zullen", "mening"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom wil koffie drinken met een collega. \"Heb je morgen tijd?\" vraagt hij.",
+        en: "Tom wants to have coffee with a colleague. \"Do you have time tomorrow?\" he asks.",
+      },
+      {
+        nl: "De collega kijkt in de agenda op haar telefoon. \"Morgen niet, en volgende week ook niet. {{Zullen we over twee weken afspreken?|zullen}}\"",
+        en: "The colleague looks at the diary on her phone. \"Not tomorrow, and not next week either. Shall we meet in two weeks?\"",
+      },
+      {
+        nl: "Tom is verbaasd. Lisa legt uit dat veel Nederlanders ook hun vrije tijd plannen. Zomaar bij iemand op bezoek gaan, dat doen ze niet vaak.",
+        en: "Tom is surprised. Lisa explains that many Dutch people plan their free time too. Just dropping in on someone is something they don't often do.",
+      },
+      {
+        nl: "\"{{Ik vind het eigenlijk wel handig,|mening}}\" zegt Tom later. \"Dan weet je precies wat je kunt verwachten.\"",
+        en: "\"Actually, I think it's quite handy,\" Tom says later. \"Then you know exactly what to expect.\"",
+      },
+    ],
+    quiz: [
+      { q: "What does “Zullen we afspreken?” mean?", options: ["Shall we meet up?", "Do we have to meet?", "Did we meet?"], answer: 0 },
+      { q: "Which word fits? “Ik ___ het eigenlijk wel handig.”", options: ["vind", "denk", "weet"], answer: 0 },
+      { q: "What does “zomaar” mean in “zomaar op bezoek gaan”?", options: ["just like that, unannounced", "often", "together"], answer: 0 },
+    ],
+  },
+  {
+    id: "de-markthal",
+    title: "De Markthal",
+    titleEn: "The Market Hall",
+    emoji: "🌈",
+    topic: "Cities",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Rotterdam's Markthal: a market under an arch",
+      text: "The Markthal in Rotterdam, opened in 2014, is a covered food market inside a huge horseshoe-shaped arch. The arch itself contains some 228 apartments. Its ceiling is covered by a giant artwork of fruit, vegetables and flowers of about 11,000 square metres, roughly the size of two football pitches.",
+    },
+    intro: {
+      words: ["boog", "markt", "appartement", "plafond", "voetbalveld"],
+      pills: ["erzijn", "comp"],
+    },
+    paragraphs: [
+      {
+        nl: "In Rotterdam staat een gebouw dat op een enorme boog lijkt. Het is de Markthal.",
+        en: "In Rotterdam there is a building that looks like an enormous arch. It is the Market Hall.",
+      },
+      {
+        nl: "Binnen is een overdekte markt met kaas, vis, brood en fruit. {{Er zijn ook ruim tweehonderd appartementen in de boog.|erzijn}}",
+        en: "Inside is a covered market with cheese, fish, bread and fruit. There are also over two hundred apartments in the arch.",
+      },
+      {
+        nl: "Tom kijkt omhoog. Het hele plafond is een kleurrijk kunstwerk van groenten, fruit en bloemen. {{Het is groter dan een voetbalveld.|comp}}",
+        en: "Tom looks up. The whole ceiling is a colourful work of art of vegetables, fruit and flowers. It is bigger than a football pitch.",
+      },
+      {
+        nl: "Lisa koopt een warme stroopwafel. \"Wonen boven de markt,\" zegt Tom. \"Dan ruik je elke ochtend vers brood!\"",
+        en: "Lisa buys a warm stroopwafel. \"Living above the market,\" says Tom. \"Then you smell fresh bread every morning!\"",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “___ zijn ruim tweehonderd appartementen in de boog.”", options: ["Er", "Het", "Dat"], answer: 0 },
+      { q: "Which word fits? “Het plafond is groter ___ een voetbalveld.”", options: ["dan", "als", "of"], answer: 0 },
+      { q: "What does “een boog” mean?", options: ["an arch", "a tower", "a bridge"], answer: 0 },
+    ],
+  },
 ];

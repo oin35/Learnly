@@ -468,6 +468,36 @@ export const englishWords: EnWord[] = [
       "The two brothers tried to reconcile after years without speaking.",
     ],
   },
+  {
+    word: "precarious",
+    pos: "adjective",
+    en: "not safe or certain; likely to fall or go wrong",
+    tr: "tehlikeli, güvencesiz, belirsiz",
+    examples: [
+      "Many young workers have precarious contracts with no fixed hours.",
+      "The ladder stood in a precarious position on the wet floor.",
+    ],
+  },
+  {
+    word: "eclectic",
+    pos: "adjective",
+    en: "made of many different styles or sources",
+    tr: "eklektik, çok çeşitli",
+    examples: [
+      "The café has an eclectic mix of old furniture.",
+      "Her taste in music is eclectic, from jazz to Turkish pop.",
+    ],
+  },
+  {
+    word: "zealous",
+    pos: "adjective",
+    en: "full of strong enthusiasm, sometimes too much",
+    tr: "gayretli, şevkli, aşırı hevesli",
+    examples: [
+      "A zealous ticket inspector checked every passenger twice.",
+      "The new manager was zealous about cutting costs.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

@@ -46,3 +46,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 35 (2026-12-13): when sources are mostly tourism sites, round the number down in the Dutch text (meer dan tweeduizend) and say "roughly" in the insight.
 - Run 36 (2026-12-14): wrong options in a quiz must be real dictionary words (use kopen, not the invented gekoopt).
 - Run 37 (2026-12-15): watch for plurals that already belong to another word (sloten = ditches); write years as words or rephrase (ruim dertig jaar geleden).
+- Run 38 (2026-12-16): the dictionary anchor for new nouns is now n("de", "week", "week", "weken"); update insert scripts when an anchor line changes.
