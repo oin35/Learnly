@@ -498,6 +498,36 @@ export const englishWords: EnWord[] = [
       "The new manager was zealous about cutting costs.",
     ],
   },
+  {
+    word: "unprecedented",
+    pos: "adjective",
+    en: "never having happened or existed before",
+    tr: "eşi görülmemiş, emsalsiz",
+    examples: [
+      "The storm caused unprecedented damage along the coast.",
+      "Prices rose at an unprecedented speed last year.",
+    ],
+  },
+  {
+    word: "succinct",
+    pos: "adjective",
+    en: "clear and short, using few words",
+    tr: "kısa ve öz, özlü",
+    examples: [
+      "Please keep your answer succinct: two sentences at most.",
+      "The report ends with a succinct summary of the main risks.",
+    ],
+  },
+  {
+    word: "lenient",
+    pos: "adjective",
+    en: "not as strict as expected when punishing or judging",
+    tr: "hoşgörülü, müsamahakâr",
+    examples: [
+      "The judge gave him a lenient sentence because it was his first offence.",
+      "My parents were lenient about bedtime during the holidays.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

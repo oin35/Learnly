@@ -3305,4 +3305,84 @@ export const stories: Story[] = [
       { q: "What does “een boog” mean?", options: ["an arch", "a tower", "a bridge"], answer: 0 },
     ],
   },
+  {
+    id: "de-kortste-dag",
+    title: "De kortste dag",
+    titleEn: "The shortest day",
+    emoji: "🕯️",
+    topic: "Calendar",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "The shortest day of the year",
+      text: "Around 21 December the middle of the Netherlands gets only about 7 hours and 43 minutes of daylight. Oddly, the earliest sunset is already around 12–13 December, while the latest sunrise only comes around 29–30 December (KNMI). The Dutch call this time \"de donkere dagen voor kerst\": the dark days before Christmas.",
+    },
+    intro: {
+      words: ["kort", "licht", "lang", "ochtend", "aansteken"],
+      pills: ["sup", "comp"],
+    },
+    paragraphs: [
+      {
+        nl: "{{Op eenentwintig december is het de kortste dag van het jaar.|sup}} Het is nog geen acht uur licht.",
+        en: "On the twenty-first of December it is the shortest day of the year. It is light for less than eight hours.",
+      },
+      {
+        nl: "Tom gaat in het donker naar zijn werk en komt in het donker weer thuis. \"Wat een lange nacht,\" zucht hij.",
+        en: "Tom goes to work in the dark and comes home in the dark again. \"What a long night,\" he sighs.",
+      },
+      {
+        nl: "Lisa heeft goed nieuws. {{Na vandaag worden de dagen weer langer.|comp}} Maar in de ochtend blijft het tot eind december nog donker.",
+        en: "Lisa has good news. After today the days get longer again. But in the morning it stays dark until the end of December.",
+      },
+      {
+        nl: "Tom steekt een kaars aan. \"Dan maken we het zelf gezellig,\" zegt hij.",
+        en: "Tom lights a candle. \"Then we'll make it cosy ourselves,\" he says.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Het is de ___ dag van het jaar.”", options: ["kortste", "korter", "kort"], answer: 0 },
+      { q: "Which word fits? “Na vandaag worden de dagen weer ___.”", options: ["langer", "lang", "langst"], answer: 0 },
+      { q: "What does “steekt een kaars aan” mean?", options: ["lights a candle", "buys a candle", "blows out a candle"], answer: 0 },
+    ],
+  },
+  {
+    id: "tot-zo",
+    title: "Tot zo!",
+    titleEn: "See you in a bit!",
+    emoji: "👋",
+    topic: "Language",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Tot zo, tot straks, doei",
+      text: "Dutch goodbyes tell you when you will meet again: \"tot zo\" means in a few minutes, \"tot straks\" later today, \"tot morgen\" tomorrow. \"Doei\" is the everyday bye among friends; \"tot ziens\" is a little more formal.",
+    },
+    intro: {
+      words: ["straks", "verschil", "doei", "weggaan", "minuut"],
+      pills: ["indirect", "als"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom gaat even naar de supermarkt. \"Tot zo!\" roept Lisa.",
+        en: "Tom pops out to the supermarket. \"See you in a bit!\" Lisa calls.",
+      },
+      {
+        nl: "Bij de deur zegt de buurman: \"Tot morgen!\" En bij de kassa zegt de verkoper: \"Fijne dag nog!\"",
+        en: "At the door the neighbour says: \"See you tomorrow!\" And at the till the shop assistant says: \"Have a nice day!\"",
+      },
+      {
+        nl: "Thuis vraagt Tom: \"{{Kun je uitleggen wat het verschil is?|indirect}}\" Lisa lacht. \"Tot zo is over een paar minuten. Tot straks is later vandaag.\"",
+        en: "At home Tom asks: \"Can you explain what the difference is?\" Lisa laughs. \"Tot zo is in a few minutes. Tot straks is later today.\"",
+      },
+      {
+        nl: "\"{{En als je weggaat, zeg je gewoon doei.|als}}\" Tom pakt zijn jas. \"Doei!\" zegt hij, en hij gaat naar de sportschool.",
+        en: "\"And when you leave, you just say doei.\" Tom takes his coat. \"Bye!\" he says, and he goes to the gym.",
+      },
+    ],
+    quiz: [
+      { q: "What does “Tot zo!” mean?", options: ["See you in a bit!", "See you tomorrow!", "See you next week!"], answer: 0 },
+      { q: "Which word fits? “Kun je uitleggen ___ het verschil is?”", options: ["wat", "dat", "of"], answer: 0 },
+      { q: "What does “Doei!” mean?", options: ["Bye!", "Thanks!", "Sorry!"], answer: 0 },
+    ],
+  },
 ];
