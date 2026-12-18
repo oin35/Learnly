@@ -528,6 +528,36 @@ export const englishWords: EnWord[] = [
       "My parents were lenient about bedtime during the holidays.",
     ],
   },
+  {
+    word: "pertinent",
+    pos: "adjective",
+    en: "directly connected to the subject being discussed",
+    tr: "ilgili, yerinde, konuyla doğrudan bağlantılı",
+    examples: [
+      "She asked a pertinent question about the cost of the plan.",
+      "Please keep your comments pertinent to the topic.",
+    ],
+  },
+  {
+    word: "superficial",
+    pos: "adjective",
+    en: "only on the surface; not deep or serious",
+    tr: "yüzeysel, sığ",
+    examples: [
+      "The cut was superficial and healed in a few days.",
+      "The article gave only a superficial view of the problem.",
+    ],
+  },
+  {
+    word: "corroborate",
+    pos: "verb",
+    en: "to support a claim with new evidence or information",
+    tr: "doğrulamak, teyit etmek",
+    examples: [
+      "Two witnesses were able to corroborate her story.",
+      "No other study has yet managed to corroborate these results.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

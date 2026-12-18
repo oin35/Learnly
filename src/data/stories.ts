@@ -3385,4 +3385,84 @@ export const stories: Story[] = [
       { q: "What does “Doei!” mean?", options: ["Bye!", "Thanks!", "Sorry!"], answer: 0 },
     ],
   },
+  {
+    id: "de-bever",
+    title: "De bever",
+    titleEn: "The beaver",
+    emoji: "🦫",
+    topic: "Nature",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Beavers back in the Biesbosch",
+      text: "The beaver had disappeared from the Netherlands by the 19th century. From 1988 a few dozen beavers from the river Elbe were released in the Biesbosch, a large freshwater tidal area of creeks, reeds and willow woods. Today hundreds of beavers live along the Dutch rivers again; you mostly see their pencil-shaped tree stumps.",
+    },
+    intro: {
+      words: ["bever", "kano", "riet", "potlood", "verdwijnen"],
+      pills: ["perf", "omdat"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom en Lisa varen met een kano door de Biesbosch. Overal zien ze water, riet en bos.",
+        en: "Tom and Lisa paddle a canoe through the Biesbosch. Everywhere they see water, reeds and woods.",
+      },
+      {
+        nl: "Lisa wijst naar een boom met een punt, net een potlood. \"{{Hier heeft een bever gewerkt,|perf}}\" zegt ze.",
+        en: "Lisa points at a tree with a point, just like a pencil. \"A beaver has been working here,\" she says.",
+      },
+      {
+        nl: "{{Bijna veertig jaar geleden zijn hier bevers teruggezet, omdat ze in Nederland verdwenen waren.|omdat}}",
+        en: "Almost forty years ago beavers were put back here, because they had disappeared from the Netherlands.",
+      },
+      {
+        nl: "Nu leven er weer honderden bevers langs de rivieren. Tom ziet er niet één, maar hij maakt wel een foto van de boom.",
+        en: "Now hundreds of beavers live along the rivers again. Tom doesn't see a single one, but he does take a photo of the tree.",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["Hier heeft een bever gewerkt.", "Hier is een bever gewerkt.", "Hier heeft een bever werken."], answer: 0 },
+      { q: "Which word fits? “Ze zijn teruggezet, ___ ze verdwenen waren.”", options: ["omdat", "dus", "maar"], answer: 0 },
+      { q: "What does “een bever” mean?", options: ["a beaver", "a heron", "a fox"], answer: 0 },
+    ],
+  },
+  {
+    id: "bij-de-tandarts",
+    title: "Bij de tandarts",
+    titleEn: "At the dentist's",
+    emoji: "🦷",
+    topic: "Health",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "The dentist and your insurance",
+      text: "In the Netherlands dental care for children under 18 is largely paid by the basic health insurance (basisverzekering). For adults it is not: since 2006 normal check-ups and fillings for over-18s are only covered if you take out extra dental insurance (aanvullende verzekering).",
+    },
+    intro: {
+      words: ["tandarts", "kiespijn", "gaatje", "verzekering", "poetsen"],
+      pills: ["toen", "zou"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom heeft al een week kiespijn. Hij belt de tandarts en mag morgen komen.",
+        en: "Tom has had toothache for a week. He calls the dentist and can come tomorrow.",
+      },
+      {
+        nl: "{{Toen de tandarts in zijn mond keek, vond ze een gaatje.|toen}} Ze maakt het meteen dicht.",
+        en: "When the dentist looked in his mouth, she found a cavity. She fills it straight away.",
+      },
+      {
+        nl: "Thuis krijgt Tom de rekening. Hij schrikt: de verzekering betaalt niets. Lisa legt uit dat de tandarts voor volwassenen niet in de basisverzekering zit.",
+        en: "At home Tom gets the bill. He gets a shock: the insurance pays nothing. Lisa explains that the dentist for adults is not in the basic insurance.",
+      },
+      {
+        nl: "\"{{Ik zou volgend jaar een aanvullende verzekering nemen,|zou}}\" zegt ze. Tom knikt. Hij poetst nu elke dag twee keer zijn tanden.",
+        en: "\"I would take extra insurance next year,\" she says. Tom nods. He now brushes his teeth twice every day.",
+      },
+    ],
+    quiz: [
+      { q: "What does “kiespijn” mean?", options: ["toothache", "earache", "back pain"], answer: 0 },
+      { q: "Which word fits? “___ de tandarts in zijn mond keek, vond ze een gaatje.”", options: ["Toen", "Als", "Dan"], answer: 0 },
+      { q: "What does “een aanvullende verzekering” mean?", options: ["extra insurance", "basic insurance", "a dental check-up"], answer: 0 },
+    ],
+  },
 ];
