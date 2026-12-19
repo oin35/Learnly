@@ -3465,4 +3465,84 @@ export const stories: Story[] = [
       { q: "What does “een aanvullende verzekering” mean?", options: ["extra insurance", "basic insurance", "a dental check-up"], answer: 0 },
     ],
   },
+  {
+    id: "wilde-zwijnen",
+    title: "Wilde zwijnen",
+    titleEn: "Wild boars",
+    emoji: "🐗",
+    topic: "Nature",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "The Veluwe: forests, heath and wild boars",
+      text: "The Veluwe in Gelderland, about 1,000 km², is the largest nature area in the Netherlands. Its hills are push moraines from an ice age some 150,000 years ago. Between the forests and the purple heath live red deer and wild boars; walkers often meet them on the paths at dusk.",
+    },
+    intro: {
+      words: ["natuurgebied", "heide", "heuvel", "ijstijd", "zwijn"],
+      pills: ["sup", "dat"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom en Lisa wandelen op de Veluwe. {{Het is het grootste natuurgebied van Nederland.|sup}}",
+        en: "Tom and Lisa are walking on the Veluwe. It is the largest nature area in the Netherlands.",
+      },
+      {
+        nl: "Er zijn bossen, heide en lage heuvels. {{Lisa vertelt dat de heuvels heel oud zijn: ze komen uit de ijstijd.|dat}}",
+        en: "There are forests, heath and low hills. Lisa tells him that the hills are very old: they come from the ice age.",
+      },
+      {
+        nl: "Ineens hoort Tom iets tussen de bomen. Een groep wilde zwijnen loopt over het pad!",
+        en: "Suddenly Tom hears something between the trees. A group of wild boars walks across the path!",
+      },
+      {
+        nl: "Ze blijven stil staan tot de dieren weg zijn. \"Dit vergeet ik nooit,\" fluistert Tom.",
+        en: "They stand still until the animals have gone. \"I'll never forget this,\" Tom whispers.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Het is het ___ natuurgebied van Nederland.”", options: ["grootste", "groter", "groot"], answer: 0 },
+      { q: "What does “wilde zwijnen” mean?", options: ["wild boars", "wild horses", "red deer"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Lisa vertelt dat de heuvels heel oud zijn.", "Lisa vertelt dat de heuvels zijn heel oud.", "Lisa vertelt dat zijn de heuvels heel oud."], answer: 0 },
+    ],
+  },
+  {
+    id: "de-kerststol",
+    title: "De kerststol",
+    titleEn: "The Christmas stollen",
+    emoji: "🍞",
+    topic: "Food",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Kerststol for Christmas breakfast",
+      text: "A kerststol is a sweet oval Christmas bread with raisins, currants and candied peel, and a roll of almond paste (amandelspijs) in the middle. It is dusted with powdered sugar and often eaten in slices at Christmas breakfast. Around Easter the same bread is called paasstol.",
+    },
+    intro: {
+      words: ["kerststol", "krent", "amandelspijs", "plak", "zoet"],
+      pills: ["perf", "imp"],
+    },
+    paragraphs: [
+      {
+        nl: "Op Eerste Kerstdag staat er een kerststol op de ontbijttafel. Het is een zoet brood met rozijnen en krenten.",
+        en: "On Christmas Day there is a Christmas stollen on the breakfast table. It is a sweet bread with raisins and currants.",
+      },
+      {
+        nl: "In het midden zit een lange rol amandelspijs. Er ligt poedersuiker op, net sneeuw.",
+        en: "In the middle there is a long roll of almond paste. There is powdered sugar on top, just like snow.",
+      },
+      {
+        nl: "{{Lisa heeft de stol gisteren bij de bakker gekocht.|perf}} Tom neemt een plak. \"Lekker!\" zegt hij.",
+        en: "Lisa bought the stollen at the baker's yesterday. Tom takes a slice. \"Delicious!\" he says.",
+      },
+      {
+        nl: "\"{{Neem er nog een!|imp}}\" zegt Lisa. \"Met Pasen eten we bijna hetzelfde brood. Dan heet het paasstol.\"",
+        en: "\"Have another one!\" says Lisa. \"At Easter we eat almost the same bread. Then it is called paasstol.\"",
+      },
+    ],
+    quiz: [
+      { q: "What does “amandelspijs” mean?", options: ["almond paste", "raisins", "powdered sugar"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Lisa heeft de stol gekocht.", "Lisa is de stol gekocht.", "Lisa heeft de stol kopen."], answer: 0 },
+      { q: "What does “Neem er nog een!” mean?", options: ["Have another one!", "Don't take one!", "Take it away!"], answer: 0 },
+    ],
+  },
 ];

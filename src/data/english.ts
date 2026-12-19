@@ -558,6 +558,36 @@ export const englishWords: EnWord[] = [
       "No other study has yet managed to corroborate these results.",
     ],
   },
+  {
+    word: "tenuous",
+    pos: "adjective",
+    en: "very weak or thin; easily broken or doubted",
+    tr: "zayıf, çürük, pamuk ipliğine bağlı",
+    examples: [
+      "The link between the two events is tenuous at best.",
+      "The coalition kept a tenuous majority of one seat.",
+    ],
+  },
+  {
+    word: "pivotal",
+    pos: "adjective",
+    en: "of central importance; the point everything turns on",
+    tr: "kilit, belirleyici, çok önemli",
+    examples: [
+      "The final match was a pivotal moment in her career.",
+      "Ports play a pivotal role in the Dutch economy.",
+    ],
+  },
+  {
+    word: "elusive",
+    pos: "adjective",
+    en: "hard to find, catch or achieve",
+    tr: "yakalanması zor, ele geçmez",
+    examples: [
+      "The beaver is an elusive animal that mostly comes out at night.",
+      "For years, a solution to the housing crisis has remained elusive.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

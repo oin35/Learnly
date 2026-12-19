@@ -49,3 +49,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 38 (2026-12-16): the dictionary anchor for new nouns is now n("de", "week", "week", "weken"); update insert scripts when an anchor line changes.
 - Run 39 (2026-12-17): intro key words are lemma ids (kort, lang), never comparative forms (kortste, langer).
 - Run 40 (2026-12-18): when an old entry lacks a past form (vond, gewerkt), add it to that entry rather than a new lemma.
+- Run 41 (2026-12-19): a form added for one separable verb (steekt → aansteken) blocks other verbs with the same stem (oversteken); pick another verb.
