@@ -588,6 +588,36 @@ export const englishWords: EnWord[] = [
       "For years, a solution to the housing crisis has remained elusive.",
     ],
   },
+  {
+    word: "fortuitous",
+    pos: "adjective",
+    en: "happening by chance, usually in a lucky way",
+    tr: "tesadüfi, şans eseri olan",
+    examples: [
+      "Their meeting at the station was entirely fortuitous.",
+      "A fortuitous gap in the clouds let us see the eclipse.",
+    ],
+  },
+  {
+    word: "cogent",
+    pos: "adjective",
+    en: "clear, logical and convincing",
+    tr: "ikna edici, güçlü, mantıklı",
+    examples: [
+      "She made a cogent case for building more cycle paths.",
+      "The report offers no cogent reason for the delay.",
+    ],
+  },
+  {
+    word: "facetious",
+    pos: "adjective",
+    en: "joking about serious things in a way that is not appropriate",
+    tr: "yersiz şakalar yapan, ciddiyetsiz",
+    examples: [
+      "He made a facetious remark during the safety briefing.",
+      "I was being facetious; of course I'll help you move.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

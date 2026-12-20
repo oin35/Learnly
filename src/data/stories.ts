@@ -3545,4 +3545,84 @@ export const stories: Story[] = [
       { q: "What does “Neem er nog een!” mean?", options: ["Have another one!", "Don't take one!", "Take it away!"], answer: 0 },
     ],
   },
+  {
+    id: "dichte-mist",
+    title: "Dichte mist",
+    titleEn: "Thick fog",
+    emoji: "🌫️",
+    topic: "Weather",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Dichte mist: less than 200 metres",
+      text: "In autumn and winter thick fog is common in the Netherlands. The KNMI calls fog \"dicht\" when you can see less than 200 metres, and often gives code yellow for it: drive slower and keep more distance. Front fog lights go on below 200 metres of visibility, rear fog lights only below 50 metres.",
+    },
+    intro: {
+      words: ["mist", "dicht", "overkant", "langzaam", "zicht"],
+      pills: ["als", "comp"],
+    },
+    paragraphs: [
+      {
+        nl: "Op een koude ochtend in december is alles wit. Er hangt dichte mist.",
+        en: "On a cold morning in December everything is white. There is thick fog.",
+      },
+      {
+        nl: "Tom kan de overkant van de straat bijna niet zien. Op de radio waarschuwt het KNMI: code geel.",
+        en: "Tom can hardly see the other side of the street. On the radio the KNMI gives a warning: code yellow.",
+      },
+      {
+        nl: "\"{{Als het zicht zo slecht is, moet je langzaam rijden,|als}}\" zegt Lisa. {{Ze fietst langzamer dan normaal, met haar licht aan.|comp}}",
+        en: "\"If the visibility is this bad, you have to ride slowly,\" says Lisa. She cycles more slowly than usual, with her light on.",
+      },
+      {
+        nl: "Om elf uur is de mist weg. De zon schijnt, en de bomen zijn wit van de rijp.",
+        en: "At eleven o'clock the fog is gone. The sun shines, and the trees are white with frost.",
+      },
+    ],
+    quiz: [
+      { q: "What does “dichte mist” mean?", options: ["thick fog", "heavy rain", "black ice"], answer: 0 },
+      { q: "Which word fits? “Lisa fietst ___ dan normaal.” (= more slowly)", options: ["langzamer", "langzaam", "langzaamst"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Als het zicht slecht is, moet je langzaam rijden.", "Als het zicht slecht is, je moet langzaam rijden.", "Als het zicht is slecht, moet je langzaam rijden."], answer: 0 },
+    ],
+  },
+  {
+    id: "goede-voornemens",
+    title: "Goede voornemens",
+    titleEn: "Good resolutions",
+    emoji: "📝",
+    topic: "Calendar",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "New Year's resolutions",
+      text: "Around New Year many Dutch people make goede voornemens (resolutions). In a 2025 survey (Hart van Nederland panel) about a third said they had some; losing weight and exercising more were the favourites. Only about a quarter of those who had resolutions the year before said they had (partly) kept them.",
+    },
+    intro: {
+      words: ["voornemen", "sporten", "snoepen", "volhouden", "onderzoek"],
+      pills: ["indirect", "wens"],
+    },
+    paragraphs: [
+      {
+        nl: "Het is bijna oud en nieuw. {{Lisa vraagt Tom of hij goede voornemens heeft.|indirect}}",
+        en: "It is almost New Year's Eve. Lisa asks Tom whether he has any good resolutions.",
+      },
+      {
+        nl: "\"{{Ik hoop dat ik volgend jaar meer ga sporten,|wens}}\" zegt Tom. \"En dat ik minder ga snoepen.\"",
+        en: "\"I hope that I'll exercise more next year,\" says Tom. \"And that I'll eat fewer sweets.\"",
+      },
+      {
+        nl: "Lisa lacht. Volgens een onderzoek heeft ongeveer een derde van de Nederlanders goede voornemens. Maar weinig mensen houden ze het hele jaar vol.",
+        en: "Lisa laughs. According to a survey, about a third of Dutch people have good resolutions. But few people keep them up all year.",
+      },
+      {
+        nl: "\"Dan begin ik gewoon klein,\" zegt Tom. \"Elke dag tien minuten wandelen. Dat kan ik wel volhouden.\"",
+        en: "\"Then I'll just start small,\" says Tom. \"Ten minutes of walking every day. I can keep that up.\"",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Lisa vraagt ___ hij goede voornemens heeft.”", options: ["of", "dat", "wat"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Ik hoop dat ik meer ga sporten.", "Ik hoop dat ik ga meer sporten.", "Ik hoop dat ga ik meer sporten."], answer: 0 },
+      { q: "What does “volhouden” mean in “Dat kan ik wel volhouden”?", options: ["to keep it up", "to give up", "to begin"], answer: 0 },
+    ],
+  },
 ];
