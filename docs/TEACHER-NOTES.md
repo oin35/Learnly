@@ -51,3 +51,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 40 (2026-12-18): when an old entry lacks a past form (vond, gewerkt), add it to that entry rather than a new lemma.
 - Run 41 (2026-12-19): a form added for one separable verb (steekt → aansteken) blocks other verbs with the same stem (oversteken); pick another verb.
 - Run 42 (2026-12-20): survey figures differ a lot between polls; name the poll and year in the notes and use rounded words (een derde) in the Dutch text.
+- Run 43 (2026-12-21): plurals that change meaning (paar → paren for pairs) need to be added to the existing entry.

@@ -3625,4 +3625,84 @@ export const stories: Story[] = [
       { q: "What does “volhouden” mean in “Dat kan ik wel volhouden”?", options: ["to keep it up", "to give up", "to begin"], answer: 0 },
     ],
   },
+  {
+    id: "zelf-scannen",
+    title: "Zelf scannen",
+    titleEn: "Scanning yourself",
+    emoji: "🛒",
+    topic: "Shopping",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Self-scanning and the spot check",
+      text: "In many Dutch supermarkets you can scan your own shopping with a hand scanner or at a self-checkout. Now and then the system asks for a spot check (steekproef): a staff member scans a few items again. Supermarkets call it random, but consumer programmes report that it is not always pure chance.",
+    },
+    intro: {
+      words: ["scanner", "boodschappen", "controle", "medewerker", "kloppen"],
+      pills: ["terwijl", "perf"],
+    },
+    paragraphs: [
+      {
+        nl: "In de supermarkt pakt Tom een scanner. {{Terwijl hij boodschappen doet, scant hij alles zelf.|terwijl}}",
+        en: "In the supermarket Tom takes a scanner. While he does the shopping, he scans everything himself.",
+      },
+      {
+        nl: "Bij de uitgang wil hij betalen. Maar dan staat er op het scherm: controle.",
+        en: "At the exit he wants to pay. But then the screen says: check.",
+      },
+      {
+        nl: "Een medewerker komt naar hem toe en scant een paar producten opnieuw. Tom is een beetje nerveus.",
+        en: "A staff member comes over to him and scans a few products again. Tom is a bit nervous.",
+      },
+      {
+        nl: "\"Alles klopt,\" zegt de medewerker. {{Gelukkig heeft Tom niets vergeten.|perf}} Hij betaalt met zijn pinpas en gaat naar huis.",
+        en: "\"Everything is correct,\" says the staff member. Luckily Tom hasn't forgotten anything. He pays with his debit card and goes home.",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["Terwijl hij boodschappen doet, scant hij alles.", "Terwijl hij doet boodschappen, scant hij alles.", "Terwijl hij boodschappen doet, hij scant alles."], answer: 0 },
+      { q: "What does “klopt” mean in “Alles klopt”?", options: ["is correct", "is broken", "is cheap"], answer: 0 },
+      { q: "Which word fits? “Gelukkig heeft Tom niets ___.”", options: ["vergeten", "vergeet", "vergat"], answer: 0 },
+    ],
+  },
+  {
+    id: "de-ooievaar",
+    title: "De ooievaar",
+    titleEn: "The stork",
+    emoji: "🪺",
+    topic: "Animals",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "The stork came back",
+      text: "By the 1970s the white stork had almost disappeared as a breeding bird in the Netherlands. From 1969 bird protection groups helped it with stork stations and nests on tall poles. It worked: today well over a thousand pairs breed again, and since 2004 the stork is no longer on the Dutch Red List.",
+    },
+    intro: {
+      words: ["ooievaar", "nest", "paal", "broeden", "wei"],
+      pills: ["dat", "vroeger"],
+    },
+    paragraphs: [
+      {
+        nl: "Op een hoge paal naast de wei ligt een groot nest. Er staat een ooievaar op.",
+        en: "On a tall pole next to the meadow there is a big nest. A stork is standing on it.",
+      },
+      {
+        nl: "{{Lisa vertelt dat de ooievaar bijna uit Nederland verdwenen was.|dat}}",
+        en: "Lisa tells him that the stork had almost disappeared from the Netherlands.",
+      },
+      {
+        nl: "{{Vroeger waren er nog maar een paar paren over.|vroeger}} Maar mensen hebben de vogels geholpen, met nesten op hoge palen.",
+        en: "In the past there were only a few pairs left. But people helped the birds, with nests on tall poles.",
+      },
+      {
+        nl: "Nu broeden er weer meer dan duizend paren in Nederland. Tom maakt een foto. \"En hij brengt de baby's, toch?\" lacht hij.",
+        en: "Now more than a thousand pairs breed in the Netherlands again. Tom takes a photo. \"And it brings the babies, right?\" he laughs.",
+      },
+    ],
+    quiz: [
+      { q: "What does “een nest” mean?", options: ["a nest", "a pole", "a meadow"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Lisa vertelt dat de ooievaar bijna verdwenen was.", "Lisa vertelt dat de ooievaar was bijna verdwenen.", "Lisa vertelt dat was de ooievaar bijna verdwenen."], answer: 0 },
+      { q: "What does “broeden” mean in “Er broeden duizend paren”?", options: ["to breed, to sit on eggs", "to fly away", "to look for food"], answer: 0 },
+    ],
+  },
 ];

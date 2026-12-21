@@ -618,6 +618,36 @@ export const englishWords: EnWord[] = [
       "I was being facetious; of course I'll help you move.",
     ],
   },
+  {
+    word: "anecdotal",
+    pos: "adjective",
+    en: "based on personal stories rather than careful research",
+    tr: "kişisel anlatılara dayanan, kanıtsız",
+    examples: [
+      "The evidence that the diet works is purely anecdotal.",
+      "Anecdotal reports suggest the new rule has changed little.",
+    ],
+  },
+  {
+    word: "ominous",
+    pos: "adjective",
+    en: "suggesting that something bad is going to happen",
+    tr: "uğursuz, kötüye işaret eden",
+    examples: [
+      "Dark, ominous clouds gathered over the sea.",
+      "There was an ominous silence after the announcement.",
+    ],
+  },
+  {
+    word: "sporadic",
+    pos: "adjective",
+    en: "happening only now and then, not regularly",
+    tr: "seyrek, ara sıra olan, düzensiz",
+    examples: [
+      "The forecast is for sporadic showers in the afternoon.",
+      "Contact between the two families has been sporadic.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));
