@@ -49,15 +49,20 @@ npm test && npm run build && npm run smoke
 All three must pass. If something fails, fix it. If you cannot fix it, **do not publish**: describe the problem in the report.
 
 ## 6. Publish
-1. `npm run build:artifact` (writes `dist-artifact/page.html`).
-2. Read the live page first: `Artifact` with `action: "read"` and the URL above (the tool requires it).
-3. `Artifact` publish: `file_path` = absolute path of `dist-artifact/page.html`, `url` = the URL above,
-   `root` = absolute path of `public`, `files` = `[{"path": "audio/pack-NNN.mp3", "contentType": "audio/mpeg"}]` for **only the new pack(s)**,
-   and a short `label`. Do not pass `icon` or `title`.
-   If the publish is refused because a newer version of the page exists (someone else published while you worked), pull the
-   latest code (`git pull --rebase origin claude/zen-faraday-5mk9rj`), rebuild with `npm run build:artifact`, read the saved copy the tool
-   points to, check that your build contains everything that version has, and publish again.
-4. Confirm with `Artifact` `action: "list"`, `scope: "files"` that the new pack is there.
+The old `Artifact` tool is retired; publish with the `claude-artifacts` server tools (since 2026-12-22).
+1. `npm run build:artifact`. It writes `dist-artifact/page.html` and `dist-artifact/index.html` (the same page inside the
+   HTML shell the old tool added, plus a `claude:search` description). Publish `index.html`.
+2. Check the live version first: `get_artifact` (slug = the URL above) and `list_files`. The newest pack listed must be the one
+   from the last run, and the live `index.html` should be your last build (same size, apart from the build timestamp).
+3. `publish_files` with `slug` = the URL above, `base_version` = the version from step 2, `shared_live: "public"`,
+   `artifact_title: "Don Pablo’s Dutch Class"` (the page is public, so both are required), a short `label`, no `title` or `icon`, and
+   `files` = `[{"as": "index.html", "path": "<abs>/dist-artifact/index.html"}, {"as": "audio/pack-NNN.mp3", "path": "<abs>/public/audio/pack-NNN.mp3"}]`
+   with **only the new pack(s)**. Files not listed are kept (default patch mode). Never pass `mode: "replace"`.
+   If the publish is refused because a newer version exists, pull the latest code (`git pull --rebase origin claude/zen-faraday-5mk9rj`),
+   rebuild, check with `read_artifact` what that version has, make sure your build contains it, and publish again.
+4. Confirm with `list_files` that the new pack is there and that its sha256 matches `sha256sum public/audio/pack-NNN.mp3`.
+   The publish result warns about a download link: that is the to-do "add to calendar" (.ics) button, which cannot download
+   inside the claude.ai viewer (it works on the GitHub Pages site). It does not block publishing.
 
 ## 7. Save and report
 - Write `docs/story-notes/YYYY-MM-DD.md`: the two stories (title, difficulty, topic, insight), the sources used, anything you were

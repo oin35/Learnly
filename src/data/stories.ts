@@ -3705,4 +3705,84 @@ export const stories: Story[] = [
       { q: "What does “broeden” mean in “Er broeden duizend paren”?", options: ["to breed, to sit on eggs", "to fly away", "to look for food"], answer: 0 },
     ],
   },
+  {
+    id: "het-van-gogh-museum",
+    title: "Het Van Gogh Museum",
+    titleEn: "The Van Gogh Museum",
+    emoji: "🌻",
+    topic: "Museums",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Van Gogh: book a time first",
+      text: "The Van Gogh Museum in Amsterdam opened in 1973 and holds the largest Van Gogh collection in the world: about 200 paintings, 500 drawings and more than 750 letters, with works like Sunflowers and Almond Blossom. You cannot buy a ticket at the door: you book online and choose a start time.",
+    },
+    intro: {
+      words: ["kaartje", "bestellen", "schilderij", "tekening", "brief"],
+      pills: ["modpast", "te"],
+    },
+    paragraphs: [
+      {
+        nl: "Lisa wil met Tom naar het Van Gogh Museum. {{Vorig jaar kon Tom bij de deur geen kaartje kopen.|modpast}} Hij moest weer naar huis.",
+        en: "Lisa wants to go to the Van Gogh Museum with Tom. Last year Tom couldn't buy a ticket at the door. He had to go home again.",
+      },
+      {
+        nl: "{{Daarom probeert Lisa de kaartjes nu online te bestellen.|te}} Ze moet ook een tijd kiezen. Om tien uur is alles vol, maar om twee uur is er nog plek.",
+        en: "That's why Lisa tries to order the tickets online now. She also has to choose a time. At ten o'clock everything is full, but at two o'clock there is still room.",
+      },
+      {
+        nl: "In het museum zijn schilderijen, tekeningen en brieven van Vincent van Gogh te zien. Tom blijft lang staan bij de Zonnebloemen.",
+        en: "In the museum you can see paintings, drawings and letters by Vincent van Gogh. Tom stands for a long time at the Sunflowers.",
+      },
+      {
+        nl: "\"Wat een kleuren!\" zegt hij. \"De bloemen lijken echt.\" Na een paar uur hebben ze honger. Ze eten een broodje in het café van het museum.",
+        en: "\"What colours!\" he says. \"The flowers look real.\" After a few hours they are hungry. They eat a sandwich in the museum café.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Vorig jaar ___ Tom geen kaartje kopen.”", options: ["kon", "kan", "kunnen"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Lisa probeert de kaartjes online te bestellen.", "Lisa probeert de kaartjes online bestellen.", "Lisa probeert te de kaartjes online bestellen."], answer: 0 },
+      { q: "What does “een tekening” mean?", options: ["a drawing", "a painting", "a letter"], answer: 0 },
+    ],
+  },
+  {
+    id: "de-albert-cuypmarkt",
+    title: "De Albert Cuypmarkt",
+    titleEn: "The Albert Cuyp market",
+    emoji: "🧀",
+    topic: "Food",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "The Albert Cuyp and “een onsje meer”",
+      text: "The Albert Cuyp Market in De Pijp, Amsterdam, has been there since 1905, when the city decided to organise the street trade in the neighbourhood. With about 260 stalls it is open from Monday to Saturday. At a market you often still buy by the ons (100 grams), and a seller may ask: “Mag het een onsje meer zijn?”",
+    },
+    intro: {
+      words: ["kraam", "verkoper", "kaas", "onsje", "weegschaal"],
+      pills: ["zou", "als"],
+    },
+    paragraphs: [
+      {
+        nl: "Op zaterdag gaan Tom en Lisa naar de Albert Cuypmarkt. Het is druk en overal roepen verkopers wat ze hebben.",
+        en: "On Saturday Tom and Lisa go to the Albert Cuyp market. It is busy and everywhere sellers call out what they have.",
+      },
+      {
+        nl: "Bij een kraam met kaas vraagt de verkoper: \"Wat mag het zijn?\" {{Lisa zegt: \"Ik zou graag twee ons oude kaas willen.\"|zou}}",
+        en: "At a cheese stall the seller asks: \"What would you like?\" Lisa says: \"I would like two hundred grams of old cheese, please.\"",
+      },
+      {
+        nl: "De verkoper snijdt een stuk en legt het op de weegschaal. \"Het is iets meer. Mag het een onsje meer zijn?\" Lisa lacht en zegt ja.",
+        en: "The seller cuts a piece and puts it on the scales. \"It's a bit more. Is a little more okay?\" Lisa laughs and says yes.",
+      },
+      {
+        nl: "Verderop ruikt het naar warme stroop. {{\"Als je hier bent, moet je een verse stroopwafel eten,\" zegt Tom.|als}} Ze eten hem meteen op.",
+        en: "Further on it smells of warm syrup. \"If you're here, you have to eat a fresh stroopwafel,\" says Tom. They eat it straight away.",
+      },
+    ],
+    quiz: [
+      { q: "What does “twee ons” mean in “twee ons kaas”?", options: ["two hundred grams", "two kilos", "twenty grams"], answer: 0 },
+      { q: "You want to ask politely for cheese. What do you say?", options: ["Ik zou graag twee ons kaas willen.", "Ik zou graag twee ons kaas wil.", "Ik zal graag twee ons kaas willen."], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Als je hier bent, moet je een stroopwafel eten.", "Als je bent hier, moet je een stroopwafel eten.", "Als je hier bent, je moet een stroopwafel eten."], answer: 0 },
+    ],
+  },
 ];

@@ -52,3 +52,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 41 (2026-12-19): a form added for one separable verb (steekt → aansteken) blocks other verbs with the same stem (oversteken); pick another verb.
 - Run 42 (2026-12-20): survey figures differ a lot between polls; name the poll and year in the notes and use rounded words (een derde) in the Dutch text.
 - Run 43 (2026-12-21): plurals that change meaning (paar → paren for pairs) need to be added to the existing entry.
+- Run 44 (2026-12-22): a word that is already a form of another lemma (ons = us, wegen = roads) can't get its own entry; reword (weegschaal) or add the meaning to the existing entry, and pick a key word that is a standalone token (markt only appears inside Cuypmarkt).

@@ -648,6 +648,36 @@ export const englishWords: EnWord[] = [
       "Contact between the two families has been sporadic.",
     ],
   },
+  {
+    word: "prudent",
+    pos: "adjective",
+    en: "careful and sensible, thinking about the future",
+    tr: "tedbirli, sağduyulu",
+    examples: [
+      "It would be prudent to book your tickets early.",
+      "She made a prudent decision to save part of her salary.",
+    ],
+  },
+  {
+    word: "jeopardize",
+    pos: "verb",
+    en: "to put something in danger of being harmed or lost",
+    tr: "tehlikeye atmak",
+    examples: [
+      "One careless mistake could jeopardize the whole project.",
+      "He did not want to jeopardize his friendship with her.",
+    ],
+  },
+  {
+    word: "reticent",
+    pos: "adjective",
+    en: "not willing to say much about your thoughts or feelings",
+    tr: "suskun, ağzı sıkı, çekingen",
+    examples: [
+      "He is reticent about his plans for next year.",
+      "The normally reticent manager spoke openly at the meeting.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));
