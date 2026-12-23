@@ -3785,4 +3785,84 @@ export const stories: Story[] = [
       { q: "Which sentence is correct?", options: ["Als je hier bent, moet je een stroopwafel eten.", "Als je bent hier, moet je een stroopwafel eten.", "Als je hier bent, je moet een stroopwafel eten."], answer: 0 },
     ],
   },
+  {
+    id: "de-kerstmarkt-in-de-grot",
+    title: "De kerstmarkt in de grot",
+    titleEn: "The Christmas market in the cave",
+    emoji: "🎄",
+    topic: "Calendar",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Kerststad Valkenburg: Christmas underground",
+      text: "Before Christmas, Valkenburg in South Limburg calls itself Kerststad Valkenburg (Christmas Town). Its best-known Christmas markets are underground, in old marl quarries such as the Gemeentegrot, where people cut soft limestone (mergel) for centuries. The markets draw hundreds of thousands of visitors each year.",
+    },
+    intro: {
+      words: ["grot", "mergel", "steen", "gang", "verdwalen"],
+      pills: ["toen", "indirect"],
+    },
+    paragraphs: [
+      {
+        nl: "Vorige week gingen Tom en Lisa naar Valkenburg, in het zuiden van Limburg. Daar is de kerstmarkt niet op een plein, maar onder de grond.",
+        en: "Last week Tom and Lisa went to Valkenburg, in the south of Limburg. There the Christmas market is not on a square, but underground.",
+      },
+      {
+        nl: "{{Toen ze de grot in liepen, zagen ze overal lichtjes.|toen}} De muren waren van mergel, een zachte, gele steen. Vroeger haalden mensen die steen hier uit de grond.",
+        en: "When they walked into the cave, they saw little lights everywhere. The walls were made of marl, a soft, yellow stone. In the past people took that stone out of the ground here.",
+      },
+      {
+        nl: "Tussen de kraampjes rook het naar warme chocolademelk. {{Lisa vroeg aan een verkoper hoe lang de gangen zijn.|indirect}} \"Kilometers lang,\" zei hij. \"Je kunt hier echt verdwalen.\"",
+        en: "Between the little stalls it smelled of hot chocolate. Lisa asked a seller how long the tunnels are. \"Kilometres long,\" he said. \"You can really get lost here.\"",
+      },
+      {
+        nl: "Tom kocht een kerstbal voor de boom. Buiten was het koud en donker. \"Volgend jaar gaan we weer,\" zei Lisa.",
+        en: "Tom bought a Christmas bauble for the tree. Outside it was cold and dark. \"Next year we'll go again,\" said Lisa.",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["Toen ze de grot in liepen, zagen ze lichtjes.", "Toen ze liepen de grot in, zagen ze lichtjes.", "Toen ze de grot in liepen, ze zagen lichtjes."], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Lisa vroeg hoe lang de gangen zijn.", "Lisa vroeg hoe lang zijn de gangen.", "Lisa vroeg hoe de gangen zijn lang."], answer: 0 },
+      { q: "What does “verdwalen” mean in “Je kunt hier echt verdwalen”?", options: ["to get lost", "to slip and fall", "to get cold"], answer: 0 },
+    ],
+  },
+  {
+    id: "deventer-koek",
+    title: "Deventer koek",
+    titleEn: "Deventer koek",
+    emoji: "🍯",
+    topic: "Provinces",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Overijssel: Hanseatic towns and Deventer koek",
+      text: "Zwolle is the capital of Overijssel. Along the river IJssel lie the old Hanseatic towns Deventer, Kampen, Zwolle and Hasselt, which traded with cities around the North Sea and the Baltic in the Middle Ages. Deventer is known for Deventer koek, a spiced honey cake with rye flour; rules for it are known from 1417, and the recipe is kept secret.",
+    },
+    intro: {
+      words: ["koek", "honing", "kruid", "recept", "geheim"],
+      pills: ["perf", "omdat"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom en Lisa gaan een dagje naar Deventer, een oude stad aan de IJssel in Overijssel.",
+        en: "Tom and Lisa go to Deventer for a day, an old town on the IJssel in Overijssel.",
+      },
+      {
+        nl: "Vroeger was Deventer een Hanzestad. Schepen kwamen hier met producten uit andere landen, en de stad werd rijk.",
+        en: "In the past Deventer was a Hanseatic town. Ships came here with products from other countries, and the town became rich.",
+      },
+      {
+        nl: "In een winkeltje koopt Tom een Deventer koek. {{Hij heeft die koek nog nooit geproefd.|perf}} De koek is bruin en zacht en ruikt naar honing en kruiden.",
+        en: "In a little shop Tom buys a Deventer koek. He has never tasted that cake. The cake is brown and soft and smells of honey and spices.",
+      },
+      {
+        nl: "{{Lisa koopt er ook een, omdat haar moeder dol is op koek.|omdat}} \"Het recept is geheim,\" zegt de verkoper. \"Alleen de bakker weet het.\"",
+        en: "Lisa buys one too, because her mother loves cake. \"The recipe is secret,\" says the seller. \"Only the baker knows it.\"",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Hij heeft die koek nog nooit ___.”", options: ["geproefd", "proeft", "proefde"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Lisa koopt er een, omdat haar moeder dol is op koek.", "Lisa koopt er een, omdat haar moeder is dol op koek.", "Lisa koopt er een, omdat is haar moeder dol op koek."], answer: 0 },
+      { q: "What does “geheim” mean in “Het recept is geheim”?", options: ["secret", "famous", "old"], answer: 0 },
+    ],
+  },
 ];

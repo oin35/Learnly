@@ -678,6 +678,36 @@ export const englishWords: EnWord[] = [
       "The normally reticent manager spoke openly at the meeting.",
     ],
   },
+  {
+    word: "arduous",
+    pos: "adjective",
+    en: "needing a lot of effort and hard work over a long time",
+    tr: "zahmetli, çetin, yorucu",
+    examples: [
+      "The climb to the top was long and arduous.",
+      "Finding a flat in the city can be an arduous process.",
+    ],
+  },
+  {
+    word: "tangible",
+    pos: "adjective",
+    en: "real and clear enough to be seen, felt or measured",
+    tr: "somut, elle tutulur",
+    examples: [
+      "The new plan has brought tangible results for local schools.",
+      "There is no tangible evidence that the policy works.",
+    ],
+  },
+  {
+    word: "deter",
+    pos: "verb",
+    en: "to make someone decide not to do something",
+    tr: "caydırmak, vazgeçirmek",
+    examples: [
+      "High prices deter many young people from buying a house.",
+      "Cameras were installed to deter thieves.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));
