@@ -54,3 +54,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 43 (2026-12-21): plurals that change meaning (paar → paren for pairs) need to be added to the existing entry.
 - Run 44 (2026-12-22): a word that is already a form of another lemma (ons = us, wegen = roads) can't get its own entry; reword (weegschaal) or add the meaning to the existing entry, and pick a key word that is a standalone token (markt only appears inside Cuypmarkt).
 - Run 45 (2026-12-23): a story told in the simple past showed that many common verbs had no past forms in the dictionary (ging, zag, kwam, kocht); add them to the existing entry when a past-tense story needs them.
+- Run 46 (2026-12-24): a plural that is also another lemma's form (bel → bellen = to ring) must be left out; give the noun no plural rather than break the verb.

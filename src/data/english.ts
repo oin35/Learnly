@@ -708,6 +708,36 @@ export const englishWords: EnWord[] = [
       "Cameras were installed to deter thieves.",
     ],
   },
+  {
+    word: "inherent",
+    pos: "adjective",
+    en: "being a natural and permanent part of something",
+    tr: "doğasında olan, içkin",
+    examples: [
+      "Every investment carries some inherent risk.",
+      "There is an inherent tension between speed and quality.",
+    ],
+  },
+  {
+    word: "rampant",
+    pos: "adjective",
+    en: "spreading or happening a lot, in a way that is hard to control",
+    tr: "yaygın, kontrolsüz biçimde artan",
+    examples: [
+      "Rumours were rampant after the sudden announcement.",
+      "The report warns of rampant fraud in online ticket sales.",
+    ],
+  },
+  {
+    word: "lament",
+    pos: "verb",
+    en: "to express sadness or regret about something",
+    tr: "yakınmak, hayıflanmak, ağıt yakmak",
+    examples: [
+      "Older residents lament the loss of the local market.",
+      "She lamented that she had never learned to play the piano.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

@@ -3865,4 +3865,84 @@ export const stories: Story[] = [
       { q: "What does “geheim” mean in “Het recept is geheim”?", options: ["secret", "famous", "old"], answer: 0 },
     ],
   },
+  {
+    id: "delfts-blauw",
+    title: "Delfts blauw",
+    titleEn: "Delft blue",
+    emoji: "🏺",
+    topic: "Cities",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Delft Blue: a Dutch copy of Chinese porcelain",
+      text: "Delft Blue (Delfts blauw) is blue-and-white earthenware from Delft in Zuid-Holland. In the 17th century Chinese porcelain was rare and expensive, so Delft potters made earthenware that looked like it; around 1700 the town had more than thirty potteries. Only one of them, founded in 1653, still works today.",
+    },
+    intro: {
+      words: ["aardewerk", "porselein", "tegel", "duur", "eeuw"],
+      pills: ["waswas", "die"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom en Lisa zijn in Delft, een oude stad in Zuid-Holland. In bijna elke winkel zien ze blauw en wit aardewerk.",
+        en: "Tom and Lisa are in Delft, an old town in Zuid-Holland. In almost every shop they see blue and white earthenware.",
+      },
+      {
+        nl: "{{In de zeventiende eeuw was Chinees porselein heel duur.|waswas}} {{Daarom maakten pottenbakkers in Delft aardewerk dat erop leek.|die}}",
+        en: "In the seventeenth century Chinese porcelain was very expensive. That is why potters in Delft made earthenware that looked like it.",
+      },
+      {
+        nl: "Lisa kiest een kleine tegel met een molen erop. \"Die is voor mijn oma,\" zegt ze. Tom vraagt of de tegel echt met de hand geschilderd is.",
+        en: "Lisa chooses a small tile with a windmill on it. \"That one is for my grandma,\" she says. Tom asks whether the tile is really painted by hand.",
+      },
+      {
+        nl: "\"Ja, en daarom is hij ook duurder,\" zegt de verkoper. Lisa betaalt toch, want haar oma houdt van molens.",
+        en: "\"Yes, and that is why it is also more expensive,\" says the seller. Lisa pays anyway, because her grandma loves windmills.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “In de zeventiende eeuw ___ porselein heel duur.”", options: ["was", "is", "waren"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Ze maakten aardewerk dat erop leek.", "Ze maakten aardewerk die erop leek.", "Ze maakten aardewerk wat erop leek."], answer: 0 },
+      { q: "What does “een tegel” mean?", options: ["a tile", "a cup", "a plate"], answer: 0 },
+    ],
+  },
+  {
+    id: "de-kerstboom",
+    title: "De kerstboom",
+    titleEn: "The Christmas tree",
+    emoji: "🌲",
+    topic: "Calendar",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Fifty cents per Christmas tree",
+      text: "After New Year many Dutch towns collect the old Christmas trees. Children often help: they drag trees to a collection point and get a small reward, usually 50 cents per tree (a few towns give more or less). Some kids collect dozens of trees and save the money.",
+    },
+    intro: {
+      words: ["kerstboom", "naald", "kar", "inleveren", "sparen"],
+      pills: ["zullen", "als"],
+    },
+    paragraphs: [
+      {
+        nl: "Het is begin januari. De kerstboom staat nog in de kamer, maar hij verliest veel naalden. {{\"Zullen we hem vandaag weggooien?\" vraagt Lisa.|zullen}}",
+        en: "It is early January. The Christmas tree is still in the living room, but it is losing a lot of needles. \"Shall we throw it away today?\" Lisa asks.",
+      },
+      {
+        nl: "Dan gaat de bel. Voor de deur staat de buurjongen met een kar vol bomen.",
+        en: "Then the doorbell rings. The neighbour's boy is standing at the door with a cart full of trees.",
+      },
+      {
+        nl: "\"Mag ik uw kerstboom?\" vraagt hij. {{\"Als ik hem inlever, krijg ik vijftig cent.\"|als}}",
+        en: "\"May I have your Christmas tree?\" he asks. \"If I hand it in, I get fifty cents.\"",
+      },
+      {
+        nl: "Tom helpt hem met de boom. \"Ik heb er al twaalf,\" zegt de jongen trots. \"Ik spaar voor een nieuwe fiets.\"",
+        en: "Tom helps him with the tree. \"I already have twelve,\" the boy says proudly. \"I'm saving for a new bike.\"",
+      },
+    ],
+    quiz: [
+      { q: "What does “Zullen we hem vandaag weggooien?” mean?", options: ["Shall we throw it away today?", "Will it fall over today?", "Did we throw it away today?"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Als ik hem inlever, krijg ik vijftig cent.", "Als ik hem inlever, ik krijg vijftig cent.", "Als ik inlever hem, krijg ik vijftig cent."], answer: 0 },
+      { q: "What does “sparen” mean in “Ik spaar voor een nieuwe fiets”?", options: ["to save money", "to borrow money", "to repair"], answer: 0 },
+    ],
+  },
 ];
