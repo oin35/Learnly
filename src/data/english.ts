@@ -738,6 +738,36 @@ export const englishWords: EnWord[] = [
       "She lamented that she had never learned to play the piano.",
     ],
   },
+  {
+    word: "wary",
+    pos: "adjective",
+    en: "careful because you think something might be dangerous or cause problems",
+    tr: "temkinli, ihtiyatlı",
+    examples: [
+      "Be wary of emails that ask for your bank details.",
+      "Investors are wary of putting more money into the project.",
+    ],
+  },
+  {
+    word: "trivial",
+    pos: "adjective",
+    en: "small and not important",
+    tr: "önemsiz, sıradan",
+    examples: [
+      "They argued for an hour about a trivial detail.",
+      "The fix looked trivial, but it took all afternoon.",
+    ],
+  },
+  {
+    word: "ponder",
+    pos: "verb",
+    en: "to think carefully about something for a long time",
+    tr: "derin derin düşünmek, kafa yormak",
+    examples: [
+      "She paused to ponder the question before answering.",
+      "He spent the evening pondering his next move.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

@@ -3945,4 +3945,84 @@ export const stories: Story[] = [
       { q: "What does “sparen” mean in “Ik spaar voor een nieuwe fiets”?", options: ["to save money", "to borrow money", "to repair"], answer: 0 },
     ],
   },
+  {
+    id: "kerstkransjes",
+    title: "Kerstkransjes",
+    titleEn: "Little Christmas wreaths",
+    emoji: "🍪",
+    topic: "Food",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Kerstkransjes: biscuits for the tree",
+      text: "Kerstkransjes (little Christmas wreaths) are traditional Dutch Christmas biscuits: small round rings with a hole in the middle, often topped with flaked almonds. The hole is there so you can hang them in the Christmas tree on a ribbon, and take one off now and then.",
+    },
+    intro: {
+      words: ["koekje", "gat", "amandel", "deeg", "lint"],
+      pills: ["imp", "sup"],
+    },
+    paragraphs: [
+      {
+        nl: "Op Eerste Kerstdag bakt Lisa kerstkransjes met Tom. Het zijn ronde koekjes met een gat in het midden.",
+        en: "On Christmas Day Lisa bakes kerstkransjes with Tom. They are round biscuits with a hole in the middle.",
+      },
+      {
+        nl: "{{\"Strooi wat amandelen op het deeg,\" zegt Lisa.|imp}} Tom maakt met een dopje een gaatje in elk koekje.",
+        en: "\"Sprinkle some almonds on the dough,\" says Lisa. Tom makes a little hole in each biscuit with a bottle cap.",
+      },
+      {
+        nl: "Na twintig minuten komen ze uit de oven. Ze ruiken naar boter en suiker. {{\"Dit zijn de lekkerste koekjes van het jaar,\" zegt Tom.|sup}}",
+        en: "After twenty minutes they come out of the oven. They smell of butter and sugar. \"These are the tastiest biscuits of the year,\" says Tom.",
+      },
+      {
+        nl: "Door elk gaatje doen ze een rood lintje. Dan hangen ze de kransjes in de kerstboom. Maar Tom eet er stiekem al twee op.",
+        en: "Through each little hole they put a red ribbon. Then they hang the little wreaths in the Christmas tree. But Tom secretly eats two of them already.",
+      },
+    ],
+    quiz: [
+      { q: "Lisa tells Tom what to do. Which sentence does she say?", options: ["Strooi wat amandelen op het deeg.", "Je strooit amandelen op het deeg.", "Ze strooit amandelen op het deeg."], answer: 0 },
+      { q: "Which word fits? “Dit zijn de ___ koekjes van het jaar.”", options: ["lekkerste", "lekkerder", "lekker"], answer: 0 },
+      { q: "What does “een lintje” mean?", options: ["a little ribbon", "a little hole", "a little biscuit"], answer: 0 },
+    ],
+  },
+  {
+    id: "de-beste-wensen",
+    title: "De beste wensen",
+    titleEn: "The best wishes",
+    emoji: "🥂",
+    topic: "Language",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "“De beste wensen!” — but until when?",
+      text: "In January the Dutch wish everyone they meet for the first time that year “Gelukkig nieuwjaar!” or “De beste wensen!”, at work too. There is no fixed end date: many people stop after Driekoningen (6 January), others keep going until about the middle of the month.",
+    },
+    intro: {
+      words: ["wens", "nieuwjaar", "collega", "koffieautomaat", "stoppen"],
+      pills: ["mening", "zou"],
+    },
+    paragraphs: [
+      {
+        nl: "Het is acht januari. Bij de koffieautomaat ziet Tom een collega. Hij heeft haar dit jaar nog niet gezien.",
+        en: "It is the eighth of January. At the coffee machine Tom sees a colleague. He hasn't seen her yet this year.",
+      },
+      {
+        nl: "\"Gelukkig nieuwjaar! De beste wensen!\" zegt hij. \"Jij ook,\" lacht ze. \"Maar is het daar niet een beetje laat voor?\"",
+        en: "\"Happy New Year! Best wishes!\" he says. \"You too,\" she laughs. \"But isn't it a bit late for that?\"",
+      },
+      {
+        nl: "{{\"Ik vind dat het tot half januari nog mag,\" zegt Tom.|mening}} De collega denkt dat je na Driekoningen moet stoppen, op zes januari.",
+        en: "\"I think it's still fine until the middle of January,\" says Tom. The colleague thinks you should stop after Driekoningen, on the sixth of January.",
+      },
+      {
+        nl: "{{\"Dan zou ik volgend jaar eerder moeten zijn,\" lacht Tom.|zou}} Ze drinken samen koffie en praten over de vakantie.",
+        en: "\"Then I should be earlier next year,\" Tom laughs. They drink coffee together and talk about the holidays.",
+      },
+    ],
+    quiz: [
+      { q: "You meet a colleague in January for the first time that year. What do you say?", options: ["De beste wensen!", "Fijne verjaardag!", "Goede reis!"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Ik vind dat het nog mag.", "Ik vind dat mag het nog.", "Ik vind dat het mag nog."], answer: 0 },
+      { q: "What does “Dan zou ik volgend jaar eerder moeten zijn” mean?", options: ["Then I should be earlier next year.", "Then I was earlier last year.", "Then I will not come next year."], answer: 0 },
+    ],
+  },
 ];
