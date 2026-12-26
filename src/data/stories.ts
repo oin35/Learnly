@@ -4025,4 +4025,84 @@ export const stories: Story[] = [
       { q: "What does “Dan zou ik volgend jaar eerder moeten zijn” mean?", options: ["Then I should be earlier next year.", "Then I was earlier last year.", "Then I will not come next year."], answer: 0 },
     ],
   },
+  {
+    id: "welke-bak",
+    title: "Welke bak?",
+    titleEn: "Which bin?",
+    emoji: "♻️",
+    topic: "Everyday life",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Gft, pmd and restafval",
+      text: "Most Dutch households separate their waste: gft (groente-, fruit- en tuinafval: vegetable, fruit and garden waste, which becomes compost), paper, glass and often pmd (plastic, metal and drink cartons). What is left is restafval. The rules differ per municipality: in some big cities, such as Amsterdam and Utrecht, a factory sorts the pmd out of the general waste instead.",
+    },
+    intro: {
+      words: ["afval", "afvalbak", "restafval", "drankkarton", "compost"],
+      pills: ["dus", "die"],
+    },
+    paragraphs: [
+      {
+        nl: "In de keuken van Tom en Lisa staan drie afvalbakken: een voor gft, een voor pmd en een voor restafval.",
+        en: "In Tom and Lisa's kitchen there are three bins: one for gft, one for pmd and one for general waste.",
+      },
+      {
+        nl: "Tom heeft een leeg melkpak in zijn hand. {{Het is een drankkarton, dus het moet bij het pmd.|dus}}",
+        en: "Tom has an empty milk carton in his hand. It is a drink carton, so it has to go with the pmd.",
+      },
+      {
+        nl: "{{Het gft is het afval dat compost wordt: schillen, koffiedik en bladeren uit de tuin.|die}}",
+        en: "The gft is the waste that becomes compost: peels, coffee grounds and leaves from the garden.",
+      },
+      {
+        nl: "Dan twijfelt Tom over een vette pizzadoos. \"Die mag niet bij het oud papier,\" zegt Lisa. \"Die gaat bij het restafval.\"",
+        en: "Then Tom is unsure about a greasy pizza box. \"That can't go with the old paper,\" says Lisa. \"That goes in the general waste.\"",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Het is een drankkarton, ___ het moet bij het pmd.”", options: ["dus", "omdat", "of"], answer: 0 },
+      { q: "Which word fits? “Het gft is het afval ___ compost wordt.”", options: ["dat", "die", "wie"], answer: 0 },
+      { q: "What does “het restafval” mean?", options: ["the general waste (what is left)", "the garden waste", "the old paper"], answer: 0 },
+    ],
+  },
+  {
+    id: "leren-reanimeren",
+    title: "Leren reanimeren",
+    titleEn: "Learning to resuscitate",
+    emoji: "❤️",
+    topic: "Health",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "HartslagNu: help within six minutes",
+      text: "More than 240,000 trained volunteers (burgerhulpverleners) are registered with HartslagNu. When someone nearby has a cardiac arrest and 112 is called, the ambulance control room can send them an alert. That way, in more than 90% of the Netherlands, resuscitation with an AED can start within six minutes.",
+    },
+    intro: {
+      words: ["reanimeren", "hartstilstand", "oefenen", "borst", "aanmelden"],
+      pills: ["indirect", "modal"],
+    },
+    paragraphs: [
+      {
+        nl: "Op het werk doet Tom een cursus: hij leert reanimeren. {{De instructeur legt uit wat je moet doen bij een hartstilstand.|indirect}}",
+        en: "At work Tom does a course: he learns how to resuscitate. The instructor explains what you have to do when someone has a cardiac arrest.",
+      },
+      {
+        nl: "Tom oefent op een pop. Hij drukt dertig keer hard op de borst en beademt dan twee keer. Daarna oefent hij met een AED.",
+        en: "Tom practises on a dummy. He presses hard on the chest thirty times and then gives two rescue breaths. After that he practises with an AED.",
+      },
+      {
+        nl: "{{\"Je kunt je ook aanmelden als burgerhulpverlener,\" zegt de instructeur.|modal}} \"Als iemand in de buurt een hartstilstand heeft, krijg je een bericht op je telefoon.\"",
+        en: "\"You can also sign up as a volunteer responder,\" says the instructor. \"If someone nearby has a cardiac arrest, you get a message on your phone.\"",
+      },
+      {
+        nl: "Tom meldt zich meteen aan. \"Hopelijk krijg ik nooit een bericht,\" zegt hij. \"Maar nu weet ik wat ik moet doen.\"",
+        en: "Tom signs up right away. \"Hopefully I'll never get a message,\" he says. \"But now I know what I have to do.\"",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["De instructeur legt uit wat je moet doen.", "De instructeur legt uit wat moet je doen.", "De instructeur legt uit wat doe je moeten."], answer: 0 },
+      { q: "What does “een hartstilstand” mean?", options: ["a cardiac arrest", "a heart test", "a slow heartbeat"], answer: 0 },
+      { q: "What does “Tom meldt zich aan” mean?", options: ["Tom signs up.", "Tom calls in sick.", "Tom gives up."], answer: 0 },
+    ],
+  },
 ];

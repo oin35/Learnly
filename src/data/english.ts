@@ -768,6 +768,36 @@ export const englishWords: EnWord[] = [
       "He spent the evening pondering his next move.",
     ],
   },
+  {
+    word: "daunting",
+    pos: "adjective",
+    en: "making you feel worried that something will be difficult",
+    tr: "göz korkutucu, yıldırıcı",
+    examples: [
+      "Moving to a new country can be a daunting experience.",
+      "The list of repairs looked daunting at first.",
+    ],
+  },
+  {
+    word: "stoic",
+    pos: "adjective",
+    en: "accepting pain or trouble calmly, without complaining",
+    tr: "metanetli, sabırlı, soğukkanlı",
+    examples: [
+      "She remained stoic throughout the long hospital stay.",
+      "The fans were stoic about another rainy match.",
+    ],
+  },
+  {
+    word: "culminate",
+    pos: "verb",
+    en: "to reach a final, often important, point after a series of events",
+    tr: "doruğa ulaşmak, sonuçlanmak",
+    examples: [
+      "Months of planning will culminate in a big opening night.",
+      "The protests culminated in a change of policy.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));
