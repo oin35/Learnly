@@ -798,6 +798,36 @@ export const englishWords: EnWord[] = [
       "The protests culminated in a change of policy.",
     ],
   },
+  {
+    word: "meagre",
+    pos: "adjective",
+    en: "very small in amount and not enough",
+    tr: "yetersiz, kıt, cılız",
+    examples: [
+      "They lived on a meagre income for years.",
+      "The meagre results did not justify the cost.",
+    ],
+  },
+  {
+    word: "elated",
+    pos: "adjective",
+    en: "very happy and excited",
+    tr: "çok sevinçli, coşkulu",
+    examples: [
+      "She was elated when she heard she had got the job.",
+      "The elated fans sang all the way home.",
+    ],
+  },
+  {
+    word: "bolster",
+    pos: "verb",
+    en: "to make something stronger or more confident",
+    tr: "desteklemek, güçlendirmek",
+    examples: [
+      "The good news helped bolster her confidence.",
+      "The city hopes the new station will bolster local business.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

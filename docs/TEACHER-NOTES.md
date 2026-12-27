@@ -57,3 +57,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 46 (2026-12-24): a plural that is also another lemma's form (bel → bellen = to ring) must be left out; give the noun no plural rather than break the verb.
 - Run 47 (2026-12-25): the lookup keeps the FIRST entry for a form, so a form shared by two lemmas (laat: laten / late) shows the earlier one; check with grep and put both meanings in that first entry.
 - Run 48 (2026-12-26): a plural that equals a verb lemma (bakken = bins / to bake) shows the verb; use a compound (afvalbakken). Common words can still be missing (keuken), so let the test find them rather than assume.
+- Run 49 (2026-12-27): particles like hoor (Zeg maar je, hoor) are forms of a verb (horen) in the lookup; add the particle meaning to that entry. In comparison quizzes, dan vs als is a good real learner mistake.

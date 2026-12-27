@@ -4105,4 +4105,84 @@ export const stories: Story[] = [
       { q: "What does “Tom meldt zich aan” mean?", options: ["Tom signs up.", "Tom calls in sick.", "Tom gives up."], answer: 0 },
     ],
   },
+  {
+    id: "snert",
+    title: "Snert",
+    titleEn: "Snert",
+    emoji: "🥣",
+    topic: "Food",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Snert: pea soup as heritage",
+      text: "Snert, or erwtensoep, is a thick Dutch winter soup of split peas with vegetables and often smoked sausage (rookworst). Many people say it is even better, and thicker, the day after cooking. Cooking snert is on the Dutch national list of intangible cultural heritage, and there is even a snert-cooking championship.",
+    },
+    intro: {
+      words: ["soep", "pan", "rookworst", "lepel", "dik"],
+      pills: ["sepperf", "comp"],
+    },
+    paragraphs: [
+      {
+        nl: "Het is koud en grijs buiten. Lisa zet een grote pan snert op het vuur: soep van erwten met groente en rookworst.",
+        en: "It is cold and grey outside. Lisa puts a big pan of snert on the stove: soup of peas with vegetables and smoked sausage.",
+      },
+      {
+        nl: "{{Ze heeft de soep gisteren al klaargemaakt.|sepperf}} {{\"Snert is de tweede dag dikker en lekkerder dan de eerste dag,\" zegt ze.|comp}}",
+        en: "She already made the soup yesterday. \"Snert is thicker and tastier on the second day than on the first day,\" she says.",
+      },
+      {
+        nl: "Tom snijdt de rookworst in stukjes. Dan zet hij een lepel rechtop in de soep. De lepel blijft staan!",
+        en: "Tom cuts the smoked sausage into pieces. Then he stands a spoon upright in the soup. The spoon stays standing!",
+      },
+      {
+        nl: "\"Zo moet het,\" lacht Lisa. Ze eten de snert met roggebrood en drinken er thee bij.",
+        en: "\"That's how it should be,\" Lisa laughs. They eat the snert with rye bread and drink tea with it.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Ze heeft de soep gisteren al ___.”", options: ["klaargemaakt", "klaarmaakt", "klaarmaken"], answer: 0 },
+      { q: "Which word fits? “Snert is de tweede dag dikker ___ de eerste dag.”", options: ["dan", "als", "of"], answer: 0 },
+      { q: "What does “De lepel blijft staan” mean?", options: ["The spoon stays upright.", "The spoon falls over.", "The spoon is hot."], answer: 0 },
+    ],
+  },
+  {
+    id: "zeg-maar-je",
+    title: "Zeg maar je",
+    titleEn: "Just say je",
+    emoji: "🤝",
+    topic: "Language",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Je or u?",
+      text: "Dutch has two words for “you”: informal je/jij and formal u. In many workplaces, shops and websites people use je, even with the boss, and someone may tell you “Zeg maar je” (just call me je). U is still used to show respect or distance, for example with older people or strangers.",
+    },
+    intro: {
+      words: ["baan", "manager", "klant", "twijfelen", "voelen"],
+      pills: ["polite", "toen"],
+    },
+    paragraphs: [
+      {
+        nl: "Lisa begint vandaag aan een nieuwe baan. {{Ze geeft haar manager een hand en zegt: \"Goedemorgen, hoe gaat het met u?\"|polite}}",
+        en: "Lisa starts a new job today. She shakes hands with her manager and says: \"Good morning, how are you?\" (with the polite u)",
+      },
+      {
+        nl: "De manager lacht. \"Zeg maar je, hoor. Hier zegt iedereen je tegen elkaar.\"",
+        en: "The manager laughs. \"Just say je. Here everyone says je to each other.\"",
+      },
+      {
+        nl: "{{Toen Lisa een kind was, zei ze altijd u tegen haar opa en oma.|toen}} Maar haar nieuwe collega's zeggen zelfs je tegen de directeur.",
+        en: "When Lisa was a child, she always said u to her grandpa and grandma. But her new colleagues even say je to the director.",
+      },
+      {
+        nl: "Na de lunch belt een oudere klant. Lisa twijfelt even en kiest dan toch voor u. Dat voelt beter.",
+        en: "After lunch an older customer calls. Lisa hesitates for a moment and then chooses u after all. That feels better.",
+      },
+    ],
+    quiz: [
+      { q: "You meet an older stranger. What do you ask politely?", options: ["Hoe gaat het met u?", "Hoe gaat het met jij?", "Hoe gaat het met uw?"], answer: 0 },
+      { q: "What does “Zeg maar je” mean?", options: ["You can call me je (informal).", "Please say your name.", "Please speak louder."], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Toen Lisa een kind was, zei ze u.", "Toen Lisa was een kind, zei ze u.", "Toen Lisa een kind was, ze zei u."], answer: 0 },
+    ],
+  },
 ];
