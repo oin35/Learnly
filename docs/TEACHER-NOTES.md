@@ -58,3 +58,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 47 (2026-12-25): the lookup keeps the FIRST entry for a form, so a form shared by two lemmas (laat: laten / late) shows the earlier one; check with grep and put both meanings in that first entry.
 - Run 48 (2026-12-26): a plural that equals a verb lemma (bakken = bins / to bake) shows the verb; use a compound (afvalbakken). Common words can still be missing (keuken), so let the test find them rather than assume.
 - Run 49 (2026-12-27): particles like hoor (Zeg maar je, hoor) are forms of a verb (horen) in the lookup; add the particle meaning to that entry. In comparison quizzes, dan vs als is a good real learner mistake.
+- Run 50 (2026-12-28): a detail that sounds right in dialogue (a fee) is still a fact; if it can't be confirmed in the run, rewrite the line rather than leave it.

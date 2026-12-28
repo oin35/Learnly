@@ -828,6 +828,36 @@ export const englishWords: EnWord[] = [
       "The city hopes the new station will bolster local business.",
     ],
   },
+  {
+    word: "prevalent",
+    pos: "adjective",
+    en: "common or happening often in a particular place or time",
+    tr: "yaygın, hâkim",
+    examples: [
+      "Colds are most prevalent in the winter months.",
+      "This view is prevalent among younger voters.",
+    ],
+  },
+  {
+    word: "cursory",
+    pos: "adjective",
+    en: "done quickly, without paying attention to details",
+    tr: "üstünkörü, yüzeysel",
+    examples: [
+      "He gave the contract only a cursory glance before signing.",
+      "A cursory search of the room found nothing.",
+    ],
+  },
+  {
+    word: "astute",
+    pos: "adjective",
+    en: "clever at understanding situations and using them to your advantage",
+    tr: "zeki, kurnaz, keskin görüşlü",
+    examples: [
+      "She is an astute observer of people.",
+      "It was an astute decision to sell before prices fell.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

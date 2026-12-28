@@ -4185,4 +4185,84 @@ export const stories: Story[] = [
       { q: "Which sentence is correct?", options: ["Toen Lisa een kind was, zei ze u.", "Toen Lisa was een kind, zei ze u.", "Toen Lisa een kind was, ze zei u."], answer: 0 },
     ],
   },
+  {
+    id: "de-ov-fiets",
+    title: "De OV-fiets",
+    titleEn: "The OV bike",
+    emoji: "🚲",
+    topic: "Cycling",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "The OV-fiets: a bike at the station",
+      text: "At almost 300 stations and stops you can rent a blue-and-yellow OV-fiets (public transport bike) for 24 hours, using a personal OV-chipkaart linked to an NS account. In 2026 a ride costs about €4.80, paid afterwards. You bring the bike back to the same place. Millions of rides are made each year.",
+    },
+    intro: {
+      words: ["trein", "afspraak", "huren", "fietsenstalling", "terugbrengen"],
+      pills: ["plan", "dat"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom neemt de trein naar een andere stad. Zijn afspraak is twintig minuten lopen van het station.",
+        en: "Tom takes the train to another town. His appointment is a twenty-minute walk from the station.",
+      },
+      {
+        nl: "{{Daarom gaat hij een OV-fiets huren.|plan}} In de fietsenstalling scant hij zijn OV-chipkaart en krijgt hij een blauw-gele fiets.",
+        en: "That's why he is going to rent an OV bike. In the bike park he scans his OV-chipkaart and gets a blue-and-yellow bike.",
+      },
+      {
+        nl: "{{De medewerker zegt dat hij de fiets op dezelfde plek moet terugbrengen.|dat}} \"Dat is de regel,\" zegt hij.",
+        en: "The staff member says that he has to bring the bike back to the same place. \"That is the rule,\" he says.",
+      },
+      {
+        nl: "Na zijn afspraak fietst Tom terug naar het station. Het kost maar een paar euro, en hij was precies op tijd.",
+        en: "After his appointment Tom cycles back to the station. It only costs a few euros, and he was right on time.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Daarom ___ hij een OV-fiets huren.”", options: ["gaat", "gaan", "gegaan"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Hij zegt dat hij de fiets moet terugbrengen.", "Hij zegt dat hij moet de fiets terugbrengen.", "Hij zegt dat moet hij de fiets terugbrengen."], answer: 0 },
+      { q: "What does “terugbrengen” mean?", options: ["to bring back", "to pick up", "to pay for"], answer: 0 },
+    ],
+  },
+  {
+    id: "post-van-het-waterschap",
+    title: "Post van het waterschap",
+    titleEn: "Post from the water board",
+    emoji: "💧",
+    topic: "Water",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "The water boards: older than the country",
+      text: "The water boards (waterschappen) look after the dikes, the water levels and the cleaning of waste water. The first ones date from the 13th century, when farmers and villages joined forces against the water, which makes them the oldest democratic form of government in the Netherlands. Every household pays water board tax, and residents elect the board.",
+    },
+    intro: {
+      words: ["waterschap", "belasting", "dijk", "rekening", "boer"],
+      pills: ["omdat", "vroeger"],
+    },
+    paragraphs: [
+      {
+        nl: "Lisa krijgt een brief van het waterschap. Het is een rekening: ze moet belasting betalen.",
+        en: "Lisa gets a letter from the water board. It is a bill: she has to pay tax.",
+      },
+      {
+        nl: "\"Waarom betalen we aan het waterschap?\" vraagt Tom. {{\"Omdat het waterschap voor de dijken en het water zorgt,\" zegt Lisa.|omdat}}",
+        en: "\"Why do we pay the water board?\" Tom asks. \"Because the water board takes care of the dikes and the water,\" says Lisa.",
+      },
+      {
+        nl: "{{Vroeger werkten de boeren samen om het land droog te houden.|vroeger}} Zo ontstonden de eerste waterschappen, al in de dertiende eeuw.",
+        en: "In the past the farmers worked together to keep the land dry. That is how the first water boards began, as early as the thirteenth century.",
+      },
+      {
+        nl: "Tom betaalt de rekening. \"Liever dit dan natte voeten,\" zegt hij.",
+        en: "Tom pays the bill. \"Better this than wet feet,\" he says.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “We betalen, ___ het waterschap voor de dijken zorgt.”", options: ["omdat", "want", "dus"], answer: 0 },
+      { q: "What does “Vroeger werkten de boeren samen” mean?", options: ["In the past the farmers worked together.", "The farmers will work together.", "The farmers work together early in the day."], answer: 0 },
+      { q: "What does “Liever dit dan natte voeten” mean?", options: ["Better this than wet feet.", "I like wet feet.", "This is wetter than my feet."], answer: 0 },
+    ],
+  },
 ];
