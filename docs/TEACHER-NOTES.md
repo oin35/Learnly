@@ -59,3 +59,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 48 (2026-12-26): a plural that equals a verb lemma (bakken = bins / to bake) shows the verb; use a compound (afvalbakken). Common words can still be missing (keuken), so let the test find them rather than assume.
 - Run 49 (2026-12-27): particles like hoor (Zeg maar je, hoor) are forms of a verb (horen) in the lookup; add the particle meaning to that entry. In comparison quizzes, dan vs als is a good real learner mistake.
 - Run 50 (2026-12-28): a detail that sounds right in dialogue (a fee) is still a fact; if it can't be confirmed in the run, rewrite the line rather than leave it.
+- Run 51 (2026-12-29): a separable verb as a key word (voorlezen) fails when the text splits it (leest … voor); pick a key word that appears whole. Possessives of names (Lisa's) can't be looked up: write 'de vader van Lisa'.

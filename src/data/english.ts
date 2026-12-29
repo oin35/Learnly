@@ -858,6 +858,36 @@ export const englishWords: EnWord[] = [
       "It was an astute decision to sell before prices fell.",
     ],
   },
+  {
+    word: "feasible",
+    pos: "adjective",
+    en: "possible to do, and likely to work",
+    tr: "uygulanabilir, yapılabilir",
+    examples: [
+      "The engineers say the plan is technically feasible.",
+      "Is it feasible to finish the work before spring?",
+    ],
+  },
+  {
+    word: "concise",
+    pos: "adjective",
+    en: "short and clear, using only the words that are needed",
+    tr: "kısa ve öz, özlü",
+    examples: [
+      "Please keep your answers concise.",
+      "The report ends with a concise summary of the findings.",
+    ],
+  },
+  {
+    word: "hinder",
+    pos: "verb",
+    en: "to make it difficult for something to happen or move forward",
+    tr: "engellemek, zorlaştırmak",
+    examples: [
+      "Heavy snow hindered the rescue work.",
+      "A lack of money may hinder the project.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

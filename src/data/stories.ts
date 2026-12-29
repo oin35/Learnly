@@ -4265,4 +4265,84 @@ export const stories: Story[] = [
       { q: "What does “Liever dit dan natte voeten” mean?", options: ["Better this than wet feet.", "I like wet feet.", "This is wetter than my feet."], answer: 0 },
     ],
   },
+  {
+    id: "lootjes-trekken",
+    title: "Lootjes trekken",
+    titleEn: "Drawing lots",
+    emoji: "🎁",
+    topic: "Calendar",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Surprise and poem on pakjesavond",
+      text: "Around 5 December (pakjesavond) many families, schools and workplaces draw names (lootjes trekken). Everyone makes a surprise for the person they drew: a homemade, often funny package, with a rhyming poem that is read aloud before the gift is opened and that gently teases the receiver.",
+    },
+    intro: {
+      words: ["lootje", "trekken", "surprise", "gedicht", "rijmen"],
+      pills: ["partirr", "terwijl"],
+    },
+    paragraphs: [
+      {
+        nl: "Eind november trekken Tom en Lisa lootjes met de familie van Lisa. Tom trekt de naam van haar vader.",
+        en: "At the end of November Tom and Lisa draw names with Lisa's family. Tom draws the name of Lisa's father.",
+      },
+      {
+        nl: "Hij moet een surprise maken en een gedicht schrijven. Hij maakt een grote koffiepot van karton. {{Over het gedicht heeft hij lang nagedacht.|partirr}}",
+        en: "He has to make a surprise and write a poem. He makes a big coffee pot out of cardboard. He has thought about the poem for a long time.",
+      },
+      {
+        nl: "Op vijf december zit de hele familie in de kamer. {{Terwijl iedereen luistert, leest de vader van Lisa het gedicht voor.|terwijl}}",
+        en: "On the fifth of December the whole family sits in the living room. While everyone listens, Lisa's father reads the poem aloud.",
+      },
+      {
+        nl: "Het gedicht rijmt en plaagt hem een beetje met zijn vele koppen koffie. Iedereen lacht. In de koffiepot zit een nieuwe mok.",
+        en: "The poem rhymes and teases him a little about his many cups of coffee. Everyone laughs. Inside the coffee pot there is a new mug.",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["Terwijl iedereen luistert, leest hij het gedicht voor.", "Terwijl iedereen luistert, hij leest het gedicht voor.", "Terwijl luistert iedereen, leest hij het gedicht voor."], answer: 0 },
+      { q: "Which word fits? “Over het gedicht heeft hij lang ___.”", options: ["nagedacht", "nadenkt", "nadacht"], answer: 0 },
+      { q: "What does “lootjes trekken” mean?", options: ["to draw names", "to wrap presents", "to write poems"], answer: 0 },
+    ],
+  },
+  {
+    id: "tweeduizend-liedjes",
+    title: "Tweeduizend liedjes",
+    titleEn: "Two thousand songs",
+    emoji: "📻",
+    topic: "Calendar",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "The Top 2000 between Christmas and New Year",
+      text: "Since 1999 the public radio station NPO Radio 2 has broadcast the Top 2000 every year. From Christmas Day until midnight on New Year's Eve it plays the 2,000 songs that listeners voted for, ending with number one just before the new year begins. Millions of people listen.",
+    },
+    intro: {
+      words: ["radio", "lijst", "liedje", "stemmen", "middernacht"],
+      pills: ["erzijn", "mening"],
+    },
+    paragraphs: [
+      {
+        nl: "Tussen Kerst en Oud en Nieuw staat bij Tom en Lisa de radio bijna de hele dag aan.",
+        en: "Between Christmas and New Year the radio is on almost all day at Tom and Lisa's.",
+      },
+      {
+        nl: "{{Er is een lijst met tweeduizend liedjes, en de luisteraars hebben zelf gestemd.|erzijn}} Elk jaar staan er oude en nieuwe liedjes in.",
+        en: "There is a list of two thousand songs, and the listeners voted themselves. Every year there are old and new songs on it.",
+      },
+      {
+        nl: "{{\"Ik vind dat mijn lievelingsliedje veel hoger moet staan,\" zegt Tom.|mening}} Lisa lacht. \"Dat zeg je elk jaar.\"",
+        en: "\"I think my favourite song should be much higher,\" says Tom. Lisa laughs. \"You say that every year.\"",
+      },
+      {
+        nl: "Op oudejaarsavond, vlak voor middernacht, horen ze het laatste liedje: nummer één. Daarna begint het nieuwe jaar.",
+        en: "On New Year's Eve, just before midnight, they hear the last song: number one. Then the new year begins.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Er ___ een lijst met tweeduizend liedjes.”", options: ["is", "zijn", "heeft"], answer: 0 },
+      { q: "Which sentence is correct?", options: ["Ik vind dat het liedje hoger moet staan.", "Ik vind dat het liedje moet hoger staan.", "Ik vind dat moet het liedje hoger staan."], answer: 0 },
+      { q: "What does “middernacht” mean?", options: ["midnight", "midday", "the middle of the week"], answer: 0 },
+    ],
+  },
 ];
