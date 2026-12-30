@@ -4345,4 +4345,84 @@ export const stories: Story[] = [
       { q: "What does “middernacht” mean?", options: ["midnight", "midday", "the middle of the week"], answer: 0 },
     ],
   },
+  {
+    id: "een-dagje-haarlem",
+    title: "Een dagje Haarlem",
+    titleEn: "A day in Haarlem",
+    emoji: "🏛️",
+    topic: "Provinces",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Haarlem, not Amsterdam",
+      text: "Many people think Amsterdam is the capital of Noord-Holland, but the provincial capital is Haarlem. Haarlem is also home to Teylers Museum on the river Spaarne, the oldest museum in the Netherlands, open to the public since 1784. Its Oval Room from that year is still there.",
+    },
+    intro: {
+      words: ["hoofdstad", "museum", "zaal", "kast", "fossiel"],
+      pills: ["hebzijn", "sup"],
+    },
+    paragraphs: [
+      {
+        nl: "{{Tom en Lisa zijn met de trein naar Haarlem gegaan.|hebzijn}} Haarlem is de hoofdstad van Noord-Holland, niet Amsterdam!",
+        en: "Tom and Lisa have gone to Haarlem by train. Haarlem is the capital of Noord-Holland, not Amsterdam!",
+      },
+      {
+        nl: "Ze lopen over de Grote Markt en wandelen langs het water van het Spaarne.",
+        en: "They walk across the Grote Markt and stroll along the water of the Spaarne.",
+      },
+      {
+        nl: "{{Daarna bezoeken ze het oudste museum van Nederland.|sup}} Het is al meer dan tweehonderd jaar open.",
+        en: "After that they visit the oldest museum in the Netherlands. It has been open for more than two hundred years.",
+      },
+      {
+        nl: "In een grote ovale zaal staan oude kasten vol stenen, fossielen en instrumenten. \"Het is alsof de tijd hier stilstaat,\" zegt Lisa.",
+        en: "In a big oval hall there are old cabinets full of stones, fossils and instruments. \"It's as if time stands still here,\" says Lisa.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Tom en Lisa ___ met de trein naar Haarlem gegaan.”", options: ["zijn", "hebben", "worden"], answer: 0 },
+      { q: "Which word fits? “Ze bezoeken het ___ museum van Nederland.”", options: ["oudste", "ouder", "oud"], answer: 0 },
+      { q: "What does “de hoofdstad” mean?", options: ["the capital", "the main street", "the old town"], answer: 0 },
+    ],
+  },
+  {
+    id: "de-huisartsenpost",
+    title: "De huisartsenpost",
+    titleEn: "The GP post",
+    emoji: "🩺",
+    topic: "Health",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "After hours: call the huisartsenpost",
+      text: "In the evening, at night and at weekends you call the huisartsenpost (out-of-hours GP service) when something can't wait for your own doctor. You always call first: an assistant asks questions and decides whether you need to come in. For life-threatening emergencies you call 112. The huisartsenpost does not count towards your deductible (eigen risico).",
+    },
+    intro: {
+      words: ["koorts", "oor", "huisartsenpost", "assistent", "erg"],
+      pills: ["als", "te"],
+    },
+    paragraphs: [
+      {
+        nl: "Op zaterdagavond heeft Tom hoge koorts en veel pijn in zijn oor. De praktijk van zijn huisarts is dicht.",
+        en: "On Saturday evening Tom has a high fever and a lot of pain in his ear. His GP's practice is closed.",
+      },
+      {
+        nl: "{{\"Als de huisarts dicht is, bel je de huisartsenpost,\" zegt Lisa.|als}} \"Je mag er niet zomaar naartoe gaan.\"",
+        en: "\"If the GP is closed, you call the huisartsenpost,\" says Lisa. \"You can't just go there.\"",
+      },
+      {
+        nl: "Tom belt. Een assistent stelt veel vragen. {{\"U hoeft vanavond niet te komen,\" zegt ze.|te}} \"Neem paracetamol en bel maandag uw eigen huisarts.\"",
+        en: "Tom calls. An assistant asks a lot of questions. \"You don't need to come tonight,\" she says. \"Take paracetamol and call your own GP on Monday.\"",
+      },
+      {
+        nl: "Als het erger wordt, mag hij altijd terugbellen. Tom gaat met een warme kruik naar bed.",
+        en: "If it gets worse, he can always call back. Tom goes to bed with a hot-water bottle.",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["Als de huisarts dicht is, bel je de huisartsenpost.", "Als de huisarts dicht is, je belt de huisartsenpost.", "Als de huisarts is dicht, bel je de huisartsenpost."], answer: 0 },
+      { q: "Which word fits? “U hoeft vanavond niet ___ komen.”", options: ["te", "om", "naar"], answer: 0 },
+      { q: "What does “koorts” mean?", options: ["fever", "a cough", "a headache"], answer: 0 },
+    ],
+  },
 ];

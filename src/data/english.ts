@@ -888,6 +888,36 @@ export const englishWords: EnWord[] = [
       "A lack of money may hinder the project.",
     ],
   },
+  {
+    word: "arbitrary",
+    pos: "adjective",
+    en: "based on chance or a personal choice, not on a reason or system",
+    tr: "keyfi, rastgele",
+    examples: [
+      "The cut-off date seemed completely arbitrary.",
+      "Players complained about the referee's arbitrary decisions.",
+    ],
+  },
+  {
+    word: "dwindle",
+    pos: "verb",
+    en: "to become smaller or fewer, little by little",
+    tr: "azalmak, giderek küçülmek",
+    examples: [
+      "The number of visitors began to dwindle after the summer.",
+      "Their savings dwindled during the long strike.",
+    ],
+  },
+  {
+    word: "lucid",
+    pos: "adjective",
+    en: "clear and easy to understand",
+    tr: "açık, anlaşılır, berrak",
+    examples: [
+      "She gave a lucid explanation of a difficult topic.",
+      "The book is written in lucid, simple prose.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));
