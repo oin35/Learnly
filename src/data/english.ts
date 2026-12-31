@@ -918,6 +918,36 @@ export const englishWords: EnWord[] = [
       "The book is written in lucid, simple prose.",
     ],
   },
+  {
+    word: "resolute",
+    pos: "adjective",
+    en: "very determined; not changing your mind",
+    tr: "kararlı, azimli",
+    examples: [
+      "She was resolute in her decision to run the marathon.",
+      "The team made a resolute start to the new year.",
+    ],
+  },
+  {
+    word: "benign",
+    pos: "adjective",
+    en: "kind and gentle, or not harmful",
+    tr: "zararsız; iyi huylu",
+    examples: [
+      "The doctor said the lump was benign.",
+      "The weather was benign for most of the trip.",
+    ],
+  },
+  {
+    word: "candour",
+    pos: "noun",
+    en: "the quality of being honest and open, even about difficult things",
+    tr: "açık sözlülük, samimiyet",
+    examples: [
+      "I appreciated her candour about the project's problems.",
+      "He spoke with surprising candour about his mistakes.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

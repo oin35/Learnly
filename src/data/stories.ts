@@ -4425,4 +4425,84 @@ export const stories: Story[] = [
       { q: "What does “koorts” mean?", options: ["fever", "a cough", "a headache"], answer: 0 },
     ],
   },
+  {
+    id: "het-openluchtmuseum",
+    title: "Het Openluchtmuseum",
+    titleEn: "The Open Air Museum",
+    emoji: "🏡",
+    topic: "Museums",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "A whole country in one park",
+      text: "Near Arnhem, the capital of Gelderland, lies the Nederlands Openluchtmuseum (Netherlands Open Air Museum), founded in 1912 after Scandinavian examples. Real houses, farms, mills and workshops from all over the country were moved there, and staff show how people lived and worked in the past.",
+    },
+    intro: {
+      words: ["boerderij", "gebouw", "molen", "wasbord", "zwaar"],
+      pills: ["waswas", "erprep"],
+    },
+    paragraphs: [
+      {
+        nl: "Bij Arnhem, de hoofdstad van Gelderland, ligt een groot park vol oude huizen, boerderijen en molens.",
+        en: "Near Arnhem, the capital of Gelderland, there is a big park full of old houses, farms and windmills.",
+      },
+      {
+        nl: "De gebouwen stonden eerst in andere delen van Nederland. Later zijn ze naar het museum gebracht.",
+        en: "The buildings first stood in other parts of the Netherlands. Later they were brought to the museum.",
+      },
+      {
+        nl: "In een oude boerderij laat een medewerker zien hoe mensen vroeger hun kleren wasten. {{Het werk was zwaar en er waren geen machines.|waswas}}",
+        en: "In an old farmhouse a staff member shows how people used to wash their clothes. The work was hard and there were no machines.",
+      },
+      {
+        nl: "Tom mag het zelf proberen op een wasbord. {{\"Ik ben er niet blij mee,\" lacht hij.|erprep}} \"Mijn armen doen pijn!\"",
+        en: "Tom may try it himself on a washboard. \"I'm not happy with it,\" he laughs. \"My arms hurt!\"",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Vroeger ___ het werk zwaar.”", options: ["was", "waren", "heeft"], answer: 0 },
+      { q: "What does “Ik ben er niet blij mee” mean?", options: ["I'm not happy with it.", "I'm not there with him.", "I'm not happy to be there."], answer: 0 },
+      { q: "What does “de boerderij” mean?", options: ["the farm", "the factory", "the mill"], answer: 0 },
+    ],
+  },
+  {
+    id: "trakteren",
+    title: "Trakteren",
+    titleEn: "Treating",
+    emoji: "🎂",
+    topic: "Everyday life",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Your birthday, your treat",
+      text: "In many Dutch workplaces the person whose birthday it is brings the treats (trakteren): cake, biscuits or something savoury for the colleagues, often with the morning coffee. Customs differ per company, so it is wise to ask how it works at yours. Colleagues congratulate you with “Gefeliciteerd!”",
+    },
+    intro: {
+      words: ["jarig", "taart", "trakteren", "kantine", "feliciteren"],
+      pills: ["refl", "zou"],
+    },
+    paragraphs: [
+      {
+        nl: "Vandaag is Lisa jarig. {{Ze haast zich naar de bakker voordat ze naar haar werk gaat.|refl}}",
+        en: "Today is Lisa's birthday. She hurries to the baker's before she goes to work.",
+      },
+      {
+        nl: "Ze koopt een grote appeltaart, want op haar werk trakteert de jarige zelf.",
+        en: "She buys a big apple pie, because at her work the person with the birthday brings the treats.",
+      },
+      {
+        nl: "Om elf uur zet ze de taart in de kantine. Haar collega's komen haar feliciteren en zingen een liedje.",
+        en: "At eleven o'clock she puts the pie in the canteen. Her colleagues come to congratulate her and sing a song.",
+      },
+      {
+        nl: "{{\"Zou jij ook een stuk willen?\" vraagt Lisa aan een nieuwe collega.|zou}} \"Graag,\" zegt hij. \"En gefeliciteerd!\"",
+        en: "\"Would you like a piece too?\" Lisa asks a new colleague. \"Yes, please,\" he says. \"And happy birthday!\"",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["Ze haast zich naar de bakker.", "Ze haast haar naar de bakker.", "Ze haast me naar de bakker."], answer: 0 },
+      { q: "What does “de jarige” mean?", options: ["the person whose birthday it is", "the youngest colleague", "the boss"], answer: 0 },
+      { q: "Which word fits? “___ jij ook een stuk willen?”", options: ["Zou", "Zal", "Wil"], answer: 0 },
+    ],
+  },
 ];
