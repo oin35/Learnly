@@ -62,3 +62,4 @@ Keep entries short and practical: what went wrong or went well, and what to do n
 - Run 51 (2026-12-29): a separable verb as a key word (voorlezen) fails when the text splits it (leest … voor); pick a key word that appears whole. Possessives of names (Lisa's) can't be looked up: write 'de vader van Lisa'.
 - Run 52 (2026-12-30): describe what you can verify — the Teylers hall is oval, not round; small descriptive words are facts too. Key words must be lemma ids (erg, not erger).
 - Run 53 (2026-12-31): a new verb's forms can clash with existing entries (wassen → was = zijn; feliciteren → gefeliciteerd = phrase); leave the clashing form out. Even province names can be missing (Gelderland).
+- Run 54 (2027-01-01): grep the dictionary for a lemma before adding it (het noorden already existed); the unique-lemma test catches it, but it is faster to check first.

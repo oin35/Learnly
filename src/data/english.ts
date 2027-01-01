@@ -948,6 +948,36 @@ export const englishWords: EnWord[] = [
       "He spoke with surprising candour about his mistakes.",
     ],
   },
+  {
+    word: "intricate",
+    pos: "adjective",
+    en: "having many small parts or details that fit together",
+    tr: "karmaşık, girift, ince işçilikli",
+    examples: [
+      "The old tiles have an intricate blue pattern.",
+      "The plot of the novel is intricate but easy to follow.",
+    ],
+  },
+  {
+    word: "sceptical",
+    pos: "adjective",
+    en: "having doubts that something is true or will work",
+    tr: "şüpheci, kuşkulu",
+    examples: [
+      "Many experts remain sceptical about the new diet.",
+      "I was sceptical at first, but the plan worked.",
+    ],
+  },
+  {
+    word: "forthright",
+    pos: "adjective",
+    en: "saying clearly and honestly what you think",
+    tr: "açık sözlü, dobra",
+    examples: [
+      "She is known for her forthright opinions.",
+      "He gave a forthright answer to a difficult question.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

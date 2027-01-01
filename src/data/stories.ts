@@ -4505,4 +4505,84 @@ export const stories: Story[] = [
       { q: "Which word fits? “___ jij ook een stuk willen?”", options: ["Zou", "Zal", "Wil"], answer: 0 },
     ],
   },
+  {
+    id: "de-hortus-in-leiden",
+    title: "De Hortus in Leiden",
+    titleEn: "The Hortus in Leiden",
+    emoji: "🌿",
+    topic: "Nature",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Leiden: the oldest university and garden",
+      text: "Leiden University, founded in 1575, is the oldest university in the Netherlands. Its Hortus botanicus was started in 1590 as a garden of medicinal plants for the students, and it is the oldest botanical garden in the country. Some of the first tulips in the Netherlands were grown there in the 1590s.",
+    },
+    intro: {
+      words: ["tuin", "plant", "medicijn", "kas", "kweken"],
+      pills: ["die", "sep"],
+    },
+    paragraphs: [
+      {
+        nl: "Tom en Lisa zijn in Leiden, een oude studentenstad in Zuid-Holland. Ze bezoeken de Hortus, de oudste botanische tuin van Nederland.",
+        en: "Tom and Lisa are in Leiden, an old student town in Zuid-Holland. They visit the Hortus, the oldest botanical garden in the Netherlands.",
+      },
+      {
+        nl: "{{Vroeger kweekten ze hier planten die je als medicijn kon gebruiken.|die}}",
+        en: "In the past they grew plants here that you could use as medicine.",
+      },
+      {
+        nl: "In een warme kas staan planten uit de hele wereld. {{Tom doet zijn jas uit, want het is daar heel warm.|sep}}",
+        en: "In a warm greenhouse there are plants from all over the world. Tom takes off his coat, because it is very warm in there.",
+      },
+      {
+        nl: "Lisa leest op een bordje dat hier al heel vroeg tulpen groeiden. \"Dus zonder deze tuin misschien geen Keukenhof,\" lacht ze.",
+        en: "Lisa reads on a little sign that tulips grew here very early on. \"So without this garden maybe no Keukenhof,\" she laughs.",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["Tom doet zijn jas uit.", "Tom uitdoet zijn jas.", "Tom doet uit zijn jas."], answer: 0 },
+      { q: "Which word fits? “Ze kweekten planten ___ je als medicijn kon gebruiken.”", options: ["die", "dat", "wie"], answer: 0 },
+      { q: "What does “de kas” mean?", options: ["the greenhouse", "the cash desk", "the garden path"], answer: 0 },
+    ],
+  },
+  {
+    id: "krokusvakantie",
+    title: "Krokusvakantie",
+    titleEn: "Crocus holiday",
+    emoji: "🎿",
+    topic: "Calendar",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Three regions, three holiday dates",
+      text: "The Netherlands spreads its school holidays over three regions (Noord, Midden and Zuid), so that not everyone has time off at the same moment. The spring holiday in February is called krokusvakantie (crocus holiday) or voorjaarsvakantie; in the south it is usually planned around carnival. It is a popular week for a winter sports trip.",
+    },
+    intro: {
+      words: ["krokusvakantie", "buurvrouw", "sneeuw", "regio", "tegelijk"],
+      pills: ["als", "wens"],
+    },
+    paragraphs: [
+      {
+        nl: "Het is februari en bijna krokusvakantie. De buurvrouw gaat met haar kinderen naar de sneeuw.",
+        en: "It is February and almost the crocus holiday. The neighbour is going to the snow with her children.",
+      },
+      {
+        nl: "Maar niet alle scholen zijn tegelijk vrij. Nederland is verdeeld in drie regio's: noord, midden en zuid.",
+        en: "But not all schools are off at the same time. The Netherlands is divided into three regions: north, middle and south.",
+      },
+      {
+        nl: "{{\"Als alle scholen tegelijk vrij zijn, staan de wegen vol,\" legt de buurvrouw uit.|als}}",
+        en: "\"If all schools are off at the same time, the roads are full,\" the neighbour explains.",
+      },
+      {
+        nl: "{{\"Ik zou willen dat ik ook vakantie had,\" zucht Tom.|wens}} Maar hij moet gewoon werken.",
+        en: "\"I wish I had a holiday too,\" Tom sighs. But he simply has to work.",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["Als alle scholen vrij zijn, staan de wegen vol.", "Als alle scholen vrij zijn, de wegen staan vol.", "Als alle scholen zijn vrij, staan de wegen vol."], answer: 0 },
+      { q: "What does “Ik zou willen dat ik ook vakantie had” mean?", options: ["I wish I had a holiday too.", "I will have a holiday too.", "I had a holiday too."], answer: 0 },
+      { q: "What does “tegelijk” mean?", options: ["at the same time", "together with friends", "too late"], answer: 0 },
+    ],
+  },
 ];
