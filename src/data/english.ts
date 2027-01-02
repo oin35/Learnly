@@ -978,6 +978,36 @@ export const englishWords: EnWord[] = [
       "He gave a forthright answer to a difficult question.",
     ],
   },
+  {
+    word: "tentative",
+    pos: "adjective",
+    en: "not certain or final; done carefully, as a first try",
+    tr: "geçici, kesin olmayan, çekingen",
+    examples: [
+      "We have a tentative date for the meeting in March.",
+      "The child took a few tentative steps across the ice.",
+    ],
+  },
+  {
+    word: "pervasive",
+    pos: "adjective",
+    en: "spreading through every part of something",
+    tr: "her yere yayılmış, yaygın",
+    examples: [
+      "The smell of coffee was pervasive in the small office.",
+      "Smartphones have a pervasive influence on daily life.",
+    ],
+  },
+  {
+    word: "alleviate",
+    pos: "verb",
+    en: "to make pain or a problem less severe",
+    tr: "hafifletmek, azaltmak",
+    examples: [
+      "The new bridge should alleviate traffic in the town centre.",
+      "A warm drink can alleviate a sore throat.",
+    ],
+  },
 ];
 
 export const englishById: Record<string, EnWord> = Object.fromEntries(englishWords.map((w) => [w.word, w]));

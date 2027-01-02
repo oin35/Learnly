@@ -4585,4 +4585,84 @@ export const stories: Story[] = [
       { q: "What does “tegelijk” mean?", options: ["at the same time", "together with friends", "too late"], answer: 0 },
     ],
   },
+  {
+    id: "naar-de-bibliotheek",
+    title: "Naar de bibliotheek",
+    titleEn: "To the library",
+    emoji: "📚",
+    topic: "Everyday life",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Free library membership until 18",
+      text: "Dutch public libraries are required by law to offer free membership to children and teenagers up to 18. Adults usually pay for a subscription, although more and more libraries offer free or cheaper membership to young adults. About three in four young people under 18 are members.",
+    },
+    intro: {
+      words: ["bibliotheek", "pasje", "lid", "lenen", "abonnement"],
+      pills: ["indirect", "comp"],
+    },
+    paragraphs: [
+      {
+        nl: "Het regent, dus Tom en Lisa gaan naar de bibliotheek.",
+        en: "It is raining, so Tom and Lisa go to the library.",
+      },
+      {
+        nl: "{{Tom vraagt aan de medewerker of hij een pasje kan krijgen.|indirect}} \"Natuurlijk,\" zegt ze. \"Volwassenen betalen voor een abonnement, maar kinderen tot achttien jaar zijn gratis lid.\"",
+        en: "Tom asks the staff member whether he can get a library card. \"Of course,\" she says. \"Adults pay for a subscription, but children up to eighteen are members for free.\"",
+      },
+      {
+        nl: "Lisa leent drie boeken en een strip. {{\"Lenen is veel goedkoper dan kopen,\" zegt ze.|comp}}",
+        en: "Lisa borrows three books and a comic. \"Borrowing is much cheaper than buying,\" she says.",
+      },
+      {
+        nl: "Over een paar weken moeten de boeken terug. Tom zet een herinnering in zijn telefoon, want anders vergeet hij het.",
+        en: "In a few weeks the books have to go back. Tom puts a reminder in his phone, because otherwise he forgets.",
+      },
+    ],
+    quiz: [
+      { q: "Which sentence is correct?", options: ["Tom vraagt of hij een pasje kan krijgen.", "Tom vraagt of kan hij een pasje krijgen.", "Tom vraagt of hij kan een pasje krijgen."], answer: 0 },
+      { q: "Which word fits? “Lenen is veel ___ dan kopen.”", options: ["goedkoper", "goedkoop", "goedkoopst"], answer: 0 },
+      { q: "What does “lenen” mean?", options: ["to borrow", "to buy", "to sell"], answer: 0 },
+    ],
+  },
+  {
+    id: "verhuizen",
+    title: "Verhuizen",
+    titleEn: "Moving house",
+    emoji: "📦",
+    topic: "Everyday life",
+    level: "A2",
+    difficulty: 10,
+    insight: {
+      title: "Moved? Tell the municipality within five days",
+      text: "When you move house in the Netherlands, you must report your new address to the municipality where you go to live: at most four weeks before and at the latest five days after the move. Most people do it online with DigiD. If you are late, you are registered from the date you report it, which can affect benefits, and you may get a fine.",
+    },
+    intro: {
+      words: ["verhuizen", "doos", "gemeente", "adres", "doorgeven"],
+      pills: ["hebzijn", "modpast"],
+    },
+    paragraphs: [
+      {
+        nl: "{{Tom en Lisa zijn vorige week verhuisd.|hebzijn}} Overal in de nieuwe flat staan nog dozen.",
+        en: "Tom and Lisa moved house last week. There are still boxes everywhere in the new flat.",
+      },
+      {
+        nl: "\"Hebben we ons nieuwe adres al aan de gemeente doorgegeven?\" vraagt Lisa opeens.",
+        en: "\"Have we already given our new address to the municipality?\" Lisa suddenly asks.",
+      },
+      {
+        nl: "Tom kijkt op de website van de gemeente. {{Dat moest binnen vijf dagen na de verhuizing.|modpast}} Vandaag is dag vier!",
+        en: "Tom looks at the municipality's website. That had to be done within five days of the move. Today is day four!",
+      },
+      {
+        nl: "Snel logt hij in met zijn DigiD en geeft hij het adres door. \"Op tijd!\" roept hij.",
+        en: "Quickly he logs in with his DigiD and passes on the address. \"Just in time!\" he calls out.",
+      },
+    ],
+    quiz: [
+      { q: "Which word fits? “Tom en Lisa ___ vorige week verhuisd.”", options: ["zijn", "hebben", "worden"], answer: 0 },
+      { q: "What does “Dat moest binnen vijf dagen” mean?", options: ["That had to be done within five days.", "That can be done in five days.", "That will take five days."], answer: 0 },
+      { q: "What does “doorgeven” mean in “het adres doorgeven”?", options: ["to pass on, to report", "to forget", "to change"], answer: 0 },
+    ],
+  },
 ];
